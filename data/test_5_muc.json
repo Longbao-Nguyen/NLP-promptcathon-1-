@@ -1,0 +1,5823 @@
+[
+  {
+    "comment_id": 5,
+    "user_id": "user_1155",
+    "timestamp": "2026-12-17T19:30:53",
+    "raw_text": "mình đặt 1 áo khoác dù màu đen size L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "áo khoác dù",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 27,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 36,
+        "end": 37
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 8,
+    "user_id": "user_1155",
+    "timestamp": "2026-12-17T19:31:17",
+    "raw_text": "số điện thoại của mình là 0372204947",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0372204947",
+        "start": 26,
+        "end": 36
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 14,
+    "user_id": "user_1155",
+    "timestamp": "2026-12-17T19:31:54",
+    "raw_text": "địa chỉ nhận hàng: 18 Lạch Tray Hải Phòng",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "18 Lạch Tray Hải Phòng",
+        "start": 19,
+        "end": 41
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 16,
+    "user_id": "user_1889",
+    "timestamp": "2026-12-17T19:32:24",
+    "raw_text": "cho mình mua 2 đầm maxi màu vàng size M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "đầm maxi",
+        "start": 15,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "vàng",
+        "start": 28,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 38,
+        "end": 39
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 20,
+    "user_id": "user_1171",
+    "timestamp": "2026-12-17T19:33:18",
+    "raw_text": "lấy cho em 1 quần culottes màu đen size S, số em 0906085416",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "quần culottes",
+        "start": 13,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 31,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 40,
+        "end": 41
+      },
+      {
+        "label": "SDT",
+        "text": "0906085416",
+        "start": 49,
+        "end": 59
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 25,
+    "user_id": "user_1549",
+    "timestamp": "2026-12-17T19:33:36",
+    "raw_text": "mình mua áo gile len mã GL11, size M, màu ghi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo gile len",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "label": "MA",
+        "text": "GL11",
+        "start": 24,
+        "end": 28
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 35,
+        "end": 36
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 42,
+        "end": 45
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 29,
+    "user_id": "user_1440",
+    "timestamp": "2026-12-17T19:34:00",
+    "raw_text": "em đặt 3 áo giữ nhiệt màu trắng size XL giao về Vĩnh Yên",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "áo giữ nhiệt",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 26,
+        "end": 31
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 37,
+        "end": 39
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Vĩnh Yên",
+        "start": 48,
+        "end": 56
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 32,
+    "user_id": "user_1024",
+    "timestamp": "2026-12-17T19:34:54",
+    "raw_text": "shop lên đơn cho mình mã DM12 size S",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 25,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 35,
+        "end": 36
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 38,
+    "user_id": "user_1024",
+    "timestamp": "2026-12-17T19:35:16",
+    "raw_text": "mình muốn đổi mã DM12 sang size M",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 32,
+        "end": 33
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 44,
+    "user_id": "user_1053",
+    "timestamp": "2026-12-17T19:35:49",
+    "raw_text": "mua 1 balo màu xanh mint, giao tới Bến Tre, điện thoại 0393017527",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "balo",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "xanh mint",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Bến Tre",
+        "start": 35,
+        "end": 42
+      },
+      {
+        "label": "SDT",
+        "text": "0393017527",
+        "start": 55,
+        "end": 65
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 45,
+    "user_id": "user_1311",
+    "timestamp": "2026-12-17T19:36:15",
+    "raw_text": "yếm jean còn hàng không shop?",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "yếm jean",
+        "start": 0,
+        "end": 8
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 50,
+    "user_id": "user_1526",
+    "timestamp": "2026-12-17T19:37:07",
+    "raw_text": "áo phao màu đỏ giá bao nhiêu vậy shop?",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo phao",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 12,
+        "end": 14
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 51,
+    "user_id": "user_1705",
+    "timestamp": "2026-12-17T19:37:30",
+    "raw_text": "chúc shop buổi tối bán đắt hàng",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 1
+  },
+  {
+    "comment_id": 55,
+    "user_id": "user_1146",
+    "timestamp": "2026-12-17T19:37:56",
+    "raw_text": "mình lấy 2 thắt lưng màu nâu bò",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "thắt lưng",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 25,
+        "end": 31
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 59,
+    "user_id": "user_1614",
+    "timestamp": "2026-12-17T19:38:26",
+    "raw_text": "em mua 1 giày búp bê màu hồng phấn size 35",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "giày búp bê",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "hồng phấn",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "35",
+        "start": 40,
+        "end": 42
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 60,
+    "user_id": "user_1614",
+    "timestamp": "2026-12-17T19:38:52",
+    "raw_text": "em muốn hủy đơn giày búp bê ạ",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "giày búp bê",
+        "start": 16,
+        "end": 27
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 61,
+    "user_id": "user_1499",
+    "timestamp": "2026-12-17T19:39:02",
+    "raw_text": "để mình 1 áo chống nắng màu tím, size L, ship Phủ Lý",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "áo chống nắng",
+        "start": 10,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "tím",
+        "start": 28,
+        "end": 31
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Phủ Lý",
+        "start": 46,
+        "end": 52
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 66,
+    "user_id": "user_1103",
+    "timestamp": "2026-12-17T19:39:56",
+    "raw_text": "mình chọn mã KD305 màu cam đất, số lượng 2",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "KD305",
+        "start": 13,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "cam đất",
+        "start": 23,
+        "end": 30
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 41,
+        "end": 42
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 69,
+    "user_id": "user_1884",
+    "timestamp": "2026-12-17T19:40:49",
+    "raw_text": "đặt giúp mình 1 váy tennis trắng size S, liên hệ 0900758994",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SP",
+        "text": "váy tennis",
+        "start": 16,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 27,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "SDT",
+        "text": "0900758994",
+        "start": 49,
+        "end": 59
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 70,
+    "user_id": "user_1149",
+    "timestamp": "2026-12-17T19:41:36",
+    "raw_text": "em đặt 2 quần legging màu đen size M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "quần legging",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 35,
+        "end": 36
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 72,
+    "user_id": "user_1149",
+    "timestamp": "2026-12-17T19:42:11",
+    "raw_text": "em đổi số lượng thành 3 nhé",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 22,
+        "end": 23
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 73,
+    "user_id": "user_1149",
+    "timestamp": "2026-12-17T19:42:39",
+    "raw_text": "giao cho em ở 62 Hùng Vương Pleiku, số 0323196476",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "62 Hùng Vương Pleiku",
+        "start": 14,
+        "end": 34
+      },
+      {
+        "label": "SDT",
+        "text": "0323196476",
+        "start": 39,
+        "end": 49
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 78,
+    "user_id": "user_1012",
+    "timestamp": "2026-12-17T19:42:55",
+    "raw_text": "bạn mẫu cao ráo mặc gì cũng hợp",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 1
+  },
+  {
+    "comment_id": 79,
+    "user_id": "user_1455",
+    "timestamp": "2026-12-17T19:43:46",
+    "raw_text": "mình cần 1 khăn choàng màu rượu vang",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "khăn choàng",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "rượu vang",
+        "start": 27,
+        "end": 36
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 83,
+    "user_id": "user_1207",
+    "timestamp": "2026-12-17T19:44:25",
+    "raw_text": "mua cho mẹ 1 áo bà ba màu tím than size XL",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "áo bà ba",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "tím than",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 40,
+        "end": 42
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 88,
+    "user_id": "user_1418",
+    "timestamp": "2026-12-17T19:44:52",
+    "raw_text": "mã PJ20 có size L không ạ?",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "PJ20",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 16,
+        "end": 17
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 90,
+    "user_id": "user_1871",
+    "timestamp": "2026-12-17T19:45:04",
+    "raw_text": "em lấy 1 ví dài màu bạc, gửi về Buôn Ma Thuột",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "ví dài",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "bạc",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Buôn Ma Thuột",
+        "start": 32,
+        "end": 45
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 91,
+    "user_id": "user_1862",
+    "timestamp": "2026-12-17T19:45:39",
+    "raw_text": "đặt 2 pijama size M màu hồng phấn, sđt 0858950864",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "pijama",
+        "start": 6,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 18,
+        "end": 19
+      },
+      {
+        "label": "MAU",
+        "text": "hồng phấn",
+        "start": 24,
+        "end": 33
+      },
+      {
+        "label": "SDT",
+        "text": "0858950864",
+        "start": 39,
+        "end": 49
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 97,
+    "user_id": "user_1503",
+    "timestamp": "2026-12-17T19:45:49",
+    "raw_text": "mình mua 1 đầm sơ mi màu xanh lá size M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "đầm sơ mi",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "xanh lá",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 38,
+        "end": 39
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 98,
+    "user_id": "user_1503",
+    "timestamp": "2026-12-17T19:46:17",
+    "raw_text": "đổi màu xanh lá thành trắng kem giúp mình",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh lá",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "trắng kem",
+        "start": 22,
+        "end": 31
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 101,
+    "user_id": "user_1878",
+    "timestamp": "2026-12-17T19:46:30",
+    "raw_text": "âm thanh hơi nhỏ shop ơi",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 1
+  },
+  {
+    "comment_id": 102,
+    "user_id": "user_1651",
+    "timestamp": "2026-12-17T19:47:15",
+    "raw_text": "mình đặt 4 tất cổ ngắn màu ghi, giao 9 Trần Hưng Đạo Nam Định",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "4",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "tất cổ ngắn",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 27,
+        "end": 30
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "9 Trần Hưng Đạo Nam Định",
+        "start": 37,
+        "end": 61
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 108,
+    "user_id": "user_1634",
+    "timestamp": "2026-12-17T19:47:42",
+    "raw_text": "cho em 1 quần ống loe size 26 màu đen",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "quần ống loe",
+        "start": 9,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "26",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 34,
+        "end": 37
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 113,
+    "user_id": "user_1634",
+    "timestamp": "2026-12-17T19:48:17",
+    "raw_text": "shop hủy đơn của em nhé, em đổi ý rồi",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 1
+  },
+  {
+    "comment_id": 117,
+    "user_id": "user_1220",
+    "timestamp": "2026-12-17T19:48:31",
+    "raw_text": "em lấy mã BT16, 1 cái, size XS, số 0858014182",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "BT16",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "XS",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "label": "SDT",
+        "text": "0858014182",
+        "start": 35,
+        "end": 45
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 118,
+    "user_id": "user_1805",
+    "timestamp": "2026-12-17T19:48:49",
+    "raw_text": "mình mua 1 nón bucket màu vàng bơ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "nón bucket",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "vàng bơ",
+        "start": 26,
+        "end": 33
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 122,
+    "user_id": "user_1712",
+    "timestamp": "2026-12-17T19:49:24",
+    "raw_text": "áo dài cách tân có những màu nào vậy shop?",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo dài cách tân",
+        "start": 0,
+        "end": 15
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 128,
+    "user_id": "user_1808",
+    "timestamp": "2026-12-17T19:49:46",
+    "raw_text": "mình đặt 1 boot cổ thấp màu nâu bò size 38",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "boot cổ thấp",
+        "start": 11,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 28,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "38",
+        "start": 40,
+        "end": 42
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 131,
+    "user_id": "user_1808",
+    "timestamp": "2026-12-17T19:49:52",
+    "raw_text": "cho mình thêm 1 boot cổ thấp màu đen size 37",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SP",
+        "text": "boot cổ thấp",
+        "start": 16,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "label": "SIZE",
+        "text": "37",
+        "start": 42,
+        "end": 44
+      }
+    ],
+    "level": 1
+  },
+  {
+    "comment_id": 132,
+    "user_id": "user_1744",
+    "timestamp": "2026-12-17T19:50:29",
+    "raw_text": "lần đầu mình vào xem live của shop",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 1
+  },
+  {
+    "comment_id": 137,
+    "user_id": "user_1529",
+    "timestamp": "2026-12-17T19:50:52",
+    "raw_text": "1 ao khoac du den L 0816720737",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "ao khoac du",
+        "start": 2,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "den",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 18,
+        "end": 19
+      },
+      {
+        "label": "SDT",
+        "text": "0816720737",
+        "start": 20,
+        "end": 30
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 140,
+    "user_id": "user_1451",
+    "timestamp": "2026-12-17T19:51:27",
+    "raw_text": "c để e 1 yếm jean S nhaa",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "yếm jean",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 18,
+        "end": 19
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 145,
+    "user_id": "user_1809",
+    "timestamp": "2026-12-17T19:52:14",
+    "raw_text": "GL07 ghi M ship vinh yen",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GL07",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "vinh yen",
+        "start": 16,
+        "end": 24
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 150,
+    "user_id": "user_1299",
+    "timestamp": "2026-12-17T19:52:26",
+    "raw_text": "mk lấy 2 đồ bộ hồng phấn XL",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "đồ bộ",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "hồng phấn",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 25,
+        "end": 27
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 156,
+    "user_id": "user_1550",
+    "timestamp": "2026-12-17T19:53:17",
+    "raw_text": "maxi đỏ S 1 nhé",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "maxi",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 162,
+    "user_id": "user_1550",
+    "timestamp": "2026-12-17T19:53:36",
+    "raw_text": "sđt mk 0980423024 nha, tp Bến Tre",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0980423024",
+        "start": 7,
+        "end": 17
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "tp Bến Tre",
+        "start": 23,
+        "end": 33
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 166,
+    "user_id": "user_1550",
+    "timestamp": "2026-12-17T19:54:02",
+    "raw_text": "à M nha c, e nhầm",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 2,
+        "end": 3
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 169,
+    "user_id": "user_1639",
+    "timestamp": "2026-12-17T19:54:46",
+    "raw_text": "oder 1 babytee trắng S",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "babytee",
+        "start": 7,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 21,
+        "end": 22
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 170,
+    "user_id": "user_1703",
+    "timestamp": "2026-12-17T19:55:31",
+    "raw_text": "up đơn e 2 legging đen M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "legging",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 23,
+        "end": 24
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 174,
+    "user_id": "user_1747",
+    "timestamp": "2026-12-17T19:55:54",
+    "raw_text": "ao phao do bn c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao phao",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "do",
+        "start": 8,
+        "end": 10
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 178,
+    "user_id": "user_1167",
+    "timestamp": "2026-12-17T19:56:27",
+    "raw_text": "PJ20 còn L k s",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "PJ20",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 9,
+        "end": 10
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 179,
+    "user_id": "user_1876",
+    "timestamp": "2026-12-17T19:56:59",
+    "raw_text": "yem jean co sz XL ko",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "yem jean",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 15,
+        "end": 17
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 184,
+    "user_id": "user_1080",
+    "timestamp": "2026-12-17T19:57:37",
+    "raw_text": "lag quá s ơi",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 186,
+    "user_id": "user_1661",
+    "timestamp": "2026-12-17T19:57:44",
+    "raw_text": "sốp dthw quá",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 191,
+    "user_id": "user_1356",
+    "timestamp": "2026-12-17T19:58:33",
+    "raw_text": "e 1 gile len be M ak",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SP",
+        "text": "gile len",
+        "start": 4,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 16,
+        "end": 17
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 195,
+    "user_id": "user_1356",
+    "timestamp": "2026-12-17T19:58:40",
+    "raw_text": "thui e hk lấy nx nha",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 196,
+    "user_id": "user_1483",
+    "timestamp": "2026-12-17T19:59:05",
+    "raw_text": "cho tui 3 tất cổ ngắn trắng, phu ly",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "tất cổ ngắn",
+        "start": 10,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 22,
+        "end": 27
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "phu ly",
+        "start": 29,
+        "end": 35
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 199,
+    "user_id": "user_1345",
+    "timestamp": "2026-12-17T19:59:45",
+    "raw_text": "ck e lấy 1 giày mọi nâu bò 42, 0857429967",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "giày mọi",
+        "start": 11,
+        "end": 19
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "label": "SIZE",
+        "text": "42",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "SDT",
+        "text": "0857429967",
+        "start": 31,
+        "end": 41
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 202,
+    "user_id": "user_1064",
+    "timestamp": "2026-12-17T20:00:27",
+    "raw_text": "lên e DM12 S vàng bơ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "vàng bơ",
+        "start": 13,
+        "end": 20
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 203,
+    "user_id": "user_1139",
+    "timestamp": "2026-12-17T20:00:33",
+    "raw_text": "vay tennis trang S 1 cai, pleiku",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "vay tennis",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "trang",
+        "start": 11,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "pleiku",
+        "start": 26,
+        "end": 32
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 204,
+    "user_id": "user_1470",
+    "timestamp": "2026-12-17T20:01:09",
+    "raw_text": "mìh mua 1 quần lửng ghi L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "quần lửng",
+        "start": 10,
+        "end": 19
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 24,
+        "end": 25
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 208,
+    "user_id": "user_1470",
+    "timestamp": "2026-12-17T20:02:02",
+    "raw_text": "tăng lên 2 nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 9,
+        "end": 10
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 210,
+    "user_id": "user_1686",
+    "timestamp": "2026-12-17T20:02:12",
+    "raw_text": "e múc 1 balo xanh mint",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "balo",
+        "start": 8,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "xanh mint",
+        "start": 13,
+        "end": 22
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 212,
+    "user_id": "user_1120",
+    "timestamp": "2026-12-17T20:02:31",
+    "raw_text": "gom e 2 ao giu nhiet den XL sdt 0907774974",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "ao giu nhiet",
+        "start": 8,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "den",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 25,
+        "end": 27
+      },
+      {
+        "label": "SDT",
+        "text": "0907774974",
+        "start": 32,
+        "end": 42
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 217,
+    "user_id": "user_1292",
+    "timestamp": "2026-12-17T20:02:59",
+    "raw_text": "c 1 pijama L tím ship Kon Tum",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SP",
+        "text": "pijama",
+        "start": 4,
+        "end": 10
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "tím",
+        "start": 13,
+        "end": 16
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Kon Tum",
+        "start": 22,
+        "end": 29
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 223,
+    "user_id": "user_1640",
+    "timestamp": "2026-12-17T20:03:12",
+    "raw_text": "hnay live sớm z",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 228,
+    "user_id": "user_1524",
+    "timestamp": "2026-12-17T20:03:54",
+    "raw_text": "lụm BT16 XS 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "BT16",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "XS",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 12,
+        "end": 13
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 229,
+    "user_id": "user_1386",
+    "timestamp": "2026-12-17T20:04:39",
+    "raw_text": "e đki 1 dép lê 40 đen",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "dép lê",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "label": "SIZE",
+        "text": "40",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 18,
+        "end": 21
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 232,
+    "user_id": "user_1785",
+    "timestamp": "2026-12-17T20:05:07",
+    "raw_text": "KD305 cam dat con hong shop",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "KD305",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "label": "MAU",
+        "text": "cam dat",
+        "start": 6,
+        "end": 13
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 238,
+    "user_id": "user_1388",
+    "timestamp": "2026-12-17T20:05:50",
+    "raw_text": "1 quan culottes kem S",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "quan culottes",
+        "start": 2,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "kem",
+        "start": 16,
+        "end": 19
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 20,
+        "end": 21
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 243,
+    "user_id": "user_1388",
+    "timestamp": "2026-12-17T20:06:39",
+    "raw_text": "doi kem qua den nhe",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "kem",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "den",
+        "start": 12,
+        "end": 15
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 247,
+    "user_id": "user_1388",
+    "timestamp": "2026-12-17T20:07:25",
+    "raw_text": "0390331758 ap 3 chau thanh long an",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0390331758",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "ap 3 chau thanh long an",
+        "start": 11,
+        "end": 34
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 250,
+    "user_id": "user_1275",
+    "timestamp": "2026-12-17T20:08:06",
+    "raw_text": "mih 2 nón bucket đen vs be",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "nón bucket",
+        "start": 6,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 24,
+        "end": 26
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 251,
+    "user_id": "user_1303",
+    "timestamp": "2026-12-17T20:08:31",
+    "raw_text": "xoá đơn e nha s, đặt trùng r",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 252,
+    "user_id": "user_1215",
+    "timestamp": "2026-12-17T20:08:52",
+    "raw_text": "nhà e 1 áo bà ba tím than XXL Sa Đéc",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "áo bà ba",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "tím than",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Sa Đéc",
+        "start": 30,
+        "end": 36
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 256,
+    "user_id": "user_1722",
+    "timestamp": "2026-12-17T20:09:38",
+    "raw_text": "vi dai bac 1 0705219612",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "vi dai",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "bac",
+        "start": 7,
+        "end": 10
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SDT",
+        "text": "0705219612",
+        "start": 13,
+        "end": 23
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 257,
+    "user_id": "user_1506",
+    "timestamp": "2026-12-17T20:09:52",
+    "raw_text": "giày búp bê 35 còn hk c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "giày búp bê",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "35",
+        "start": 12,
+        "end": 14
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 258,
+    "user_id": "user_1079",
+    "timestamp": "2026-12-17T20:10:09",
+    "raw_text": "c ship e 1 túi cói về Phan Rang",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "túi cói",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Phan Rang",
+        "start": 22,
+        "end": 31
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 260,
+    "user_id": "user_1776",
+    "timestamp": "2026-12-17T20:10:55",
+    "raw_text": "tim bay tim bay",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 2
+  },
+  {
+    "comment_id": 261,
+    "user_id": "user_1056",
+    "timestamp": "2026-12-17T20:11:15",
+    "raw_text": "1 AP09 rượu vang M nha sốp",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "MA",
+        "text": "AP09",
+        "start": 2,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "rượu vang",
+        "start": 7,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 17,
+        "end": 18
+      }
+    ],
+    "level": 2
+  },
+  {
+    "comment_id": 266,
+    "user_id": "user_1704",
+    "timestamp": "2026-12-17T20:11:36",
+    "raw_text": "Vĩnh Yên nha c, M, đầm maxi í, đỏ, 2 chiếc",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Vĩnh Yên",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "SP",
+        "text": "đầm maxi",
+        "start": 19,
+        "end": 27
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 31,
+        "end": 33
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 35,
+        "end": 36
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 272,
+    "user_id": "user_1480",
+    "timestamp": "2026-12-17T20:12:17",
+    "raw_text": "1 váy tennis trắng S + 1 babytee hồng phấn S + 2 tất cổ ngắn",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "váy tennis",
+        "start": 2,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 13,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SP",
+        "text": "babytee",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "hồng phấn",
+        "start": 33,
+        "end": 42
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 43,
+        "end": 44
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 47,
+        "end": 48
+      },
+      {
+        "label": "SP",
+        "text": "tất cổ ngắn",
+        "start": 49,
+        "end": 60
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 275,
+    "user_id": "user_1280",
+    "timestamp": "2026-12-17T20:12:59",
+    "raw_text": "0379.883.996 e lấy GL11 ghi x2",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0379.883.996",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "label": "MA",
+        "text": "GL11",
+        "start": 19,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 29,
+        "end": 30
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 281,
+    "user_id": "user_1512",
+    "timestamp": "2026-12-17T20:13:22",
+    "raw_text": "quần ống loe đen 26 1, ghi 27 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "quần ống loe",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 13,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "26",
+        "start": 17,
+        "end": 19
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 20,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 23,
+        "end": 26
+      },
+      {
+        "label": "SIZE",
+        "text": "27",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 30,
+        "end": 31
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 284,
+    "user_id": "user_1544",
+    "timestamp": "2026-12-17T20:13:46",
+    "raw_text": "cho c hai cái áo giữ nhiệt, một đen một trắng, đều L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "hai",
+        "start": 6,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "áo giữ nhiệt",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "label": "SL",
+        "text": "một",
+        "start": 28,
+        "end": 31
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      },
+      {
+        "label": "SL",
+        "text": "một",
+        "start": 36,
+        "end": 39
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 40,
+        "end": 45
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 51,
+        "end": 52
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 289,
+    "user_id": "user_1179",
+    "timestamp": "2026-12-17T20:13:52",
+    "raw_text": "DM12 S vs DM14 M mỗi mã 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "MA",
+        "text": "DM14",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 24,
+        "end": 25
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 291,
+    "user_id": "user_1179",
+    "timestamp": "2026-12-17T20:14:40",
+    "raw_text": "DM14 lên L giùm, DM12 giữ nguyên",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM14",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 17,
+        "end": 21
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 297,
+    "user_id": "user_1179",
+    "timestamp": "2026-12-17T20:15:33",
+    "raw_text": "ship số 7 ngõ 42 Trần Cung Bắc Từ Liêm, gọi 0814 934 523",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "số 7 ngõ 42 Trần Cung Bắc Từ Liêm",
+        "start": 5,
+        "end": 38
+      },
+      {
+        "label": "SDT",
+        "text": "0814 934 523",
+        "start": 44,
+        "end": 56
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 298,
+    "user_id": "user_1253",
+    "timestamp": "2026-12-17T20:15:47",
+    "raw_text": "38 nâu bò boot cổ thấp 1 giao 15/3 Lê Hồng Phong Vũng Tàu gọi trước 0930.828.863",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "38",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 3,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "boot cổ thấp",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "15/3 Lê Hồng Phong Vũng Tàu",
+        "start": 30,
+        "end": 57
+      },
+      {
+        "label": "SDT",
+        "text": "0930.828.863",
+        "start": 68,
+        "end": 80
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 304,
+    "user_id": "user_1066",
+    "timestamp": "2026-12-17T20:16:28",
+    "raw_text": "e 1 áo 3 lỗ xám XL quận 3",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SP",
+        "text": "áo 3 lỗ",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "quận 3",
+        "start": 19,
+        "end": 25
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 306,
+    "user_id": "user_1454",
+    "timestamp": "2026-12-17T20:16:46",
+    "raw_text": "set pijama lụa rượu vang M lấy 2, 1 gửi e 1 gửi bạn e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "pijama lụa",
+        "start": 4,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "rượu vang",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 25,
+        "end": 26
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 31,
+        "end": 32
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 309,
+    "user_id": "user_1622",
+    "timestamp": "2026-12-17T20:17:30",
+    "raw_text": "AP09 với AP10 khác nhau chỗ nào c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AP09",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "MA",
+        "text": "AP10",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 312,
+    "user_id": "user_1189",
+    "timestamp": "2026-12-17T20:18:09",
+    "raw_text": "áo phao M mặc có rộng ko hay lấy S c ơi",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo phao",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 33,
+        "end": 34
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 315,
+    "user_id": "user_1278",
+    "timestamp": "2026-12-17T20:18:22",
+    "raw_text": "còn xanh mint thì cho e 1 balo nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh mint",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "balo",
+        "start": 26,
+        "end": 30
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 321,
+    "user_id": "user_1042",
+    "timestamp": "2026-12-17T20:18:40",
+    "raw_text": "2 yếm jean xanh nhạt 1 S 1 M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "yếm jean",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "xanh nhạt",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 27,
+        "end": 28
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 327,
+    "user_id": "user_1042",
+    "timestamp": "2026-12-17T20:19:09",
+    "raw_text": "bớt cái M đi c, e lấy 1 thôi",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 22,
+        "end": 23
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 333,
+    "user_id": "user_1042",
+    "timestamp": "2026-12-17T20:19:47",
+    "raw_text": "KTX khu B ĐHQG Dĩ An phòng e nhận, 0960816287",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "KTX khu B ĐHQG Dĩ An",
+        "start": 0,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0960816287",
+        "start": 35,
+        "end": 45
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 337,
+    "user_id": "user_1877",
+    "timestamp": "2026-12-17T20:20:32",
+    "raw_text": "0936841843 Thảo, 1 áo chống nắng tím L, chợ Đông Ba Huế",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0936841843",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "áo chống nắng",
+        "start": 19,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "tím",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 37,
+        "end": 38
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "chợ Đông Ba Huế",
+        "start": 40,
+        "end": 55
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 339,
+    "user_id": "user_1645",
+    "timestamp": "2026-12-17T20:20:38",
+    "raw_text": "nhờ shop gói 1 khăn choàng đỏ làm quà, giao 203 Nguyễn Văn Cừ Long Biên",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "khăn choàng",
+        "start": 15,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "203 Nguyễn Văn Cừ Long Biên",
+        "start": 44,
+        "end": 71
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 345,
+    "user_id": "user_1296",
+    "timestamp": "2026-12-17T20:21:04",
+    "raw_text": "chị Hồng ơi e lấy đen M quần culottes nhé",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 22,
+        "end": 23
+      },
+      {
+        "label": "SP",
+        "text": "quần culottes",
+        "start": 24,
+        "end": 37
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 350,
+    "user_id": "user_1605",
+    "timestamp": "2026-12-17T20:21:31",
+    "raw_text": "e 1 thắt lưng đen 1 ví dài nâu bò, cod về Tam Kỳ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SP",
+        "text": "thắt lưng",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 18,
+        "end": 19
+      },
+      {
+        "label": "SP",
+        "text": "ví dài",
+        "start": 20,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 27,
+        "end": 33
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Tam Kỳ",
+        "start": 42,
+        "end": 48
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 353,
+    "user_id": "user_1059",
+    "timestamp": "2026-12-17T20:22:18",
+    "raw_text": "cửa hàng mình mấy giờ đóng cửa vậy",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 3
+  },
+  {
+    "comment_id": 358,
+    "user_id": "user_1309",
+    "timestamp": "2026-12-17T20:22:54",
+    "raw_text": "e ck rồi nha c check giúp",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 3
+  },
+  {
+    "comment_id": 362,
+    "user_id": "user_1407",
+    "timestamp": "2026-12-17T20:23:03",
+    "raw_text": "đầm sơ mi xanh lá L, bao giờ có hàng ạ, e lấy 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "đầm sơ mi",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "xanh lá",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 18,
+        "end": 19
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 46,
+        "end": 47
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 365,
+    "user_id": "user_1407",
+    "timestamp": "2026-12-17T20:23:31",
+    "raw_text": "e ghi nhầm sđt, số đúng là 0566434531",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0566434531",
+        "start": 27,
+        "end": 37
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 367,
+    "user_id": "user_1407",
+    "timestamp": "2026-12-17T20:24:12",
+    "raw_text": "đừng gửi về Tam Kỳ nữa, gửi Hội An nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Tam Kỳ",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Hội An",
+        "start": 28,
+        "end": 34
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 372,
+    "user_id": "user_1404",
+    "timestamp": "2026-12-17T20:24:38",
+    "raw_text": "KD305-cam đất-M-1-0567199515",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "KD305",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "label": "MAU",
+        "text": "cam đất",
+        "start": 6,
+        "end": 13
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0567199515",
+        "start": 18,
+        "end": 28
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 375,
+    "user_id": "user_1384",
+    "timestamp": "2026-12-17T20:25:20",
+    "raw_text": "KD306/L/ghi/2/Bạc Liêu",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "KD306",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Bạc Liêu",
+        "start": 14,
+        "end": 22
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 376,
+    "user_id": "user_1735",
+    "timestamp": "2026-12-17T20:26:06",
+    "raw_text": "mẹ e 60kg lấy XL áo bà ba tím than 1 bộ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "label": "SP",
+        "text": "áo bà ba",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "label": "MAU",
+        "text": "tím than",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 35,
+        "end": 36
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 377,
+    "user_id": "user_1887",
+    "timestamp": "2026-12-17T20:27:01",
+    "raw_text": "nhận tại kiot 12 chợ Đồng Xuân, 5 nón bucket be",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "kiot 12 chợ Đồng Xuân",
+        "start": 9,
+        "end": 30
+      },
+      {
+        "label": "SL",
+        "text": "5",
+        "start": 32,
+        "end": 33
+      },
+      {
+        "label": "SP",
+        "text": "nón bucket",
+        "start": 34,
+        "end": 44
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 45,
+        "end": 47
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 383,
+    "user_id": "user_1598",
+    "timestamp": "2026-12-17T20:27:13",
+    "raw_text": "giữ váy tennis, thay babytee bằng áo trễ vai trắng nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "váy tennis",
+        "start": 4,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "babytee",
+        "start": 21,
+        "end": 28
+      },
+      {
+        "label": "SP",
+        "text": "áo trễ vai",
+        "start": 34,
+        "end": 44
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 45,
+        "end": 50
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 386,
+    "user_id": "user_1399",
+    "timestamp": "2026-12-17T20:27:24",
+    "raw_text": "đơn GL11 hôm qua e xin phép huỷ ạ",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GL11",
+        "start": 4,
+        "end": 8
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 389,
+    "user_id": "user_1210",
+    "timestamp": "2026-12-17T20:27:37",
+    "raw_text": "mai e đi công tác ko nhận hàng được, shop bỏ đơn giúp",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 3
+  },
+  {
+    "comment_id": 391,
+    "user_id": "user_1221",
+    "timestamp": "2026-12-17T20:28:13",
+    "raw_text": "lấy 3 cái legging có giảm ko shop",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "legging",
+        "start": 10,
+        "end": 17
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 395,
+    "user_id": "user_1642",
+    "timestamp": "2026-12-17T20:28:46",
+    "raw_text": "1m58 49kg thì BT16 mặc S hay M",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "BT16",
+        "start": 14,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 29,
+        "end": 30
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 396,
+    "user_id": "user_1349",
+    "timestamp": "2026-12-17T20:29:24",
+    "raw_text": "y chang bạn trên, dép lê đen 41, 1 đôi, 0563 244 650",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "dép lê",
+        "start": 18,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 25,
+        "end": 28
+      },
+      {
+        "label": "SIZE",
+        "text": "41",
+        "start": 29,
+        "end": 31
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 33,
+        "end": 34
+      },
+      {
+        "label": "SDT",
+        "text": "0563 244 650",
+        "start": 40,
+        "end": 52
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 397,
+    "user_id": "user_1646",
+    "timestamp": "2026-12-17T20:30:09",
+    "raw_text": "1 áo măng tô be L giao giờ hành chính toà FPT Duy Tân Cầu Giấy",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "áo măng tô",
+        "start": 2,
+        "end": 12
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "toà FPT Duy Tân Cầu Giấy",
+        "start": 38,
+        "end": 62
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 399,
+    "user_id": "user_1397",
+    "timestamp": "2026-12-17T20:30:15",
+    "raw_text": "10 tất cổ ngắn trắng lấy sỉ, 0351914475",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "10",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "label": "SP",
+        "text": "tất cổ ngắn",
+        "start": 3,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0351914475",
+        "start": 29,
+        "end": 39
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 400,
+    "user_id": "user_1088",
+    "timestamp": "2026-12-17T20:30:41",
+    "raw_text": "50k mà đẹp dữ thần",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 3
+  },
+  {
+    "comment_id": 404,
+    "user_id": "user_1381",
+    "timestamp": "2026-12-17T20:31:33",
+    "raw_text": "trắng kem M mã 27 nha c, 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "trắng kem",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "MA",
+        "text": "27",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 25,
+        "end": 26
+      }
+    ],
+    "level": 3
+  },
+  {
+    "comment_id": 405,
+    "user_id": "user_1295",
+    "timestamp": "2026-12-17T20:31:45",
+    "raw_text": "0329 374 588cao lanhao phaodoM",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0329 374 588",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "cao lanh",
+        "start": 12,
+        "end": 20
+      },
+      {
+        "label": "SP",
+        "text": "ao phao",
+        "start": 20,
+        "end": 27
+      },
+      {
+        "label": "MAU",
+        "text": "do",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 29,
+        "end": 30
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 408,
+    "user_id": "user_1359",
+    "timestamp": "2026-12-17T20:32:30",
+    "raw_text": "1L đen gile 2M ghi culottes",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "gile",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "culottes",
+        "start": 19,
+        "end": 27
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 414,
+    "user_id": "user_1372",
+    "timestamp": "2026-12-17T20:32:57",
+    "raw_text": "e 1 maxi đỏ M à ko vàng đi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SP",
+        "text": "maxi",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "vàng",
+        "start": 19,
+        "end": 23
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 418,
+    "user_id": "user_1372",
+    "timestamp": "2026-12-17T20:33:39",
+    "raw_text": "thôi quay lại đỏ như cũ, M giữ nguyên",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 25,
+        "end": 26
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 420,
+    "user_id": "user_1372",
+    "timestamp": "2026-12-17T20:34:07",
+    "raw_text": "thêm cái áo trễ vai trắng S zô chung đơn luôn",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo trễ vai",
+        "start": 9,
+        "end": 19
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 20,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 26,
+        "end": 27
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 426,
+    "user_id": "user_1372",
+    "timestamp": "2026-12-17T20:35:01",
+    "raw_text": "tính lại hết tiền r c ơi, cho e rút đơn nha",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 429,
+    "user_id": "user_1772",
+    "timestamp": "2026-12-17T20:35:48",
+    "raw_text": "cho 2 e pijama tím, 1 e M 1 e L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "pijama",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "tím",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 30,
+        "end": 31
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 432,
+    "user_id": "user_1555",
+    "timestamp": "2026-12-17T20:36:12",
+    "raw_text": "15 1 29, 29 2 27",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "15",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "label": "SIZE",
+        "text": "29",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "label": "MA",
+        "text": "29",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SIZE",
+        "text": "27",
+        "start": 14,
+        "end": 16
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 434,
+    "user_id": "user_1389",
+    "timestamp": "2026-12-17T20:36:37",
+    "raw_text": "số 8 đen M, nhà e số 8 ngõ 15 Tôn Đức Thắng",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "8",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "8 ngõ 15 Tôn Đức Thắng",
+        "start": 21,
+        "end": 43
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 440,
+    "user_id": "user_1402",
+    "timestamp": "2026-12-17T20:36:44",
+    "raw_text": "e 55kg lấy L đầm sơ mi dc ko, hay XL c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "đầm sơ mi",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 34,
+        "end": 36
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 443,
+    "user_id": "user_1749",
+    "timestamp": "2026-12-17T20:37:00",
+    "raw_text": "nếu lấy 2 balo thì freeship về Cao Lãnh ko",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "balo",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Cao Lãnh",
+        "start": 31,
+        "end": 39
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 447,
+    "user_id": "user_1625",
+    "timestamp": "2026-12-17T20:37:52",
+    "raw_text": "sao DM12 đỏ hết rồi hả c, bao h về",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 4,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 9,
+        "end": 11
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 450,
+    "user_id": "user_1685",
+    "timestamp": "2026-12-17T20:38:17",
+    "raw_text": "thấy bạn kia khen yếm jean nên e theo 1, M đen",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "yếm jean",
+        "start": 18,
+        "end": 26
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 41,
+        "end": 42
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 43,
+        "end": 46
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 451,
+    "user_id": "user_1740",
+    "timestamp": "2026-12-17T20:38:49",
+    "raw_text": "đừng lấy be nha c, e lấy nâu bò 1 túi cói",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 25,
+        "end": 31
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 32,
+        "end": 33
+      },
+      {
+        "label": "SP",
+        "text": "túi cói",
+        "start": 34,
+        "end": 41
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 455,
+    "user_id": "user_1893",
+    "timestamp": "2026-12-17T20:38:57",
+    "raw_text": "ko lấy S đâu chật lắm, M nhé váy tennis đen 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SP",
+        "text": "váy tennis",
+        "start": 29,
+        "end": 39
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 40,
+        "end": 43
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 44,
+        "end": 45
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 457,
+    "user_id": "user_1281",
+    "timestamp": "2026-12-17T20:39:19",
+    "raw_text": "GL11 bỏ, GL07 giữ, thêm 1 AP09 L",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GL11",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "MA",
+        "text": "GL07",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "MA",
+        "text": "AP09",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 31,
+        "end": 32
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 458,
+    "user_id": "user_1765",
+    "timestamp": "2026-12-17T20:39:48",
+    "raw_text": "3 thành 1 thôi c, áo giữ nhiệt á, ck e ko cho mua nhiều",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "áo giữ nhiệt",
+        "start": 18,
+        "end": 30
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 463,
+    "user_id": "user_1395",
+    "timestamp": "2026-12-17T20:39:56",
+    "raw_text": "c ơi Sa Đéc mới đúng nha, hồi nãy máy tự sửa thành Châu Đốc",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Sa Đéc",
+        "start": 5,
+        "end": 11
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Châu Đốc",
+        "start": 51,
+        "end": 59
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 467,
+    "user_id": "user_1560",
+    "timestamp": "2026-12-17T20:40:41",
+    "raw_text": "shop đừng giao nữa nhé, e mua được chỗ khác rồi",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 469,
+    "user_id": "user_1616",
+    "timestamp": "2026-12-17T20:41:17",
+    "raw_text": "đơn 2 áo phao đỏ khỏi gửi nha, mẹ e la",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "áo phao",
+        "start": 6,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 14,
+        "end": 16
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 470,
+    "user_id": "user_1781",
+    "timestamp": "2026-12-17T20:41:39",
+    "raw_text": "shop ơi e đặt hôm thứ 3 mà chưa thấy giao",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 475,
+    "user_id": "user_1567",
+    "timestamp": "2026-12-17T20:42:06",
+    "raw_text": "trời nóng vầy chỉ thèm ăn kem",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 480,
+    "user_id": "user_1429",
+    "timestamp": "2026-12-17T20:42:43",
+    "raw_text": "đen thôi đỏ là son, mất mạng hoài",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 486,
+    "user_id": "user_1670",
+    "timestamp": "2026-12-17T20:43:03",
+    "raw_text": "bà ngoại e mặc XXL, lấy đồ bộ tím than 2 bộ, gửi ấp Bình Hoà Gò Công",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "đồ bộ",
+        "start": 24,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "tím than",
+        "start": 30,
+        "end": 38
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 39,
+        "end": 40
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "ấp Bình Hoà Gò Công",
+        "start": 49,
+        "end": 68
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 490,
+    "user_id": "user_1761",
+    "timestamp": "2026-12-17T20:43:16",
+    "raw_text": "e 1, bạn e 1, cùng quần lửng ghi M, gửi chung Quy Nhơn",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "quần lửng",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 33,
+        "end": 34
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Quy Nhơn",
+        "start": 46,
+        "end": 54
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 494,
+    "user_id": "user_1511",
+    "timestamp": "2026-12-17T20:43:53",
+    "raw_text": "giày mọi 42 nâu bò chân 26cm, 0883.154.502 sau 6h tối mới nghe máy",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "giày mọi",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "42",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "label": "SDT",
+        "text": "0883.154.502",
+        "start": 30,
+        "end": 42
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 495,
+    "user_id": "user_1566",
+    "timestamp": "2026-12-17T20:44:26",
+    "raw_text": "cái c đang mặc á, trắng kem S lấy e 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "trắng kem",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 28,
+        "end": 29
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 36,
+        "end": 37
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 496,
+    "user_id": "user_1606",
+    "timestamp": "2026-12-17T20:44:53",
+    "raw_text": "cái thứ 2 từ trái qua, M, 0772763236",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SDT",
+        "text": "0772763236",
+        "start": 26,
+        "end": 36
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 499,
+    "user_id": "user_1436",
+    "timestamp": "2026-12-17T20:45:02",
+    "raw_text": "boot cổ thấp 39 form nhỏ hả, chân e 24.5",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "boot cổ thấp",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "39",
+        "start": 13,
+        "end": 15
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 500,
+    "user_id": "user_1057",
+    "timestamp": "2026-12-17T20:45:38",
+    "raw_text": "1 đen 1 trắng 1 be babytee full S ship Móng Cái",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 2,
+        "end": 5
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 8,
+        "end": 13
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "babytee",
+        "start": 19,
+        "end": 26
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 32,
+        "end": 33
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Móng Cái",
+        "start": 39,
+        "end": 47
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 501,
+    "user_id": "user_1821",
+    "timestamp": "2026-12-17T20:45:55",
+    "raw_text": "giá 199k đúng ko, vậy chốt e 2 áo chống nắng ghi L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 29,
+        "end": 30
+      },
+      {
+        "label": "SP",
+        "text": "áo chống nắng",
+        "start": 31,
+        "end": 44
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 45,
+        "end": 48
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 49,
+        "end": 50
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 503,
+    "user_id": "user_1271",
+    "timestamp": "2026-12-17T20:46:12",
+    "raw_text": "nhờ c lấy 1 ví dài đen, sdt ck e 0323660713, đừng gọi số e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SP",
+        "text": "ví dài",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "label": "SDT",
+        "text": "0323660713",
+        "start": 33,
+        "end": 43
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 504,
+    "user_id": "user_1874",
+    "timestamp": "2026-12-17T20:47:07",
+    "raw_text": "ao dai cach tan ruou vang M 1 0356430630",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao dai cach tan",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "ruou vang",
+        "start": 16,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 26,
+        "end": 27
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 28,
+        "end": 29
+      },
+      {
+        "label": "SDT",
+        "text": "0356430630",
+        "start": 30,
+        "end": 40
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 509,
+    "user_id": "user_1874",
+    "timestamp": "2026-12-17T20:47:35",
+    "raw_text": "e muon doi M xuong S, mau van ruou vang",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "ruou vang",
+        "start": 30,
+        "end": 39
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 510,
+    "user_id": "user_1874",
+    "timestamp": "2026-12-17T20:48:18",
+    "raw_text": "sdt 0989357193 moi lien lac dc nha, so kia mat song",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0989357193",
+        "start": 4,
+        "end": 14
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 515,
+    "user_id": "user_1101",
+    "timestamp": "2026-12-17T20:49:08",
+    "raw_text": "1 tá tất cổ ngắn đen về 77 Quang Trung Hà Đông",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1 tá",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "label": "SP",
+        "text": "tất cổ ngắn",
+        "start": 5,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "77 Quang Trung Hà Đông",
+        "start": 24,
+        "end": 46
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 520,
+    "user_id": "user_1147",
+    "timestamp": "2026-12-17T20:49:21",
+    "raw_text": "cam đất với nâu bò màu nào lên da hơn c, mã KD305",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "cam đất",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "label": "MA",
+        "text": "KD305",
+        "start": 44,
+        "end": 49
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 521,
+    "user_id": "user_1128",
+    "timestamp": "2026-12-17T20:50:13",
+    "raw_text": "2 cái loa rè quá s ơi",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 524,
+    "user_id": "user_1393",
+    "timestamp": "2026-12-17T20:51:06",
+    "raw_text": "lỡ tay bấm chốt, c đừng lên đơn nha",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 4
+  },
+  {
+    "comment_id": 529,
+    "user_id": "user_1502",
+    "timestamp": "2026-12-17T20:51:55",
+    "raw_text": "quần đùi đen mỗi size 1 cái: M, L, XL",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "quần đùi",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 22,
+        "end": 23
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 29,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 32,
+        "end": 33
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 35,
+        "end": 37
+      }
+    ],
+    "level": 4
+  },
+  {
+    "comment_id": 533,
+    "user_id": "user_1329",
+    "timestamp": "2026-12-17T20:52:10",
+    "raw_text": "hốt 1 e bbi tee trắq s nhen sốp iu",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "bbi tee",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "trắq",
+        "start": 16,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "s",
+        "start": 21,
+        "end": 22
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 534,
+    "user_id": "user_1111",
+    "timestamp": "2026-12-17T20:52:48",
+    "raw_text": "1 cặp yem jen xah nhat m zs l, ib e lấy đc sau",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1 cặp",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "yem jen",
+        "start": 6,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "xah nhat",
+        "start": 14,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "m",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "l",
+        "start": 28,
+        "end": 29
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 540,
+    "user_id": "user_1246",
+    "timestamp": "2026-12-17T20:53:18",
+    "raw_text": "e đag pv, c lm e 1 gile ghj M o327725743",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "gile",
+        "start": 19,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "ghj",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 28,
+        "end": 29
+      },
+      {
+        "label": "SDT",
+        "text": "o327725743",
+        "start": 30,
+        "end": 40
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 542,
+    "user_id": "user_1246",
+    "timestamp": "2026-12-17T20:54:07",
+    "raw_text": "s ơi nhma ghi dơ lắm hả, z thoi đen i",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 548,
+    "user_id": "user_1246",
+    "timestamp": "2026-12-17T20:54:46",
+    "raw_text": "huhu lươg chưa về, bỏ e ra khỏi ds nhaa",
+    "intent": "HUY_DON",
+    "entities": [],
+    "level": 5
+  },
+  {
+    "comment_id": 553,
+    "user_id": "user_1896",
+    "timestamp": "2026-12-17T20:55:33",
+    "raw_text": "nếu đỏ hết thì rượu vang, maxi M 1, k có lun thì thoi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "rượu vang",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "label": "SP",
+        "text": "maxi",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 31,
+        "end": 32
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 33,
+        "end": 34
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 554,
+    "user_id": "user_1612",
+    "timestamp": "2026-12-17T20:56:17",
+    "raw_text": "áo 2 mặt 2 cái 2XL 22/2 đường số 2 Bình Hưng Hoà",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo 2 mặt",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SIZE",
+        "text": "2XL",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "22/2 đường số 2 Bình Hưng Hoà",
+        "start": 19,
+        "end": 48
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 559,
+    "user_id": "user_1339",
+    "timestamp": "2026-12-17T20:57:05",
+    "raw_text": "3 set 3 món 3XL 3/3 tổ 3 Tam Bình Vĩnh Long",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "set 3 món",
+        "start": 2,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "3XL",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "3/3 tổ 3 Tam Bình Vĩnh Long",
+        "start": 16,
+        "end": 43
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 563,
+    "user_id": "user_1880",
+    "timestamp": "2026-12-17T20:57:20",
+    "raw_text": "chị Đào lấy hồng phấn, e Cam lấy cam đất, quần culottes S hết, mỗi đứa 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "hồng phấn",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "cam đất",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "label": "SP",
+        "text": "quần culottes",
+        "start": 42,
+        "end": 55
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 56,
+        "end": 57
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 71,
+        "end": 72
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 566,
+    "user_id": "user_1484",
+    "timestamp": "2026-12-17T20:58:02",
+    "raw_text": "M lấy M nha, váy tennis đen, 1",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "váy tennis",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 29,
+        "end": 30
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 569,
+    "user_id": "user_1274",
+    "timestamp": "2026-12-17T20:58:10",
+    "raw_text": "s ơi s đen 1 pjm lụa, k phải m đâu nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "s",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 7,
+        "end": 10
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "pjm lụa",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "m",
+        "start": 29,
+        "end": 30
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 571,
+    "user_id": "user_1623",
+    "timestamp": "2026-12-17T20:58:31",
+    "raw_text": "dam so mitrang kemxl1hoi an0853606482",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "dam so mi",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "trang kem",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "xl",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 20,
+        "end": 21
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "hoi an",
+        "start": 21,
+        "end": 27
+      },
+      {
+        "label": "SDT",
+        "text": "0853606482",
+        "start": 27,
+        "end": 37
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 575,
+    "user_id": "user_1119",
+    "timestamp": "2026-12-17T20:58:59",
+    "raw_text": "hong phải 2 mà 1, hong phải L mà M, ghi thì đúng r",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 28,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 33,
+        "end": 34
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 36,
+        "end": 39
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 581,
+    "user_id": "user_1875",
+    "timestamp": "2026-12-17T20:59:52",
+    "raw_text": "áo trễ vai hủy, còn yếm jean vẫn lấy nha đừng hủy hết",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo trễ vai",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "yếm jean",
+        "start": 20,
+        "end": 28
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 582,
+    "user_id": "user_1582",
+    "timestamp": "2026-12-17T21:00:37",
+    "raw_text": "đơn e 3 món bớt nón bucket ra còn 2",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "nón bucket",
+        "start": 16,
+        "end": 26
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 588,
+    "user_id": "user_1011",
+    "timestamp": "2026-12-17T21:00:55",
+    "raw_text": "gửi cho mẹ e thay vì e nha, 31 Phan Đình Phùng Hà Tĩnh, mẹ xài số 0810.298.831",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "31 Phan Đình Phùng Hà Tĩnh",
+        "start": 28,
+        "end": 54
+      },
+      {
+        "label": "SDT",
+        "text": "0810.298.831",
+        "start": 66,
+        "end": 78
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 589,
+    "user_id": "user_1438",
+    "timestamp": "2026-12-17T21:01:12",
+    "raw_text": "hủy đen hủy trắng hủy luôn, nói chung là k mua gì hết",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 12,
+        "end": 17
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 591,
+    "user_id": "user_1487",
+    "timestamp": "2026-12-17T21:01:37",
+    "raw_text": "tưởng balo size bự, nhỏ xíu z thì thôi s khỏi lên đơn e nha",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "balo",
+        "start": 6,
+        "end": 10
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 594,
+    "user_id": "user_1828",
+    "timestamp": "2026-12-17T21:02:07",
+    "raw_text": "bom hàng thì kì nên e nói trc, e k lấy đơn AP09 nữa đâu",
+    "intent": "HUY_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AP09",
+        "start": 43,
+        "end": 47
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 597,
+    "user_id": "user_1420",
+    "timestamp": "2026-12-17T21:02:32",
+    "raw_text": "15 là áo phao hay áo khoác dù z, có đen L hk để e chốt",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "15",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "label": "SP",
+        "text": "áo phao",
+        "start": 6,
+        "end": 13
+      },
+      {
+        "label": "SP",
+        "text": "áo khoác dù",
+        "start": 18,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 36,
+        "end": 39
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 40,
+        "end": 41
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 599,
+    "user_id": "user_1488",
+    "timestamp": "2026-12-17T21:02:38",
+    "raw_text": "chốt KD305 giờ thì mấy ngày tới Cà Mau z s",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "KD305",
+        "start": 5,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Cà Mau",
+        "start": 32,
+        "end": 38
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 605,
+    "user_id": "user_1528",
+    "timestamp": "2026-12-17T21:03:04",
+    "raw_text": "hủy đơn có mất phí hk c, e tính lấy 2 măng tô",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 36,
+        "end": 37
+      },
+      {
+        "label": "SP",
+        "text": "măng tô",
+        "start": 38,
+        "end": 45
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 608,
+    "user_id": "user_1558",
+    "timestamp": "2026-12-17T21:03:23",
+    "raw_text": "đặt 1 boot cổ thấp nâu bò có đc thử ko ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "boot cổ thấp",
+        "start": 6,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "nâu bò",
+        "start": 19,
+        "end": 25
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 612,
+    "user_id": "user_1869",
+    "timestamp": "2026-12-17T21:03:31",
+    "raw_text": "hôm bữa lấy 2 cái đồ bộ mặc mát ghê c ơi",
+    "intent": "KHAC",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SP",
+        "text": "đồ bộ",
+        "start": 18,
+        "end": 23
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 614,
+    "user_id": "user_1457",
+    "timestamp": "2026-12-17T21:03:55",
+    "raw_text": "ai chốt DM12 r cho e xin cảm nhận vs",
+    "intent": "KHAC",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "DM12",
+        "start": 8,
+        "end": 12
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 617,
+    "user_id": "user_1509",
+    "timestamp": "2026-12-17T21:04:39",
+    "raw_text": "chốt đơn như máy luôn, 10 điểm cho c Lan",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 5
+  },
+  {
+    "comment_id": 620,
+    "user_id": "user_1711",
+    "timestamp": "2026-12-17T21:05:08",
+    "raw_text": "0 biết mua gì, vào ngắm c live thoi",
+    "intent": "KHAC",
+    "entities": [],
+    "level": 5
+  },
+  {
+    "comment_id": 624,
+    "user_id": "user_1302",
+    "timestamp": "2026-12-17T21:05:55",
+    "raw_text": "lm biếng gõ quá, như cũ nha c, legging đen M x2",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "legging",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 39,
+        "end": 42
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 43,
+        "end": 44
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 46,
+        "end": 47
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 630,
+    "user_id": "user_1431",
+    "timestamp": "2026-12-17T21:06:29",
+    "raw_text": "B27 27 2 xanh đậm 27 tuổi mặc đc mà ha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "B27",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "label": "SIZE",
+        "text": "27",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 9,
+        "end": 17
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 636,
+    "user_id": "user_1431",
+    "timestamp": "2026-12-17T21:06:48",
+    "raw_text": "o3751142o5, hẻm 27 Lý Thường Kiệt Rạch Giá, ship trc 27 tết",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "o3751142o5",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "hẻm 27 Lý Thường Kiệt Rạch Giá",
+        "start": 12,
+        "end": 42
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 642,
+    "user_id": "user_1431",
+    "timestamp": "2026-12-17T21:07:29",
+    "raw_text": "B27 lên 28 nha, 2 cái thì y z",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "B27",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "label": "SIZE",
+        "text": "28",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 16,
+        "end": 17
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 648,
+    "user_id": "user_1516",
+    "timestamp": "2026-12-17T21:07:55",
+    "raw_text": "vk kêu lấy 1 ao ba ba ma tim than xl ma chua biet mac vua ko, cu len don di",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "ao ba ba",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "tim than",
+        "start": 25,
+        "end": 33
+      },
+      {
+        "label": "SIZE",
+        "text": "xl",
+        "start": 34,
+        "end": 36
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 654,
+    "user_id": "user_1333",
+    "timestamp": "2026-12-17T21:08:20",
+    "raw_text": "e cọc 100k r đó, 1 áo dài cách tân đỏ M, còn thiếu thì cod Đồng Hới",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "áo dài cách tân",
+        "start": 19,
+        "end": 34
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 35,
+        "end": 37
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Đồng Hới",
+        "start": 59,
+        "end": 67
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 656,
+    "user_id": "user_1289",
+    "timestamp": "2026-12-17T21:09:11",
+    "raw_text": "tr ơi xanh cốm xink xỉu, e 1 S đầm maxi nhaaa, +84352744558",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh cốm",
+        "start": 6,
+        "end": 14
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 29,
+        "end": 30
+      },
+      {
+        "label": "SP",
+        "text": "đầm maxi",
+        "start": 31,
+        "end": 39
+      },
+      {
+        "label": "SDT",
+        "text": "+84352744558",
+        "start": 47,
+        "end": 59
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 662,
+    "user_id": "user_1845",
+    "timestamp": "2026-12-17T21:09:36",
+    "raw_text": "nãy hỏi be mà thoi e lấy bạc, ví dài, 1, Tuy Hoà",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "bạc",
+        "start": 25,
+        "end": 28
+      },
+      {
+        "label": "SP",
+        "text": "ví dài",
+        "start": 30,
+        "end": 36
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Tuy Hoà",
+        "start": 41,
+        "end": 48
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 665,
+    "user_id": "user_1250",
+    "timestamp": "2026-12-17T21:09:48",
+    "raw_text": "giay bup be 35 hay 36 ta... thoi 36 di, den 1 0376 754 773",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "giay bup be",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "den",
+        "start": 40,
+        "end": 43
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 44,
+        "end": 45
+      },
+      {
+        "label": "SDT",
+        "text": "0376 754 773",
+        "start": 46,
+        "end": 58
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 671,
+    "user_id": "user_1267",
+    "timestamp": "2026-12-17T21:09:57",
+    "raw_text": "1 cho e 1 cho nhỏ bạn, khăn choàng e đỏ nó ghi, gom về Ninh Bình 1 đơn thoi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "khăn choàng",
+        "start": 23,
+        "end": 34
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ",
+        "start": 37,
+        "end": 39
+      },
+      {
+        "label": "MAU",
+        "text": "ghi",
+        "start": 43,
+        "end": 46
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Ninh Bình",
+        "start": 55,
+        "end": 64
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 673,
+    "user_id": "user_1065",
+    "timestamp": "2026-12-17T21:10:37",
+    "raw_text": "e trc nha đừng để ai giựt áo măng tô be cuối cùng của e, L",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo măng tô",
+        "start": 26,
+        "end": 36
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 37,
+        "end": 39
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 57,
+        "end": 58
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 675,
+    "user_id": "user_1583",
+    "timestamp": "2026-12-17T21:10:59",
+    "raw_text": "dép lê trắng 39, nhầm, 40, 1 đôi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "dép lê",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 7,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "39",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "40",
+        "start": 23,
+        "end": 25
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 27,
+        "end": 28
+      }
+    ],
+    "level": 5
+  },
+  {
+    "comment_id": 678,
+    "user_id": "user_1583",
+    "timestamp": "2026-12-17T21:11:22",
+    "raw_text": "c ơi cho 2 đôi luôn, đôi kia đen 43 cho ox e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "43",
+        "start": 33,
+        "end": 35
+      }
+    ],
+    "level": 5
+  }
+]
