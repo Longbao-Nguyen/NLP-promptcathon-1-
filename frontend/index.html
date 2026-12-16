@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok Live Manager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><span class="logo">♪</span><span>Live Manager</span></div>
+    <div class="status" id="statusPill"><span class="dot"></span><span id="statusText">Chưa theo dõi</span></div>
+  </header>
+
+  <nav class="nav" id="nav">
+    <button class="nav-item active" data-tab="account"><span class="ico">👤</span><span>Tài khoản</span></button>
+    <button class="nav-item" data-tab="stats"><span class="ico">📊</span><span>Thống kê</span></button>
+    <button class="nav-item" data-tab="products"><span class="ico">🛍</span><span>Sản phẩm</span></button>
+    <button class="nav-item" data-tab="raw"><span class="ico">{ }</span><span>Luồng raw</span></button>
+    <button class="nav-item" data-tab="orders"><span class="ico">🧾</span><span>Đơn hàng</span></button>
+  </nav>
+
+  <main>
+    <!-- 1. TÀI KHOẢN -->
+    <section class="tab active" id="tab-account">
+      <h2>Tài khoản TikTok</h2>
+      <div class="card">
+        <label for="username">ID TikTok</label>
+        <div class="row">
+          <div class="grow"><input id="username" placeholder="vd: nguyenvana_live" autocomplete="off"></div>
+          <button class="btn" id="btnCheck">Kiểm tra</button>
+        </div>
+        <div id="liveResult" class="live-result"></div>
+        <div class="row">
+          <button class="btn primary" id="btnTrack">Bắt đầu theo dõi</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Nguồn dữ liệu</h3>
+        <label for="mode">Chế độ</label>
+        <select id="mode">
+          <option value="demo">Demo (dữ liệu giả lập)</option>
+          <option value="backend">Backend thật</option>
+        </select>
+        <div style="height:12px"></div>
+        <label for="apiBase">Địa chỉ backend</label>
+        <input id="apiBase" placeholder="http://localhost:8000" autocomplete="off">
+        <p class="muted small">
+          Backend cần 2 endpoint: <code>GET /api/live/status?username=</code> trả về <code>{"live": 0|1}</code>
+          và <code>GET /api/live/stream?username=</code> (SSE, mỗi message là 1 sự kiện JSON). Chi tiết trong <code>frontend/README.md</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. THỐNG KÊ -->
+    <section class="tab" id="tab-stats">
+      <h2>Thống kê live</h2>
+      <div class="grid-4">
+        <div class="stat"><div class="label">Tổng sự kiện</div><div class="val" id="sTotal">0</div></div>
+        <div class="stat"><div class="label">Comment</div><div class="val" id="sComment">0</div></div>
+        <div class="stat"><div class="label">Lượt mua</div><div class="val" id="sBuy">0</div></div>
+        <div class="stat accent"><div class="label">Tỉ lệ mua / comment</div><div class="val" id="sRate">0%</div></div>
+      </div>
+
+      <div class="card">
+        <div class="between">
+          <h3>Cơ cấu sự kiện</h3>
+          <span class="muted small" id="sPeople"></span>
+        </div>
+        <div class="bar" id="sBar"></div>
+        <div class="legend">
+          <span><i class="sw cyan"></i>Comment thường</span>
+          <span><i class="sw pink"></i>Mua</span>
+          <span><i class="sw grey"></i>Khác</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Theo sản phẩm</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Mã</th><th>Sản phẩm</th><th class="num">Lượt mua</th><th class="num">Số lượng</th><th class="num">Giá trị chốt</th></tr></thead>
+            <tbody id="sProductBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SẢN PHẨM -->
+    <section class="tab" id="tab-products">
+      <div class="between">
+        <h2>Danh mục sản phẩm <span class="count" id="productCount">0</span></h2>
+      </div>
+      <div class="card">
+        <h3 id="pFormTitle">Thêm sản phẩm</h3>
+        <form id="productForm" class="form-grid" autocomplete="off">
+          <div>
+            <label for="pCode">Mã (từ khoá trong comment)</label>
+            <input id="pCode" placeholder="vd: A01" maxlength="20" required>
+          </div>
+          <div>
+            <label for="pName">Tên sản phẩm</label>
+            <input id="pName" placeholder="vd: Son môi lì" required>
+          </div>
+          <div>
+            <label for="pPrice">Giá (đ)</label>
+            <input id="pPrice" type="number" min="0" step="1" placeholder="129000" required>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn ghost" id="pCancel" hidden>Huỷ</button>
+            <button type="submit" class="btn primary" id="pSubmit">Thêm</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <input id="productSearch" placeholder="Tìm theo mã hoặc tên…" class="search">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Mã</th><th>Tên</th><th class="num">Giá</th><th></th></tr></thead>
+            <tbody id="productBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LUỒNG RAW -->
+    <section class="tab" id="tab-raw">
+      <div class="between">
+        <h2>Luồng dữ liệu raw <span class="count" id="rawCount">0 dòng</span></h2>
+      </div>
+      <div class="card">
+        <div class="row wrap">
+          <select id="rawFilter" class="w-auto">
+            <option value="all">Tất cả</option>
+            <option value="comment">Comment</option>
+            <option value="purchase">Mua</option>
+            <option value="gift">Gift</option>
+            <option value="like">Like</option>
+            <option value="join">Join</option>
+            <option value="other">Khác</option>
+            <option value="system">Hệ thống</option>
+            <option value="invalid">Lỗi parse</option>
+          </select>
+          <button class="btn" id="btnPause">Tạm dừng</button>
+          <button class="btn ghost" id="btnClearRaw">Xoá log</button>
+        </div>
+      </div>
+      <div class="card">
+        <label for="rawInput">Nạp dữ liệu thủ công (JSON một đối tượng, mảng, hoặc mỗi dòng một JSON)</label>
+        <textarea id="rawInput" rows="4" placeholder='{"type":"comment","user":{"id":"1","nickname":"An"},"text":"chốt A01 x2"}'></textarea>
+        <div class="row" style="margin-top:10px">
+          <button class="btn primary" id="btnRawLoad">Nạp</button>
+        </div>
+      </div>
+      <div class="log" id="rawLog"></div>
+    </section>
+
+    <!-- 5. ĐƠN HÀNG -->
+    <section class="tab" id="tab-orders">
+      <div class="between">
+        <h2>Đơn hàng</h2>
+        <div class="seg" id="orderSeg">
+          <button class="on" data-view="complete">Hoàn thiện <b id="cntComplete">0</b></button>
+          <button data-view="draft">Nháp <b id="cntDraft">0</b></button>
+        </div>
+      </div>
+      <p class="muted small">Đơn hoàn thiện có đủ: sản phẩm (trong danh mục), tên, SĐT hợp lệ, địa chỉ. Đơn nháp liệt kê thông tin còn thiếu.</p>
+      <div id="orderList" class="order-list"></div>
+    </section>
+  </main>
+</div>
+
+<div id="toasts" class="toasts"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
