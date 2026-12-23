@@ -1,0 +1,702 @@
+[
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Thật tuyệt vời...!!!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "mỹ đã tuột dốc quá nhiều rồi, giờ muốn vực dậy cũng rất khó",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Coi dịch là giặc. Đã mang tên đó mà xâm nhập VN thì phải đầu hàng hoặc cút xéo. VN luôn tự hào!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Sevila đoạt cúp sau loạt đá luân lưu nha",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Angelina Jolie có đôi bàn tay nổi gân guốc quá!",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "\"Tôi không biết bà ấy làm thế nào để xử lý gã ấy, chỉ thấy đánh bùm bùm\".",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "tấm hình này chắc bộ nhớ máy tính chứa được 1 tấm",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không trung sẽ không còn yên tĩnh",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Dí súng vào người khác bóp cò, đạn ko nổ, ko thuộc trường hợp có tính côn đồ !? Bó tay luônĐề nghị giảm án cho anh Đi",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tui cực sợ rắn nhưng khi xem clip này tui lại cực mắc cười xD",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Phản ánh một thực tế khoảng cách giàu nghèo ngày càng lớn. Vẫn còn nhiều đứa trẻ không biết bánh trung thu là gì. Chạnh lòng.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Messi vẫn chơi hay nhất trận.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ở đâu cũng có những kẻ dở hơi!",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Kia - Soluto thì thiếu tí tẹo.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "May là rắn không có độc không thì cá gặp diêm vương rồi",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Thích vụ ko tạo scandal!",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Có lẽ đây là lý do nhiều người miền nam có màu da sạm hơn đồng bào miền bắc,vì mọi món đều cho chút đường.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mong chính quyền thành phố dẹp hết giang hồ cho mọi người được nhờ.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Biden - Harris sẽ thắng.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Xinh đẹp,tài giỏi,có trình độ,hiểu biết rộng nên đi làm diễn viên.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "CẢM ƠN TẤT CẢ CÁC BẠN , CHÚNG TÔI VÔ CÙNG BIẾT ƠN VÀ YÊU MẾN CÁC BẠN :VN:",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Bàn tay nhanh nhẹn quá, chúc mừng chú, gia đình là quan trọng nhất",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cái đầm cửa Hà kiều anh trông nhạt nhẽo quá !",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cũng đẹp",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Sĩ quan này rất thẳng thắn và mạnh mẽ. Tôi hy vọng Biden sẽ trở thành tân tổng thống của Hoa Kỳ",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Hở ra 1 cái là kêu gọi hi sinh kinh tế, làm gì thì cũng phải hợp lí , chống dịch là để sống nhưng ko có kinh tế thì sống kiểu gì",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Lần đầu tiên quê hương Ninh Bình của mình có thí sinh vào chung kết. Chúc cháu thành công mang vinh quang về",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chúc mừng và cảm ơn các bạn. Hy vọng Netflix sẽ mua bản quyền phát hành online toàn thế giới phim RÒM để tụi mình có thể thưởng thức.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Vậy mà ở London thì người dân lại biểu tình đòi tháo khẩu trang ra.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tôi không thể để cậu ấy rời CLB. Messi là cầu thủ hay nhất mọi thời đại và đội bóng cần cậu ấy. Sở hữu Messi là một sự đảm bảo thành công.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Học đại học còn có mấy bạn vô ý thức, quan trọng con người thôi",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Quê hương đất Quảng rất tự hào và kiên cường trong mọi thời kỳ, sinh ra những anh kiệt làm rạng rỡ đất Việt. Cảm ơn các tác giả.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "ngoại ngữ như tiếng mẹ đẻ thôi,",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Trong cuộc sống của con người, tôi cũng rất ghét những đứa con to xác nhưng luôn lười biếng và ăn bám trên thân xác những cha mẹ gầy guộc.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mấy kiểu này ở Việt Nam bán lâu rồi",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Các thanh thiếu niên ngày càng dễ dãi nhưng thiếu kiến thức phòng tránh hoặc quá chủ quan dẫn đến những hệ lụy không tốt.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không phải nặng,chỉ đơn giản các bé không học trước lớp 1 thì sẽ không học kịp nổi chương trình mà thôi",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không mợ thì chợ vẫn đông",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Khả năng bên trong lõi mặt trời có sự sống cấp cao? ngược lại với trái đất, trong lõi của mặt trời lại rất át mẻ",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Khả năng 99% Trump vẫn sẽ được tín nhiệm và tái đắc cử.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Phải sửa chữa thôi bởi vì những vật trưng bầy mỹ thuật trong tòa nhà ko còn mỹ thuật nữa thì sẽ ko phải là viện bảo tàng mỹ thuật.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tốt nhất hãy gửi bé vào 1 cơ sở thiện nguyện nào đó ít nhất bé sẽ có đc 1 cuộc sống như 1 con người, được ăn được học",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Đọc báo thấy Binden hơn Trump tất cả các mặt. Từ tấm lòng nhân ái cho đến sự ủng hộ của tất cả",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Đề nghị các bác trả lại tên cho em là Trái Nước nhá.......",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Phải làm gắt gao ngay từ sân bay kẻo ra cộng đồng thật nguy hiểm :(",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cách ly vĩnh viễn khỏi xã hội. Mong các cháu lớn và lên xóa sạch kỹ ức đau khổ này",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Wakanda Forever! Di sản của anh sẽ tiếp tục được tiếp nối siêu anh hùng của người da màu.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cá to quá nên thả nó về tự nhiên đi anh.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Quan trọng là linh kiện thay thế sau khi hết hạn bảo hành.cái này thì bạn chọn fadil là ok nhất.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chuyện ly kỳ..!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nhật hàn thì cũng vn lắp ráp thôi. Thế giới phẳng rồi. Khoảng cách không còn xa nhau đâu.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "một sự cố hy hữu",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "accent cụ nhé. Nhìn xe kiểu Châu âu, dáng đẹp, công nghệ tốt",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "nên cho phép chọn đóng 1 lần hoặc nhiều lần để người dân lựa chọn",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chúc anh và cháu thật nhiều sức khỏe, hạnh phúc để đạt được thành quả trong cuộc sống và học tập của cháu.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cứ VIOS mà múc bác. Toyota number one. Rất đẳng cấp.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tôi ủng hộ ông Trump, mong ông được thêm một nhiệm kỳ nữa",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "quá coi thường pháp luật, hôm nay nhìn kỹ mới thấy trước giờ toàn uống bia giả, hệ thống phân phối của nó phải nói quá dữ",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cầu mong mọi người bình an! Việt Nam cố lên! Đất nước chiến thắng!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không hiểu sao thành phố bố trí khu tạm cư cho người dân chờ đền bù giải tỏa lại là những nơi này.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Định nghĩa diện tích là một nửa tích của chiều cao và chiều dài cạnh đáy.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Lúc đầu xe bồn chạy khá chậm nhưng không hiểu vì sao lại không dừng khi đèn đỏ mà chạy luôn vậy",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nếu dùng đinh đã không tồn tại đến ngày nay.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cảm ơn vì 1 bài viết quá chất lượng",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Dã man quá, mất hết nhân tính rồi. Xin chia buồn cùng gia đình nạn nhân.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Thuỳ Dung đẹp sx",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ngoài clb HN thấy chuyên nghiệp. Phần còn lại thấy như giải bóng đá phố huyện.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mấy ae cứ chê bai hoài Basa cũng khớ khớ hơn schalke rồi đó. :')",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Kính chúc Tổng Thống Trump mau bình phục, đắc cử nhiệm kỳ 2 .",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không bán vàng chị ơi. Vàng tăng trong 3 năm tới sẽ gấp đôi tài sản. Sau 3 năm nữa bán là ok.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Trận hôm quá hay thật, tiến lên Barca.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mình ăn duy nhất đồ có màu đen là bánh gai.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Làm sao các cô phản ứng kịp.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "trong khi mình thì kiếm 1 bé không ra. thật là đau lòng.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Đây chính xác là nơi cr7 nên đến thể hiện đẳng cấp.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cám ơn các anh, cám ơn sự hỗ trợ của người dân! Xem clip thấy hồi hộp quá chỉ lo bên trong xe nó bắn trả.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Bầu trời đỏ do tán xạ ánh sáng này rất giống với bầu trời đỏ của sao Hỏa!",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Roland Garros khởi tranhGặp thời tiết lạnh khó khăn quá chừngNadal thần tượng của mìnhBảo vệ ngôi báu thiệt tình khó đây!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mình tập vầy:- Đi bộ 2p- chạy 5p- đi bộ 2pxong là hết xí quách!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cảnh báo ầm ầm thế mà vẫn có người ăn, sợ thật",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cầu mong ông sớm khỏe mạnh",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Đồng ý với phương án 10 ngày điều chỉnh 1 lần.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nỗ lực tuyệt vọng chẳng thể níu kéo cuộc tình khi nàng đã quyết ra đi cùng người tình mới...",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Con ruột mình sinh ra mà vẫn chưa đc vầy...thật ngưỡng mộ anh Cường",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "300tr mua đc nhiều xe khác có tiện ích và đông cơ tốt hơn i10. Bản sedan 2018.2019 ngon mới đc 300tr",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Doanh số các loại đồ uống không cồn tăng thì kèm theo bệnh tật cũng tăng lên nhưng chẳng ai quan tâm đến nên vẫn dùng quá mức.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tôi luôn theo dõi các em thi đấu nhưng thua bạc nhược như trận vừa rồi thì chắc chuyển kênh khác.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Hãy giảm nữa và ôm cua vòng ra biển lại đi Noul",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Một cách giải quyết vấn đề rất hay. Vừa làm được việc nhà vừa thỏa đam mê và học được bài học kiếm tiền.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Hic...tu vi của con Trê này chéc cũng được 50 năm...chưa kịp thành tinh đã bị thịt...",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Các đập như thế này nên có lan can an toàn hai bên khi nước lũ lớn thì đỡ nguy hiểm hơn.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "nghe có vẻ căng nhỉ",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Thu hồi gấp và cấm bán các sản phẩm này ngay chứ ?",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Con Tu Hú ở Việt Nam !",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Lúa thu đông đang trỗ. Lại bị ảnh hưởng",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tôi muốn nhà sx quay lại mẫu điện thoại như trong video. Nhìn nó mới đúng đẳng cấp của con nhà giàu.kkk",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "tại sao nó cứ cháy mãi thế nhỉ",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Kona 2.0 DB phải so sánh với Kia seltos pre 1.4 T chứ nhỉ, so sánh này khẩm khiễng quá",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tầm tiền này Vios là số 1.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Phương Oanh trông gần giống Phạm Băng Băng rồi!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nghe các bạn online phán mất mệt..hông ai sát đánh bắt sát sinh lấy gì cho mấy bạn ăn vậy? Chỉ là tai nạn thôi nha mấy thánh online",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Thành quả của Trump đều bị Covid 19 hủy hết. Đây là hậu quả sai làm của Trump.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không biết tốt xấu thế nào nhưng sự thật là từ hồi có xe Hàn thì xe Nhật mới chịu thay đổi mẫu mã, tăng options cho người tiêu dùng.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Pha đột phá phút 50 quá đẹp, đúng chuẩn thương hiệu M10!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chuyến bay cuối cùng",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tôi không thấy hay gì cả. Có lẽ gu âm nhạc của tôi không thích thể loại này. Nghe một hai lần dễ bị stress lắm.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cứ nhìn các cuộc tập họp người và không đeo khẩu trang trong mùa bầu cử thì cũng hiểu vì sao Mĩ đứng nhất thế giới về dịch bệnh Covid 19",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Điểm sàn tăng 2 điểm thì tình hình năm nay phải 24 điểm trở lên mới hy vọng trúng tuyển đại học Ngân hàng.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ý trời đang không cho Trump đắc cử",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "800 thì chọn santafe máy dầu 2015-2016",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ở tuổi 74, thật sự là rất đáng lo ngại về sức khỏe cho ông, vì Covid- 19 tấn công mạnh vào người già chứ không phải tấn công TT...",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Quá rẻ cho 2 mạng người",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Hi vọng cậu thành công cùng pháo thủ nhé , arteta",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nghe bọ biển thì ko dám ăn nhưng nghe cùng họ tôm thì có dịp thử cũng đc đấy nhỉ",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Việc trồng cây bảo vệ rừng nên đặt lên hàng ưu tiên",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Châu Âu làm ra Airbus, những chiếc máy bay tuyệt vời. Trình độ công nghệ thực sự vượt xa Nhật. Tất nhiên oto Đức/Âu cũng ăn đứt Nhật rồi.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nhìn cái mặt đã đủ hiểu rồi",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Hy vọng ông mau bình phuc",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cá thu thành tinh rồi.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ôi tiền nhiều quá! Chia nhau rung đùi ngồi đếm còn gì sướng hơn :D",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cứ xe Nhật mà đi cho nó lành. Còn muốn mẫu mã optin này nọ thì nên mua xe Trung Quốc, về khoản này thì xe Hàn cũng không so được",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cách tân đồng phục theo kiểu hình 2 thì miễn đi!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mẹc đi bộ vuốt râu là có thật, ăn hôi pen là có thật luôn.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Quá tuyệt vờiChúc mừng 6 em",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Mình hãy xem giá con tiguan của vw kìa. Chỉ hơn 500tr.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ghét nhất suốt ngày nhận những cuộc gọi mời đi hội thảo, rồi mua bảo hiểm này nọ. Ghét kinh khủng khiếp!!!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Xem lại hóa chất trong màu vẻ.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tước quyền nuôi con Vĩnh viễn, cấm không được lại gần trong khoảng cách 50m.để tránh khơi dậy nỗi ám ảnh",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chúng ta lại có nguy cơ đánh mất một tài sản văn hóa trăm năm! Xây mới rất dễ chứ bảo tồn giá trị trăm năm rất khó.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Đây hoàn toàn là lỗi từ phía các công ty tài chính khi không phân biệt được những hồ sơ vay vốn kia là giả.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Nhan sắc đời thường (ảnh cuối) bình thường quá. Tóc khô xấu. Hy vọng em sẽ hoàn thiện bản thân.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Ý kiến này rất hợp lý và hợp tình, vì năm nay, chủ đề chính vẫn là COVID 19Chúc nước anh em Cuba luôn vững mạnh và phát triển",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "i10 đi cho nó máu bác ạ, nhỏ gọn đi trong nội thành hoặc đi công tác gần xa đều đầm chắc,suýt soát đầu phân khúc cứ chọn i10 là đạt điểm 10",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Cầu mong thế giới bình an!",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "2 con ăn khỏe nhanh nhớn nhé.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "bác sỹ việt nam tuyệt vời quá",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "cá nhân mình thích chị Irina người Nga hơn. trc đây mình ko bỏ sót 1 tin nào về cập đôi đó, tiếc quá.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Không thể tin được, sao lại tồn tại những loại cầm thú như thế này.",
+    "suggested_intent": "HOI_THONG_TIN"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Chúc 2 cháu mạnh khoẻ.",
+    "suggested_intent": "KHAC"
+  },
+  {
+    "source": "tarudesu/ViCTSD",
+    "text": "Tâm hồn người nghệ sĩ nhạy cảm, mong manh tựa dây đàn. Để người khác hiểu được họ cũng là một thách thức.",
+    "suggested_intent": "KHAC"
+  }
+]

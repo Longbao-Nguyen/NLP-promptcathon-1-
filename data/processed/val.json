@@ -1,0 +1,5252 @@
+[
+  {
+    "comment_id": 3,
+    "user_id": "user_0087",
+    "timestamp": "2026-12-16T20:00:15",
+    "raw_text": "đặt 1 chân váy xếp ly đen sz L nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "chân váy xếp ly",
+        "start": 6,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 29,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 10,
+    "user_id": "user_0087",
+    "timestamp": "2026-12-16T20:01:17",
+    "raw_text": "bỏ chân váy xếp ly đen lấy trắng giúp e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "chân váy xếp ly",
+        "start": 3,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 27,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "comment_id": 15,
+    "user_id": "user_0087",
+    "timestamp": "2026-12-16T20:01:40",
+    "raw_text": "e lấy thêm 1 chân váy xếp ly trắng sz S nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "chân váy xếp ly",
+        "start": 13,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 38,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "comment_id": 25,
+    "user_id": "user_0137",
+    "timestamp": "2026-12-16T20:03:27",
+    "raw_text": "chốt QJ02 jean ôm 0980434381",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "QJ02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "jean ôm",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0980434381",
+        "start": 18,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 29,
+    "user_id": "user_0137",
+    "timestamp": "2026-12-16T20:03:51",
+    "raw_text": "không lấy xanh đậm nữa, đổi sang đen nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 33,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 39,
+    "user_id": "user_0137",
+    "timestamp": "2026-12-16T20:04:40",
+    "raw_text": "e lấy thêm 1 jean ôm đen sz 29 nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "jean ôm",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "29",
+        "start": 28,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 45,
+    "user_id": "user_0139",
+    "timestamp": "2026-12-16T20:05:05",
+    "raw_text": "shop ơi cho e 1 polo đen sz XXL nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SP",
+        "text": "polo",
+        "start": 16,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 49,
+    "user_id": "user_0379",
+    "timestamp": "2026-12-16T20:05:16",
+    "raw_text": "bạn ơi e lấy 0791477001 nâu chân váy 3 size L nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0791477001",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SP",
+        "text": "chân váy",
+        "start": 28,
+        "end": 36
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 37,
+        "end": 38
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 44,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "comment_id": 51,
+    "user_id": "user_0413",
+    "timestamp": "2026-12-16T20:05:22",
+    "raw_text": "chị ơi chốt size Freesize kính râm thời trang đen 0911352318 nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 26,
+        "end": 45
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 46,
+        "end": 49
+      },
+      {
+        "label": "SDT",
+        "text": "0911352318",
+        "start": 50,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "comment_id": 52,
+    "user_id": "user_0241",
+    "timestamp": "2026-12-16T20:05:38",
+    "raw_text": "shop ơi lấy e 1 size XXL đc KĐT Vinhomes Grand Park Q9 xám quần jogger nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "KĐT Vinhomes Grand Park Q9",
+        "start": 28,
+        "end": 54
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 55,
+        "end": 58
+      },
+      {
+        "label": "SP",
+        "text": "quần jogger",
+        "start": 59,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "comment_id": 58,
+    "user_id": "user_0139",
+    "timestamp": "2026-12-16T20:05:52",
+    "raw_text": "sdt e 0867574887 ship 88 Cách Mạng Tháng 8 Q3 nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0867574887",
+        "start": 6,
+        "end": 16
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "88 Cách Mạng Tháng 8 Q3",
+        "start": 22,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "comment_id": 64,
+    "user_id": "user_0326",
+    "timestamp": "2026-12-16T20:06:14",
+    "raw_text": "c ơi chốt AK01 đen L và 2 áo hoodie trắng M",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AK01",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "áo hoodie",
+        "start": 26,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 36,
+        "end": 41
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 42,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "comment_id": 65,
+    "user_id": "user_0337",
+    "timestamp": "2026-12-16T20:06:16",
+    "raw_text": "ao 2 day trang L 2 cai 0946337688 45 nguyen trai q5",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao 2 day",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "trang",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SDT",
+        "text": "0946337688",
+        "start": 23,
+        "end": 33
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "45 nguyen trai q5",
+        "start": 34,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "comment_id": 72,
+    "user_id": "user_0542",
+    "timestamp": "2026-12-16T20:06:47",
+    "raw_text": "mẫu mặc xinh quá trời",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 73,
+    "user_id": "user_0392",
+    "timestamp": "2026-12-16T20:07:03",
+    "raw_text": "đặt mã GI03 2 38 đen 0382954007 giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GI03",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SIZE",
+        "text": "38",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0382954007",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 81,
+    "user_id": "user_0295",
+    "timestamp": "2026-12-16T20:09:10",
+    "raw_text": "chị ơi lấy kem 1 q12 sz S mã AT08 nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "kem",
+        "start": 11,
+        "end": 14
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "q12",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "MA",
+        "text": "AT08",
+        "start": 29,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "comment_id": 83,
+    "user_id": "user_0063",
+    "timestamp": "2026-12-16T20:09:21",
+    "raw_text": "chốt GI01 giay trang 0702041263",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GI01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "giay trang",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0702041263",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 88,
+    "user_id": "user_0063",
+    "timestamp": "2026-12-16T20:10:09",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu đen",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 90,
+    "user_id": "user_0579",
+    "timestamp": "2026-12-16T20:10:21",
+    "raw_text": "short jean đen bao nhiêu tiền thế ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "short jean",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 11,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "comment_id": 96,
+    "user_id": "user_0063",
+    "timestamp": "2026-12-16T20:11:10",
+    "raw_text": "thôi e không lấy nữa ạ, hủy giúp e",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 106,
+    "user_id": "user_0372",
+    "timestamp": "2026-12-16T20:12:19",
+    "raw_text": "ad ơi cho mình đầm hoa nhí 2 size L trắng",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "đầm hoa nhí",
+        "start": 15,
+        "end": 26
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 34,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 36,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "comment_id": 107,
+    "user_id": "user_0003",
+    "timestamp": "2026-12-16T20:12:22",
+    "raw_text": "ad ơi đặt 1 vay babydoll trắng sz L ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SP",
+        "text": "vay babydoll",
+        "start": 12,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 25,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 34,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 113,
+    "user_id": "user_0003",
+    "timestamp": "2026-12-16T20:13:29",
+    "raw_text": "gửi về Nha Trang nhé shop, 0988469788",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Nha Trang",
+        "start": 7,
+        "end": 16
+      },
+      {
+        "label": "SDT",
+        "text": "0988469788",
+        "start": 27,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "comment_id": 119,
+    "user_id": "user_0385",
+    "timestamp": "2026-12-16T20:13:56",
+    "raw_text": "bạn ơi lấy hồng set ngu Biên Hòa Đồng Nai 3 M nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "hồng",
+        "start": 11,
+        "end": 15
+      },
+      {
+        "label": "SP",
+        "text": "set ngu",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Biên Hòa Đồng Nai",
+        "start": 24,
+        "end": 41
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 42,
+        "end": 43
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 44,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "comment_id": 123,
+    "user_id": "user_0107",
+    "timestamp": "2026-12-16T20:14:17",
+    "raw_text": "em ơi chốt 1 short jean trắng sz L nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "short jean",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 24,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 33,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 130,
+    "user_id": "user_0107",
+    "timestamp": "2026-12-16T20:15:16",
+    "raw_text": "0981807567 88 Cách Mạng Tháng 8 Q3 c ơi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0981807567",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "88 Cách Mạng Tháng 8 Q3",
+        "start": 11,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 133,
+    "user_id": "user_0194",
+    "timestamp": "2026-12-16T20:15:39",
+    "raw_text": "đặt 3 cái quan jean om size 30 màu xanh nhạt 0359510882",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "quan jean om",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "30",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "label": "MAU",
+        "text": "xanh nhạt",
+        "start": 35,
+        "end": 44
+      },
+      {
+        "label": "SDT",
+        "text": "0359510882",
+        "start": 45,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "comment_id": 135,
+    "user_id": "user_0107",
+    "timestamp": "2026-12-16T20:15:54",
+    "raw_text": "cho e hủy đơn nãy nha shop",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 136,
+    "user_id": "user_0629",
+    "timestamp": "2026-12-16T20:15:58",
+    "raw_text": "shop ơi tui cheo còn size Freesize không ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "tui cheo",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 26,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 139,
+    "user_id": "user_0583",
+    "timestamp": "2026-12-16T20:16:27",
+    "raw_text": "shop có ship cod không ạ",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 141,
+    "user_id": "user_0024",
+    "timestamp": "2026-12-16T20:16:30",
+    "raw_text": "chốt PK02 mắt kính 0911174432",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "PK02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "mắt kính",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "label": "SDT",
+        "text": "0911174432",
+        "start": 19,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "comment_id": 144,
+    "user_id": "user_0336",
+    "timestamp": "2026-12-16T20:16:57",
+    "raw_text": "2 sandal nâu sz 37, sdt 0326628185",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "sandal",
+        "start": 2,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "37",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "label": "SDT",
+        "text": "0326628185",
+        "start": 24,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 147,
+    "user_id": "user_0024",
+    "timestamp": "2026-12-16T20:17:17",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu đen",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 148,
+    "user_id": "user_0034",
+    "timestamp": "2026-12-16T20:17:28",
+    "raw_text": "chốt GI01 giày sneaker 0936978043",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GI01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "giày sneaker",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "label": "SDT",
+        "text": "0936978043",
+        "start": 23,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "comment_id": 153,
+    "user_id": "user_0024",
+    "timestamp": "2026-12-16T20:18:14",
+    "raw_text": "e lấy thêm 1 mắt kính trắng sz Freesize nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "mắt kính",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 22,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 31,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "comment_id": 155,
+    "user_id": "user_0009",
+    "timestamp": "2026-12-16T20:18:28",
+    "raw_text": "chốt QT02 quan tui hop 0833601610",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "QT02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "quan tui hop",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "label": "SDT",
+        "text": "0833601610",
+        "start": 23,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "comment_id": 158,
+    "user_id": "user_0034",
+    "timestamp": "2026-12-16T20:18:39",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu trắng",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 32,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "comment_id": 162,
+    "user_id": "user_0438",
+    "timestamp": "2026-12-16T20:19:15",
+    "raw_text": "đặt áo nỉ 2 XL về Gò Vấp be 0978259209",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo nỉ",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 12,
+        "end": 14
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Gò Vấp",
+        "start": 18,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 25,
+        "end": 27
+      },
+      {
+        "label": "SDT",
+        "text": "0978259209",
+        "start": 28,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 166,
+    "user_id": "user_0009",
+    "timestamp": "2026-12-16T20:19:42",
+    "raw_text": "không lấy nâu nữa, đổi sang xanh rêu nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "xanh rêu",
+        "start": 28,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 169,
+    "user_id": "user_0034",
+    "timestamp": "2026-12-16T20:19:51",
+    "raw_text": "thôi e không lấy nữa ạ, hủy giúp e",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 172,
+    "user_id": "user_0416",
+    "timestamp": "2026-12-16T20:20:09",
+    "raw_text": "c ơi chốt AT07 đỏ đô M và 2 quan jean om xanh đậm 31",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AT07",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 26,
+        "end": 27
+      },
+      {
+        "label": "SP",
+        "text": "quan jean om",
+        "start": 28,
+        "end": 40
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 41,
+        "end": 49
+      },
+      {
+        "label": "SIZE",
+        "text": "31",
+        "start": 50,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "comment_id": 178,
+    "user_id": "user_0009",
+    "timestamp": "2026-12-16T20:21:02",
+    "raw_text": "shop ơi hủy đơn vừa đặt nha, e đặt nhầm",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 184,
+    "user_id": "user_0015",
+    "timestamp": "2026-12-16T20:22:02",
+    "raw_text": "chốt QJ02 quần bò ôm 0980013041",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "QJ02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "quần bò ôm",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0980013041",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 185,
+    "user_id": "user_0321",
+    "timestamp": "2026-12-16T20:22:09",
+    "raw_text": "bạn ơi lấy 0982784948 xanh nhạt Hải Châu Đà Nẵng 1 sooc jean giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0982784948",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "xanh nhạt",
+        "start": 22,
+        "end": 31
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Hải Châu Đà Nẵng",
+        "start": 32,
+        "end": 48
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 49,
+        "end": 50
+      },
+      {
+        "label": "SP",
+        "text": "sooc jean",
+        "start": 51,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "comment_id": 187,
+    "user_id": "user_0015",
+    "timestamp": "2026-12-16T20:22:37",
+    "raw_text": "cho e đổi sang sz 28 màu xanh đậm ạ",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "28",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 25,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "comment_id": 190,
+    "user_id": "user_0562",
+    "timestamp": "2026-12-16T20:23:03",
+    "raw_text": "Có lẽ đây là lý do nhiều người miền nam có màu da sạm hơn đồng bào miền bắc,vì mọi món đều cho chút đường.",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 196,
+    "user_id": "user_0449",
+    "timestamp": "2026-12-16T20:23:37",
+    "raw_text": "lấy e 2 cái quần jean size 32 màu xám khói 0904672058",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "quần jean",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "32",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "xám khói",
+        "start": 34,
+        "end": 42
+      },
+      {
+        "label": "SDT",
+        "text": "0904672058",
+        "start": 43,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "comment_id": 200,
+    "user_id": "user_0509",
+    "timestamp": "2026-12-16T20:24:25",
+    "raw_text": "áo hoodie màu xám tiêu size XXL giá bao nhiêu vậy c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo hoodie",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "xám tiêu",
+        "start": 14,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 204,
+    "user_id": "user_0198",
+    "timestamp": "2026-12-16T20:25:03",
+    "raw_text": "c ơi cho e về Quận 1 mu luoi trai 3 trắng 0946620229 sz Freesize nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Quận 1",
+        "start": 14,
+        "end": 20
+      },
+      {
+        "label": "SP",
+        "text": "mu luoi trai",
+        "start": 21,
+        "end": 33
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 34,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 36,
+        "end": 41
+      },
+      {
+        "label": "SDT",
+        "text": "0946620229",
+        "start": 42,
+        "end": 52
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 56,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "comment_id": 206,
+    "user_id": "user_0257",
+    "timestamp": "2026-12-16T20:25:17",
+    "raw_text": "ad ơi đặt 0862877177 L 3 bộ thể thao nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0862877177",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "SP",
+        "text": "bộ thể thao",
+        "start": 25,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 210,
+    "user_id": "user_0548",
+    "timestamp": "2026-12-16T20:25:40",
+    "raw_text": "mã QT02 có màu đen ko shop",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "QT02",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 15,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "comment_id": 217,
+    "user_id": "user_0181",
+    "timestamp": "2026-12-16T20:26:21",
+    "raw_text": "em ơi chốt e xanh nhạt ship Cầu Giấy HN 3 mã AK02 size M ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh nhạt",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Cầu Giấy HN",
+        "start": 28,
+        "end": 39
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 40,
+        "end": 41
+      },
+      {
+        "label": "MA",
+        "text": "AK02",
+        "start": 45,
+        "end": 49
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 55,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "comment_id": 219,
+    "user_id": "user_0524",
+    "timestamp": "2026-12-16T20:26:36",
+    "raw_text": "shop ở đâu thế ạ",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 238,
+    "user_id": "user_0132",
+    "timestamp": "2026-12-16T20:28:25",
+    "raw_text": "ad ơi lấy 1 vay du tiec be sz M nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SP",
+        "text": "vay du tiec",
+        "start": 12,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 24,
+        "end": 26
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 30,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 243,
+    "user_id": "user_0132",
+    "timestamp": "2026-12-16T20:29:19",
+    "raw_text": "bỏ vay du tiec be lấy đỏ đô giúp e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "vay du tiec",
+        "start": 3,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 22,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 248,
+    "user_id": "user_0043",
+    "timestamp": "2026-12-16T20:29:50",
+    "raw_text": "chị ơi đặt 1 kính râm thời trang nâu trà sz Freesize nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "nâu trà",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 44,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "comment_id": 249,
+    "user_id": "user_0185",
+    "timestamp": "2026-12-16T20:29:55",
+    "raw_text": "đặt 2 caro xanh trắng L vs 2 2 dây đỏ đô L 0707181647",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "caro",
+        "start": 6,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "xanh trắng",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 22,
+        "end": 23
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "label": "SP",
+        "text": "2 dây",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 35,
+        "end": 40
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 41,
+        "end": 42
+      },
+      {
+        "label": "SDT",
+        "text": "0707181647",
+        "start": 43,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "comment_id": 252,
+    "user_id": "user_0043",
+    "timestamp": "2026-12-16T20:30:23",
+    "raw_text": "không lấy nâu trà nữa, đổi sang đen nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "nâu trà",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 254,
+    "user_id": "user_0553",
+    "timestamp": "2026-12-16T20:30:26",
+    "raw_text": "Tôi không thấy hay gì cả. Có lẽ gu âm nhạc của tôi không thích thể loại này. Nghe một hai lần dễ bị stress lắm.",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 258,
+    "user_id": "user_0043",
+    "timestamp": "2026-12-16T20:30:54",
+    "raw_text": "e lấy thêm 1 kính râm thời trang đen sz Freesize nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 40,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "comment_id": 261,
+    "user_id": "user_0616",
+    "timestamp": "2026-12-16T20:31:29",
+    "raw_text": "shop ở đâu thế ạ",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 268,
+    "user_id": "user_0163",
+    "timestamp": "2026-12-16T20:31:59",
+    "raw_text": "chốt 3 áo blazer dáng rộng nâu tây XL vs 2 quần jogger xám L 0974895864",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "áo blazer dáng rộng",
+        "start": 7,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "nâu tây",
+        "start": 27,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 35,
+        "end": 37
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 41,
+        "end": 42
+      },
+      {
+        "label": "SP",
+        "text": "quần jogger",
+        "start": 43,
+        "end": 54
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 55,
+        "end": 58
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 59,
+        "end": 60
+      },
+      {
+        "label": "SDT",
+        "text": "0974895864",
+        "start": 61,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "comment_id": 277,
+    "user_id": "user_0581",
+    "timestamp": "2026-12-16T20:34:03",
+    "raw_text": "Cầu mong mọi người bình an! Việt Nam cố lên! Đất nước chiến thắng!",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 288,
+    "user_id": "user_0614",
+    "timestamp": "2026-12-16T20:35:18",
+    "raw_text": "Thích vụ ko tạo scandal!",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 298,
+    "user_id": "user_0359",
+    "timestamp": "2026-12-16T20:36:15",
+    "raw_text": "ad ơi e lấy 2 mã VD03 be size M nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "MA",
+        "text": "VD03",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 22,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 30,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 300,
+    "user_id": "user_0254",
+    "timestamp": "2026-12-16T20:36:17",
+    "raw_text": "chốt 0796346240 q10 size XL so mi be ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0796346240",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "q10",
+        "start": 16,
+        "end": 19
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 25,
+        "end": 27
+      },
+      {
+        "label": "SP",
+        "text": "so mi",
+        "start": 28,
+        "end": 33
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 34,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 302,
+    "user_id": "user_0636",
+    "timestamp": "2026-12-16T20:36:25",
+    "raw_text": "mã VD02 có màu be ko shop",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "VD02",
+        "start": 3,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 15,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "comment_id": 308,
+    "user_id": "user_0384",
+    "timestamp": "2026-12-16T20:37:18",
+    "raw_text": "lấy 123 Lê Lợi Q1 cao gót 39 đỏ đô 2 0861077944 nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "123 Lê Lợi Q1",
+        "start": 4,
+        "end": 17
+      },
+      {
+        "label": "SP",
+        "text": "cao gót",
+        "start": 18,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "39",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 35,
+        "end": 36
+      },
+      {
+        "label": "SDT",
+        "text": "0861077944",
+        "start": 37,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "comment_id": 322,
+    "user_id": "user_0071",
+    "timestamp": "2026-12-16T20:39:04",
+    "raw_text": "chốt ST01 bộ lụa 0985398997",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "ST01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "bộ lụa",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "label": "SDT",
+        "text": "0985398997",
+        "start": 17,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 331,
+    "user_id": "user_0071",
+    "timestamp": "2026-12-16T20:40:04",
+    "raw_text": "bỏ bộ lụa kem lấy hồng giúp e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "bộ lụa",
+        "start": 3,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "kem",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "hồng",
+        "start": 18,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "comment_id": 338,
+    "user_id": "user_0193",
+    "timestamp": "2026-12-16T20:40:43",
+    "raw_text": "chốt 2 đôi dép sandal size 39 màu đen 0834771274",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "dép sandal",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "39",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 34,
+        "end": 37
+      },
+      {
+        "label": "SDT",
+        "text": "0834771274",
+        "start": 38,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "comment_id": 345,
+    "user_id": "user_0408",
+    "timestamp": "2026-12-16T20:41:24",
+    "raw_text": "shop ơi lấy size M xanh nhạt đc Thủ Đức short jean 0380218298 ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "xanh nhạt",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Thủ Đức",
+        "start": 32,
+        "end": 39
+      },
+      {
+        "label": "SP",
+        "text": "short jean",
+        "start": 40,
+        "end": 50
+      },
+      {
+        "label": "SDT",
+        "text": "0380218298",
+        "start": 51,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "comment_id": 350,
+    "user_id": "user_0101",
+    "timestamp": "2026-12-16T20:42:08",
+    "raw_text": "chốt 1 váy đầm hoa nhí xanh dương sz L nhé",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "váy đầm hoa nhí",
+        "start": 7,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "xanh dương",
+        "start": 23,
+        "end": 33
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 37,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 354,
+    "user_id": "user_0101",
+    "timestamp": "2026-12-16T20:42:58",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu xanh dương",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "xanh dương",
+        "start": 32,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "comment_id": 357,
+    "user_id": "user_0504",
+    "timestamp": "2026-12-16T20:43:35",
+    "raw_text": "shop ơi quần bò còn size 28 không ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "quần bò",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "28",
+        "start": 25,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 377,
+    "user_id": "user_0196",
+    "timestamp": "2026-12-16T20:45:23",
+    "raw_text": "bạn ơi e lấy túi tote vải canvas về 256 Phan Xích Long Phú Nhuận trắng sz Freesize ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "túi tote vải canvas",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "256 Phan Xích Long Phú Nhuận",
+        "start": 36,
+        "end": 64
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 65,
+        "end": 70
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 74,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "comment_id": 380,
+    "user_id": "user_0424",
+    "timestamp": "2026-12-16T20:45:52",
+    "raw_text": "lay e 3 giay the thao den 42 ship thu duc 0320470166",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "giay the thao",
+        "start": 8,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "den",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "42",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "thu duc",
+        "start": 34,
+        "end": 41
+      },
+      {
+        "label": "SDT",
+        "text": "0320470166",
+        "start": 42,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "comment_id": 386,
+    "user_id": "user_0328",
+    "timestamp": "2026-12-16T20:47:27",
+    "raw_text": "c ơi lấy e 3 về Tân Bình áo croptop gân size L 0949094860 xanh bơ giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Tân Bình",
+        "start": 16,
+        "end": 24
+      },
+      {
+        "label": "SP",
+        "text": "áo croptop gân",
+        "start": 25,
+        "end": 39
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 45,
+        "end": 46
+      },
+      {
+        "label": "SDT",
+        "text": "0949094860",
+        "start": 47,
+        "end": 57
+      },
+      {
+        "label": "MAU",
+        "text": "xanh bơ",
+        "start": 58,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "comment_id": 413,
+    "user_id": "user_0606",
+    "timestamp": "2026-12-16T20:50:44",
+    "raw_text": "Quá rẻ cho 2 mạng người",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 424,
+    "user_id": "user_0347",
+    "timestamp": "2026-12-16T20:52:15",
+    "raw_text": "cho e S áo vest 1 0865709891 đc 88 Cách Mạng Tháng 8 Q3 xám ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "áo vest",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0865709891",
+        "start": 18,
+        "end": 28
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "88 Cách Mạng Tháng 8 Q3",
+        "start": 32,
+        "end": 55
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 56,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "comment_id": 428,
+    "user_id": "user_0151",
+    "timestamp": "2026-12-16T20:52:19",
+    "raw_text": "bạn ơi cho e 1 quan tap đen sz S giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "quan tap",
+        "start": 15,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 31,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "comment_id": 429,
+    "user_id": "user_0440",
+    "timestamp": "2026-12-16T20:52:34",
+    "raw_text": "lấy 1 quần jean ống rộng xanh đậm 30 vs 2 set thể thao nữ xám XL 0938371871",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "quần jean ống rộng",
+        "start": 6,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 25,
+        "end": 33
+      },
+      {
+        "label": "SIZE",
+        "text": "30",
+        "start": 34,
+        "end": 36
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 40,
+        "end": 41
+      },
+      {
+        "label": "SP",
+        "text": "set thể thao nữ",
+        "start": 42,
+        "end": 57
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 58,
+        "end": 61
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 62,
+        "end": 64
+      },
+      {
+        "label": "SDT",
+        "text": "0938371871",
+        "start": 65,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "comment_id": 436,
+    "user_id": "user_0151",
+    "timestamp": "2026-12-16T20:53:18",
+    "raw_text": "gửi về q1 nhé shop, 0910875307",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "q1",
+        "start": 7,
+        "end": 9
+      },
+      {
+        "label": "SDT",
+        "text": "0910875307",
+        "start": 20,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 441,
+    "user_id": "user_0531",
+    "timestamp": "2026-12-16T20:53:34",
+    "raw_text": "Nghe các bạn online phán mất mệt..hông ai sát đánh bắt sát sinh lấy gì cho mấy bạn ăn vậy? Chỉ là tai nạn thôi nha mấy thánh online",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 457,
+    "user_id": "user_0442",
+    "timestamp": "2026-12-16T20:55:59",
+    "raw_text": "c ơi chốt AT06 trắng S và 1 áo 2 dây đỏ đô S",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AT06",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 15,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 26,
+        "end": 27
+      },
+      {
+        "label": "SP",
+        "text": "áo 2 dây",
+        "start": 28,
+        "end": 36
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 37,
+        "end": 42
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 43,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "comment_id": 467,
+    "user_id": "user_0412",
+    "timestamp": "2026-12-16T20:56:51",
+    "raw_text": "c ơi cho mình đc Thủ Đức 3 41 giày sneaker 0350515449 đen giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Thủ Đức",
+        "start": 17,
+        "end": 24
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 25,
+        "end": 26
+      },
+      {
+        "label": "SIZE",
+        "text": "41",
+        "start": 27,
+        "end": 29
+      },
+      {
+        "label": "SP",
+        "text": "giày sneaker",
+        "start": 30,
+        "end": 42
+      },
+      {
+        "label": "SDT",
+        "text": "0350515449",
+        "start": 43,
+        "end": 53
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 54,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "comment_id": 472,
+    "user_id": "user_0281",
+    "timestamp": "2026-12-16T20:57:09",
+    "raw_text": "chị ơi lấy e 1 size XL be áo blazer nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 20,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 23,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "áo blazer",
+        "start": 26,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 474,
+    "user_id": "user_0467",
+    "timestamp": "2026-12-16T20:57:39",
+    "raw_text": "lay e 2 kaki tui hop be 31 ship 256 phan xich long phu nhuan 0978822548",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "kaki tui hop",
+        "start": 8,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 21,
+        "end": 23
+      },
+      {
+        "label": "SIZE",
+        "text": "31",
+        "start": 24,
+        "end": 26
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "256 phan xich long phu nhuan",
+        "start": 32,
+        "end": 60
+      },
+      {
+        "label": "SDT",
+        "text": "0978822548",
+        "start": 61,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "comment_id": 478,
+    "user_id": "user_0178",
+    "timestamp": "2026-12-16T20:57:59",
+    "raw_text": "ad ơi e lấy 1 trắng mã AT07 nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 14,
+        "end": 19
+      },
+      {
+        "label": "MA",
+        "text": "AT07",
+        "start": 23,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 479,
+    "user_id": "user_0320",
+    "timestamp": "2026-12-16T20:58:06",
+    "raw_text": "ad ơi cho mình áo sweater L 2 xanh navy 0834134973 Hai Bà Trưng HN nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo sweater",
+        "start": 15,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 26,
+        "end": 27
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 28,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "xanh navy",
+        "start": 30,
+        "end": 39
+      },
+      {
+        "label": "SDT",
+        "text": "0834134973",
+        "start": 40,
+        "end": 50
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Hai Bà Trưng HN",
+        "start": 51,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "comment_id": 481,
+    "user_id": "user_0597",
+    "timestamp": "2026-12-16T20:58:19",
+    "raw_text": "áo polo trắng bao nhiêu tiền thế ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo polo",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 8,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "comment_id": 485,
+    "user_id": "user_0053",
+    "timestamp": "2026-12-16T20:59:27",
+    "raw_text": "em ơi đặt 1 túi đeo chéo nâu sz Freesize giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SP",
+        "text": "túi đeo chéo",
+        "start": 12,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 25,
+        "end": 28
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 32,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "comment_id": 489,
+    "user_id": "user_0053",
+    "timestamp": "2026-12-16T21:00:01",
+    "raw_text": "không lấy nâu nữa, đổi sang đen nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 500,
+    "user_id": "user_0119",
+    "timestamp": "2026-12-16T21:01:22",
+    "raw_text": "c ơi đặt 1 bomber đen sz L nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "bomber",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 25,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "comment_id": 503,
+    "user_id": "user_0246",
+    "timestamp": "2026-12-16T21:01:42",
+    "raw_text": "3 quần jean ống rộng xám khói sz 27, sdt 0860725011",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "quần jean ống rộng",
+        "start": 2,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "xám khói",
+        "start": 21,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "27",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "label": "SDT",
+        "text": "0860725011",
+        "start": 41,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "comment_id": 504,
+    "user_id": "user_0119",
+    "timestamp": "2026-12-16T21:01:50",
+    "raw_text": "0832265490 45 Nguyễn Trãi Q5 c ơi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0832265490",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "45 Nguyễn Trãi Q5",
+        "start": 11,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 505,
+    "user_id": "user_0462",
+    "timestamp": "2026-12-16T21:02:15",
+    "raw_text": "chị ơi lấy 3 cao gót 36 0700678555 đen nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "cao gót",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 21,
+        "end": 23
+      },
+      {
+        "label": "SDT",
+        "text": "0700678555",
+        "start": 24,
+        "end": 34
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 35,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 507,
+    "user_id": "user_0458",
+    "timestamp": "2026-12-16T21:02:24",
+    "raw_text": "chốt S đỏ đô đầm body 0702702000",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 7,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "đầm body",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "label": "SDT",
+        "text": "0702702000",
+        "start": 22,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "comment_id": 515,
+    "user_id": "user_0114",
+    "timestamp": "2026-12-16T21:03:49",
+    "raw_text": "chốt AK02 khoác jean 0972877132",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AK02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "khoác jean",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "SDT",
+        "text": "0972877132",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 519,
+    "user_id": "user_0286",
+    "timestamp": "2026-12-16T21:03:54",
+    "raw_text": "em ơi e lấy 0833322438 3 xanh rêu sz M đc Quận 1 mã AT10 nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0833322438",
+        "start": 12,
+        "end": 22
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "label": "MAU",
+        "text": "xanh rêu",
+        "start": 25,
+        "end": 33
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 37,
+        "end": 38
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Quận 1",
+        "start": 42,
+        "end": 48
+      },
+      {
+        "label": "MA",
+        "text": "AT10",
+        "start": 52,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "comment_id": 521,
+    "user_id": "user_0351",
+    "timestamp": "2026-12-16T21:04:13",
+    "raw_text": "shop ơi chốt e sz 29 ship Cầu Giấy HN quần bò ôm ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "29",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Cầu Giấy HN",
+        "start": 26,
+        "end": 37
+      },
+      {
+        "label": "SP",
+        "text": "quần bò ôm",
+        "start": 38,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "comment_id": 522,
+    "user_id": "user_0114",
+    "timestamp": "2026-12-16T21:04:21",
+    "raw_text": "không lấy size M đổi L nha c",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 21,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "comment_id": 540,
+    "user_id": "user_0500",
+    "timestamp": "2026-12-16T21:06:20",
+    "raw_text": "Bàn tay nhanh nhẹn quá, chúc mừng chú, gia đình là quan trọng nhất",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 546,
+    "user_id": "user_0006",
+    "timestamp": "2026-12-16T21:07:52",
+    "raw_text": "chốt ST01 set ngu 0831784726",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "ST01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "set ngu",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0831784726",
+        "start": 18,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 549,
+    "user_id": "user_0006",
+    "timestamp": "2026-12-16T21:09:07",
+    "raw_text": "không lấy hồng nữa, đổi sang đỏ đô nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "hồng",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "đỏ đô",
+        "start": 29,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 550,
+    "user_id": "user_0425",
+    "timestamp": "2026-12-16T21:09:15",
+    "raw_text": "4 skinny xanh đậm sz 31, sdt 0837571612",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "4",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "skinny",
+        "start": 2,
+        "end": 8
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "31",
+        "start": 21,
+        "end": 23
+      },
+      {
+        "label": "SDT",
+        "text": "0837571612",
+        "start": 29,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "comment_id": 554,
+    "user_id": "user_0214",
+    "timestamp": "2026-12-16T21:10:20",
+    "raw_text": "e lấy 3 đôi sandal size 42 màu be 0949733121",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "sandal",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "42",
+        "start": 24,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 31,
+        "end": 33
+      },
+      {
+        "label": "SDT",
+        "text": "0949733121",
+        "start": 34,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "comment_id": 561,
+    "user_id": "user_0595",
+    "timestamp": "2026-12-16T21:11:25",
+    "raw_text": "Các đập như thế này nên có lan can an toàn hai bên khi nước lũ lớn thì đỡ nguy hiểm hơn.",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 564,
+    "user_id": "user_0463",
+    "timestamp": "2026-12-16T21:11:49",
+    "raw_text": "chốt e 2 Cần Thơ be M mã VD02 nhé c",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Cần Thơ",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 17,
+        "end": 19
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 20,
+        "end": 21
+      },
+      {
+        "label": "MA",
+        "text": "VD02",
+        "start": 25,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "comment_id": 573,
+    "user_id": "user_0216",
+    "timestamp": "2026-12-16T21:12:43",
+    "raw_text": "chốt e 3 cái quan bo size 27 màu xám khói 0832569151",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "label": "SP",
+        "text": "quan bo",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "27",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "xám khói",
+        "start": 33,
+        "end": 41
+      },
+      {
+        "label": "SDT",
+        "text": "0832569151",
+        "start": 42,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "comment_id": 574,
+    "user_id": "user_0093",
+    "timestamp": "2026-12-16T21:12:44",
+    "raw_text": "chốt ST02 bo tap 0799711009",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "ST02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "bo tap",
+        "start": 10,
+        "end": 16
+      },
+      {
+        "label": "SDT",
+        "text": "0799711009",
+        "start": 17,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 577,
+    "user_id": "user_0093",
+    "timestamp": "2026-12-16T21:13:25",
+    "raw_text": "không lấy xanh rêu nữa, đổi sang xám nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh rêu",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 33,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 579,
+    "user_id": "user_0029",
+    "timestamp": "2026-12-16T21:13:35",
+    "raw_text": "shop ơi lấy e 1 áo thun basic trắng sz M nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "SP",
+        "text": "áo thun basic",
+        "start": 16,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 30,
+        "end": 35
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 39,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "comment_id": 583,
+    "user_id": "user_0325",
+    "timestamp": "2026-12-16T21:14:20",
+    "raw_text": "bạn ơi lấy nâu tây size XL blazer ak",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "nâu tây",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 24,
+        "end": 26
+      },
+      {
+        "label": "SP",
+        "text": "blazer",
+        "start": 27,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "comment_id": 585,
+    "user_id": "user_0029",
+    "timestamp": "2026-12-16T21:14:50",
+    "raw_text": "sdt e 0949241968 ship Biên Hòa Đồng Nai nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0949241968",
+        "start": 6,
+        "end": 16
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Biên Hòa Đồng Nai",
+        "start": 22,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "comment_id": 586,
+    "user_id": "user_0093",
+    "timestamp": "2026-12-16T21:14:50",
+    "raw_text": "thôi e không lấy nữa ạ, hủy giúp e",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 601,
+    "user_id": "user_0314",
+    "timestamp": "2026-12-16T21:17:25",
+    "raw_text": "c ơi chốt AK01 đen L và 2 chân váy chữ A be S",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AK01",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 24,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "chân váy chữ A",
+        "start": 26,
+        "end": 40
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 41,
+        "end": 43
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 44,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "comment_id": 602,
+    "user_id": "user_0014",
+    "timestamp": "2026-12-16T21:17:48",
+    "raw_text": "bạn ơi cho e 1 quần suông xám sz M giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "quần suông",
+        "start": 15,
+        "end": 25
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 33,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 603,
+    "user_id": "user_0350",
+    "timestamp": "2026-12-16T21:17:59",
+    "raw_text": "bạn ơi cho e 3 0946125738 chan vay sz L nâu nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SDT",
+        "text": "0946125738",
+        "start": 15,
+        "end": 25
+      },
+      {
+        "label": "SP",
+        "text": "chan vay",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 38,
+        "end": 39
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 40,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "comment_id": 605,
+    "user_id": "user_0014",
+    "timestamp": "2026-12-16T21:18:20",
+    "raw_text": "không lấy xám nữa, đổi sang nâu nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 608,
+    "user_id": "user_0014",
+    "timestamp": "2026-12-16T21:18:55",
+    "raw_text": "e lấy thêm 1 quần suông nâu sz S nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "quần suông",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 31,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "comment_id": 621,
+    "user_id": "user_0120",
+    "timestamp": "2026-12-16T21:20:51",
+    "raw_text": "chốt AT01 ao phong 0837553548",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AT01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "ao phong",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "label": "SDT",
+        "text": "0837553548",
+        "start": 19,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "comment_id": 625,
+    "user_id": "user_0120",
+    "timestamp": "2026-12-16T21:21:24",
+    "raw_text": "cho e đổi sang sz S màu đen ạ",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 18,
+        "end": 19
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 24,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 630,
+    "user_id": "user_0120",
+    "timestamp": "2026-12-16T21:22:21",
+    "raw_text": "e lấy thêm 1 ao phong đen sz S nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "ao phong",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 29,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 635,
+    "user_id": "user_0586",
+    "timestamp": "2026-12-16T21:24:42",
+    "raw_text": "Thuỳ Dung đẹp sx",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 642,
+    "user_id": "user_0489",
+    "timestamp": "2026-12-16T21:25:39",
+    "raw_text": "đầm ôm màu trắng size L giá bao nhiêu vậy c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "đầm ôm",
+        "start": 0,
+        "end": 6
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 11,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 22,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "comment_id": 643,
+    "user_id": "user_0236",
+    "timestamp": "2026-12-16T21:25:40",
+    "raw_text": "lấy e ship Nha Trang S 0981721496 3 trắng đầm body dự tiệc nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "Nha Trang",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "label": "SDT",
+        "text": "0981721496",
+        "start": 23,
+        "end": 33
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 34,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 36,
+        "end": 41
+      },
+      {
+        "label": "SP",
+        "text": "đầm body dự tiệc",
+        "start": 42,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "comment_id": 655,
+    "user_id": "user_0367",
+    "timestamp": "2026-12-16T21:27:45",
+    "raw_text": "em ơi cho e 1 váy đầm hoa nhí 0863293117 ak",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SP",
+        "text": "váy đầm hoa nhí",
+        "start": 14,
+        "end": 29
+      },
+      {
+        "label": "SDT",
+        "text": "0863293117",
+        "start": 30,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "comment_id": 657,
+    "user_id": "user_0070",
+    "timestamp": "2026-12-16T21:28:06",
+    "raw_text": "chốt AK03 áo blazer 0908752623",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AK03",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "áo blazer",
+        "start": 10,
+        "end": 19
+      },
+      {
+        "label": "SDT",
+        "text": "0908752623",
+        "start": 20,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 661,
+    "user_id": "user_0070",
+    "timestamp": "2026-12-16T21:28:32",
+    "raw_text": "không lấy size S đổi M nha c",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 21,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "comment_id": 669,
+    "user_id": "user_0016",
+    "timestamp": "2026-12-16T21:29:23",
+    "raw_text": "bạn ơi e lấy 1 ao polo xanh navy sz L nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "ao polo",
+        "start": 15,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "xanh navy",
+        "start": 23,
+        "end": 32
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 36,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "comment_id": 673,
+    "user_id": "user_0016",
+    "timestamp": "2026-12-16T21:29:56",
+    "raw_text": "không lấy size L đổi XXL nha c",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "XXL",
+        "start": 21,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "comment_id": 679,
+    "user_id": "user_0022",
+    "timestamp": "2026-12-16T21:30:25",
+    "raw_text": "bạn ơi lấy e 1 khoác jean xanh đậm sz L ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "khoác jean",
+        "start": 15,
+        "end": 25
+      },
+      {
+        "label": "MAU",
+        "text": "xanh đậm",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 38,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "comment_id": 683,
+    "user_id": "user_0022",
+    "timestamp": "2026-12-16T21:31:00",
+    "raw_text": "sdt e 0936309765 ship Nha Trang nha",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0936309765",
+        "start": 6,
+        "end": 16
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Nha Trang",
+        "start": 22,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 689,
+    "user_id": "user_0022",
+    "timestamp": "2026-12-16T21:31:34",
+    "raw_text": "cancel đơn này giúp e nha c ơi",
+    "intent": "HUY_DON",
+    "entities": []
+  },
+  {
+    "comment_id": 708,
+    "user_id": "user_0242",
+    "timestamp": "2026-12-16T21:33:21",
+    "raw_text": "chốt 3 đôi giày sandal 36 đen ship q10 0917438487",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "giày sandal",
+        "start": 11,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 23,
+        "end": 25
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "q10",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "label": "SDT",
+        "text": "0917438487",
+        "start": 39,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "comment_id": 720,
+    "user_id": "user_0117",
+    "timestamp": "2026-12-16T21:34:37",
+    "raw_text": "chị ơi lấy e 1 áo hoodie nỉ bông xanh rêu sz L ạ",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "áo hoodie nỉ bông",
+        "start": 15,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "xanh rêu",
+        "start": 33,
+        "end": 41
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 45,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "comment_id": 726,
+    "user_id": "user_0117",
+    "timestamp": "2026-12-16T21:35:22",
+    "raw_text": "không lấy xanh rêu nữa, đổi sang trắng nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh rêu",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 33,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 729,
+    "user_id": "user_0613",
+    "timestamp": "2026-12-16T21:36:06",
+    "raw_text": "đợi mãi mới thấy shop lên live",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 730,
+    "user_id": "user_0269",
+    "timestamp": "2026-12-16T21:36:18",
+    "raw_text": "cho e be size M về Tân Bình 0869969336 chân váy xếp ly giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 14,
+        "end": 15
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Tân Bình",
+        "start": 19,
+        "end": 27
+      },
+      {
+        "label": "SDT",
+        "text": "0869969336",
+        "start": 28,
+        "end": 38
+      },
+      {
+        "label": "SP",
+        "text": "chân váy xếp ly",
+        "start": 39,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "comment_id": 731,
+    "user_id": "user_0469",
+    "timestamp": "2026-12-16T21:36:28",
+    "raw_text": "đặt 1 đôi giày sneaker size 42 màu trắng 0796311257",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "giày sneaker",
+        "start": 10,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "42",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 35,
+        "end": 40
+      },
+      {
+        "label": "SDT",
+        "text": "0796311257",
+        "start": 41,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "comment_id": 744,
+    "user_id": "user_0342",
+    "timestamp": "2026-12-16T21:38:19",
+    "raw_text": "chốt 4 cái quần jean 28 đen ship Hai Bà Trưng HN 0867760576",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "4",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "label": "SP",
+        "text": "quần jean",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "28",
+        "start": 21,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Hai Bà Trưng HN",
+        "start": 33,
+        "end": 48
+      },
+      {
+        "label": "SDT",
+        "text": "0867760576",
+        "start": 49,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "comment_id": 748,
+    "user_id": "user_0298",
+    "timestamp": "2026-12-16T21:39:51",
+    "raw_text": "em ơi e lấy ship 88 Cách Mạng Tháng 8 Q3 size L khoác bomber ak",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "DIA_CHI",
+        "text": "88 Cách Mạng Tháng 8 Q3",
+        "start": 17,
+        "end": 40
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 46,
+        "end": 47
+      },
+      {
+        "label": "SP",
+        "text": "khoác bomber",
+        "start": 48,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "comment_id": 750,
+    "user_id": "user_0088",
+    "timestamp": "2026-12-16T21:39:57",
+    "raw_text": "chị ơi lấy e 1 áo len nâu sz S giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "label": "SP",
+        "text": "áo len",
+        "start": 15,
+        "end": 21
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 29,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 755,
+    "user_id": "user_0088",
+    "timestamp": "2026-12-16T21:40:31",
+    "raw_text": "không lấy size S đổi L nha c",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 21,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "comment_id": 757,
+    "user_id": "user_0102",
+    "timestamp": "2026-12-16T21:40:42",
+    "raw_text": "chốt AT04 sơ mi 0933733697",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AT04",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "sơ mi",
+        "start": 10,
+        "end": 15
+      },
+      {
+        "label": "SDT",
+        "text": "0933733697",
+        "start": 16,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "comment_id": 758,
+    "user_id": "user_0075",
+    "timestamp": "2026-12-16T21:40:50",
+    "raw_text": "em ơi lấy e 1 kính râm thời trang đen sz Freesize ak",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 12,
+        "end": 13
+      },
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 14,
+        "end": 33
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 34,
+        "end": 37
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 41,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "comment_id": 759,
+    "user_id": "user_0307",
+    "timestamp": "2026-12-16T21:41:14",
+    "raw_text": "lấy 2 đôi giay trang size 36 màu be 0960285324",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "label": "SP",
+        "text": "giay trang",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 26,
+        "end": 28
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "label": "SDT",
+        "text": "0960285324",
+        "start": 36,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "comment_id": 762,
+    "user_id": "user_0173",
+    "timestamp": "2026-12-16T21:41:21",
+    "raw_text": "cho mình 3 đôi giày cao gót size 36 màu đen 0837438903",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "label": "SP",
+        "text": "giày cao gót",
+        "start": 15,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 40,
+        "end": 43
+      },
+      {
+        "label": "SDT",
+        "text": "0837438903",
+        "start": 44,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "comment_id": 765,
+    "user_id": "user_0598",
+    "timestamp": "2026-12-16T21:41:32",
+    "raw_text": "shop ơi túi đeo chéo còn size Freesize không ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "túi đeo chéo",
+        "start": 8,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 30,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 766,
+    "user_id": "user_0496",
+    "timestamp": "2026-12-16T21:41:36",
+    "raw_text": "hàng đẹp lắm lần trước e mua rồi",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 767,
+    "user_id": "user_0102",
+    "timestamp": "2026-12-16T21:41:51",
+    "raw_text": "không lấy xanh dương nữa, đổi sang trắng nha shop",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "MAU",
+        "text": "xanh dương",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 35,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "comment_id": 768,
+    "user_id": "user_0075",
+    "timestamp": "2026-12-16T21:41:53",
+    "raw_text": "bỏ kính râm thời trang đen lấy nâu trà giúp e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 3,
+        "end": 22
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 23,
+        "end": 26
+      },
+      {
+        "label": "MAU",
+        "text": "nâu trà",
+        "start": 31,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "comment_id": 771,
+    "user_id": "user_0537",
+    "timestamp": "2026-12-16T21:42:07",
+    "raw_text": "Thu hồi gấp và cấm bán các sản phẩm này ngay chứ ?",
+    "intent": "HOI_THONG_TIN",
+    "entities": []
+  },
+  {
+    "comment_id": 774,
+    "user_id": "user_0075",
+    "timestamp": "2026-12-16T21:42:22",
+    "raw_text": "e lấy thêm 1 kính râm thời trang nâu trà sz Freesize nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "kính râm thời trang",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "label": "MAU",
+        "text": "nâu trà",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 44,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "comment_id": 775,
+    "user_id": "user_0102",
+    "timestamp": "2026-12-16T21:42:26",
+    "raw_text": "e lấy thêm 1 sơ mi trắng sz L nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "sơ mi",
+        "start": 13,
+        "end": 18
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 19,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 28,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "comment_id": 779,
+    "user_id": "user_0533",
+    "timestamp": "2026-12-16T21:43:15",
+    "raw_text": "live rõ nét quá",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 781,
+    "user_id": "user_0488",
+    "timestamp": "2026-12-16T21:43:17",
+    "raw_text": "shop ơi ao thun rong còn size M không ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao thun rong",
+        "start": 8,
+        "end": 20
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 30,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 782,
+    "user_id": "user_0479",
+    "timestamp": "2026-12-16T21:43:35",
+    "raw_text": "Cám ơn các anh, cám ơn sự hỗ trợ của người dân! Xem clip thấy hồi hộp quá chỉ lo bên trong xe nó bắn trả.",
+    "intent": "KHAC",
+    "entities": []
+  },
+  {
+    "comment_id": 783,
+    "user_id": "user_0073",
+    "timestamp": "2026-12-16T21:43:52",
+    "raw_text": "chốt VD01 đầm hoa 0911410823",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "VD01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "đầm hoa",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0911410823",
+        "start": 18,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 787,
+    "user_id": "user_0648",
+    "timestamp": "2026-12-16T21:44:16",
+    "raw_text": "60kg mặc ao thun size M vừa không c ơi",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao thun",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 22,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "comment_id": 798,
+    "user_id": "user_0073",
+    "timestamp": "2026-12-16T21:45:07",
+    "raw_text": "bỏ đầm hoa trắng lấy xanh dương giúp e",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "đầm hoa",
+        "start": 3,
+        "end": 10
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 11,
+        "end": 16
+      },
+      {
+        "label": "MAU",
+        "text": "xanh dương",
+        "start": 21,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "comment_id": 810,
+    "user_id": "user_0133",
+    "timestamp": "2026-12-16T21:45:56",
+    "raw_text": "chốt GI02 dep quai ngang 0982245900",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GI02",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "dep quai ngang",
+        "start": 10,
+        "end": 24
+      },
+      {
+        "label": "SDT",
+        "text": "0982245900",
+        "start": 25,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 811,
+    "user_id": "user_0381",
+    "timestamp": "2026-12-16T21:45:57",
+    "raw_text": "lấy e 1 túi be Freesize vs 2 chân váy chữ A trắng XL 0914098271",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 6,
+        "end": 7
+      },
+      {
+        "label": "SP",
+        "text": "túi",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 12,
+        "end": 14
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 15,
+        "end": 23
+      },
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "label": "SP",
+        "text": "chân váy chữ A",
+        "start": 29,
+        "end": 43
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 44,
+        "end": 49
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 50,
+        "end": 52
+      },
+      {
+        "label": "SDT",
+        "text": "0914098271",
+        "start": 53,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "comment_id": 813,
+    "user_id": "user_0073",
+    "timestamp": "2026-12-16T21:46:05",
+    "raw_text": "e lấy thêm 1 đầm hoa xanh dương sz M nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "đầm hoa",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "xanh dương",
+        "start": 21,
+        "end": 31
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 35,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 816,
+    "user_id": "user_0133",
+    "timestamp": "2026-12-16T21:46:18",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu nâu",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "nâu",
+        "start": 32,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "comment_id": 821,
+    "user_id": "user_0133",
+    "timestamp": "2026-12-16T21:47:08",
+    "raw_text": "e lấy thêm 1 dep quai ngang be sz 41 nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "dep quai ngang",
+        "start": 13,
+        "end": 27
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "label": "SIZE",
+        "text": "41",
+        "start": 34,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "comment_id": 827,
+    "user_id": "user_0556",
+    "timestamp": "2026-12-16T21:48:02",
+    "raw_text": "túi màu đen size Freesize giá bao nhiêu vậy c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "túi",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "label": "SIZE",
+        "text": "Freesize",
+        "start": 17,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "comment_id": 833,
+    "user_id": "user_0477",
+    "timestamp": "2026-12-16T21:49:08",
+    "raw_text": "ao khoac bomber màu be size XL giá bao nhiêu vậy c",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao khoac bomber",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 20,
+        "end": 22
+      },
+      {
+        "label": "SIZE",
+        "text": "XL",
+        "start": 28,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 849,
+    "user_id": "user_0530",
+    "timestamp": "2026-12-16T21:51:31",
+    "raw_text": "áo cardigan len xám bao nhiêu tiền thế ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "áo cardigan len",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "label": "MAU",
+        "text": "xám",
+        "start": 16,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "comment_id": 853,
+    "user_id": "user_0199",
+    "timestamp": "2026-12-16T21:53:24",
+    "raw_text": "ad ơi đặt giày thể thao size 41 be giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "giày thể thao",
+        "start": 10,
+        "end": 23
+      },
+      {
+        "label": "SIZE",
+        "text": "41",
+        "start": 29,
+        "end": 31
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 32,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "comment_id": 860,
+    "user_id": "user_0097",
+    "timestamp": "2026-12-16T21:54:02",
+    "raw_text": "shop ơi cho mình 1 áo croptop trắng sz S nha shop",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "label": "SP",
+        "text": "áo croptop",
+        "start": 19,
+        "end": 29
+      },
+      {
+        "label": "MAU",
+        "text": "trắng",
+        "start": 30,
+        "end": 35
+      },
+      {
+        "label": "SIZE",
+        "text": "S",
+        "start": 39,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "comment_id": 866,
+    "user_id": "user_0097",
+    "timestamp": "2026-12-16T21:54:27",
+    "raw_text": "0797150295 q12 c ơi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0797150295",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "q12",
+        "start": 11,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "comment_id": 869,
+    "user_id": "user_0538",
+    "timestamp": "2026-12-16T21:54:44",
+    "raw_text": "shop ơi ao thun còn size M không ạ",
+    "intent": "HOI_THONG_TIN",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "ao thun",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 25,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "comment_id": 870,
+    "user_id": "user_0212",
+    "timestamp": "2026-12-16T21:54:50",
+    "raw_text": "dep quai ngang be 38 3 cai 0796100662 can tho",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SP",
+        "text": "dep quai ngang",
+        "start": 0,
+        "end": 14
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 15,
+        "end": 17
+      },
+      {
+        "label": "SIZE",
+        "text": "38",
+        "start": 18,
+        "end": 20
+      },
+      {
+        "label": "SL",
+        "text": "3",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "label": "SDT",
+        "text": "0796100662",
+        "start": 27,
+        "end": 37
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "can tho",
+        "start": 38,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "comment_id": 871,
+    "user_id": "user_0210",
+    "timestamp": "2026-12-16T21:54:51",
+    "raw_text": "chot AT04 be sz M 0917768745",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "AT04",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "be",
+        "start": 10,
+        "end": 12
+      },
+      {
+        "label": "SIZE",
+        "text": "M",
+        "start": 16,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0917768745",
+        "start": 18,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 874,
+    "user_id": "user_0097",
+    "timestamp": "2026-12-16T21:55:14",
+    "raw_text": "e lấy thêm 1 áo croptop đen sz L nữa nha",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "label": "SP",
+        "text": "áo croptop",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "label": "SIZE",
+        "text": "L",
+        "start": 31,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "comment_id": 882,
+    "user_id": "user_0255",
+    "timestamp": "2026-12-16T21:56:01",
+    "raw_text": "4 giày sneaker trắng đen sz 43, sdt 0918580854",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "4",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "label": "SP",
+        "text": "giày sneaker trắng",
+        "start": 2,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "43",
+        "start": 28,
+        "end": 30
+      },
+      {
+        "label": "SDT",
+        "text": "0918580854",
+        "start": 36,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "comment_id": 887,
+    "user_id": "user_0025",
+    "timestamp": "2026-12-16T21:57:02",
+    "raw_text": "em ơi lấy 1 giay got kem sz 36 giúp e",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "1",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "label": "SP",
+        "text": "giay got",
+        "start": 12,
+        "end": 20
+      },
+      {
+        "label": "MAU",
+        "text": "kem",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "label": "SIZE",
+        "text": "36",
+        "start": 28,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "comment_id": 891,
+    "user_id": "user_0025",
+    "timestamp": "2026-12-16T21:58:10",
+    "raw_text": "0945569632 Hải Châu Đà Nẵng c ơi",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "SDT",
+        "text": "0945569632",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "label": "DIA_CHI",
+        "text": "Hải Châu Đà Nẵng",
+        "start": 11,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "comment_id": 899,
+    "user_id": "user_0013",
+    "timestamp": "2026-12-16T21:59:57",
+    "raw_text": "chốt GI01 sneaker 0862589831",
+    "intent": "DAT_HANG",
+    "entities": [
+      {
+        "label": "MA",
+        "text": "GI01",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "label": "SP",
+        "text": "sneaker",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "label": "SDT",
+        "text": "0862589831",
+        "start": 18,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "comment_id": 901,
+    "user_id": "user_0013",
+    "timestamp": "2026-12-16T22:00:47",
+    "raw_text": "sửa lại 2 cái nha shop, vẫn màu đen",
+    "intent": "SUA_DON",
+    "entities": [
+      {
+        "label": "SL",
+        "text": "2",
+        "start": 8,
+        "end": 9
+      },
+      {
+        "label": "MAU",
+        "text": "đen",
+        "start": 32,
+        "end": 35
+      }
+    ]
+  }
+]

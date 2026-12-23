@@ -1,0 +1,12 @@
+{
+  "name": "tiktok-live-backend",
+  "version": "1.0.0",
+  "description": "Node.js SSE bridge using TikTok-Live-Connector for TikTok Live Manager frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.0.0"
+  }
+}

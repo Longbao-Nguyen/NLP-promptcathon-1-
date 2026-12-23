@@ -1,0 +1,841 @@
+﻿product_id,variant_id,sku_prefix,sku,name,aliases,color,size,base_price,stock_quantity
+1,1,Q01,Q01-DEN-S,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",đen,S,249000,0
+1,2,Q01,Q01-DEN-M,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",đen,M,249000,17
+1,3,Q01,Q01-DEN-L,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",đen,L,249000,9
+1,4,Q01,Q01-DEN-XL,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",đen,XL,249000,60
+1,5,Q01,Q01-BE-S,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",be,S,249000,40
+1,6,Q01,Q01-BE-M,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",be,M,249000,4
+1,7,Q01,Q01-BE-L,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",be,L,249000,17
+1,8,Q01,Q01-BE-XL,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",be,XL,249000,4
+1,9,Q01,Q01-TRANG-S,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",trắng,S,249000,48
+1,10,Q01,Q01-TRANG-M,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",trắng,M,249000,37
+1,11,Q01,Q01-TRANG-L,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",trắng,L,249000,31
+1,12,Q01,Q01-TRANG-XL,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",trắng,XL,249000,54
+1,13,Q01,Q01-XAM-S,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xám,S,249000,51
+1,14,Q01,Q01-XAM-M,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xám,M,249000,47
+1,15,Q01,Q01-XAM-L,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xám,L,249000,20
+1,16,Q01,Q01-XAM-XL,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xám,XL,249000,51
+1,17,Q01,Q01-XANHNAVY-S,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xanh navy,S,249000,8
+1,18,Q01,Q01-XANHNAVY-M,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xanh navy,M,249000,25
+1,19,Q01,Q01-XANHNAVY-L,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xanh navy,L,249000,41
+1,20,Q01,Q01-XANHNAVY-XL,quần ống rộng lưng cao,"[""quần ống rộng"", ""quần suông"", ""quan ong rong"", ""quần""]",xanh navy,XL,249000,5
+2,21,Q02,Q02-XANHNHAT-26,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,26,269000,27
+2,22,Q02,Q02-XANHNHAT-27,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,27,269000,0
+2,23,Q02,Q02-XANHNHAT-28,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,28,269000,43
+2,24,Q02,Q02-XANHNHAT-29,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,29,269000,58
+2,25,Q02,Q02-XANHNHAT-30,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,30,269000,15
+2,26,Q02,Q02-XANHNHAT-31,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,31,269000,5
+2,27,Q02,Q02-XANHNHAT-32,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh nhạt,32,269000,52
+2,28,Q02,Q02-XANHDAM-26,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,26,269000,8
+2,29,Q02,Q02-XANHDAM-27,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,27,269000,58
+2,30,Q02,Q02-XANHDAM-28,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,28,269000,20
+2,31,Q02,Q02-XANHDAM-29,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,29,269000,56
+2,32,Q02,Q02-XANHDAM-30,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,30,269000,26
+2,33,Q02,Q02-XANHDAM-31,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,31,269000,45
+2,34,Q02,Q02-XANHDAM-32,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",xanh đậm,32,269000,46
+2,35,Q02,Q02-DEN-26,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,26,269000,41
+2,36,Q02,Q02-DEN-27,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,27,269000,37
+2,37,Q02,Q02-DEN-28,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,28,269000,13
+2,38,Q02,Q02-DEN-29,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,29,269000,20
+2,39,Q02,Q02-DEN-30,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,30,269000,43
+2,40,Q02,Q02-DEN-31,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,31,269000,17
+2,41,Q02,Q02-DEN-32,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",đen,32,269000,56
+2,42,Q02,Q02-TIM-26,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,26,269000,6
+2,43,Q02,Q02-TIM-27,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,27,269000,5
+2,44,Q02,Q02-TIM-28,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,28,269000,28
+2,45,Q02,Q02-TIM-29,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,29,269000,16
+2,46,Q02,Q02-TIM-30,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,30,269000,39
+2,47,Q02,Q02-TIM-31,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,31,269000,23
+2,48,Q02,Q02-TIM-32,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",tím,32,269000,34
+2,49,Q02,Q02-HONG-26,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,26,269000,44
+2,50,Q02,Q02-HONG-27,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,27,269000,19
+2,51,Q02,Q02-HONG-28,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,28,269000,50
+2,52,Q02,Q02-HONG-29,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,29,269000,19
+2,53,Q02,Q02-HONG-30,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,30,269000,30
+2,54,Q02,Q02-HONG-31,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,31,269000,28
+2,55,Q02,Q02-HONG-32,quần jean baggy,"[""quần baggy"", ""jean baggy"", ""quần bò baggy"", ""quan baggy""]",hồng,32,269000,11
+3,56,Q03,Q03-DEN-S,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",đen,S,159000,51
+3,57,Q03,Q03-DEN-M,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",đen,M,159000,0
+3,58,Q03,Q03-DEN-L,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",đen,L,159000,43
+3,59,Q03,Q03-DEN-XL,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",đen,XL,159000,46
+3,60,Q03,Q03-BE-S,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",be,S,159000,7
+3,61,Q03,Q03-BE-M,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",be,M,159000,41
+3,62,Q03,Q03-BE-L,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",be,L,159000,36
+3,63,Q03,Q03-BE-XL,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",be,XL,159000,38
+3,64,Q03,Q03-XANHREU-S,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",xanh rêu,S,159000,3
+3,65,Q03,Q03-XANHREU-M,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",xanh rêu,M,159000,10
+3,66,Q03,Q03-XANHREU-L,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",xanh rêu,L,159000,37
+3,67,Q03,Q03-XANHREU-XL,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",xanh rêu,XL,159000,52
+3,68,Q03,Q03-TRANG-S,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",trắng,S,159000,10
+3,69,Q03,Q03-TRANG-M,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",trắng,M,159000,13
+3,70,Q03,Q03-TRANG-L,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",trắng,L,159000,49
+3,71,Q03,Q03-TRANG-XL,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",trắng,XL,159000,19
+3,72,Q03,Q03-TIM-S,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",tím,S,159000,51
+3,73,Q03,Q03-TIM-M,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",tím,M,159000,9
+3,74,Q03,Q03-TIM-L,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",tím,L,159000,22
+3,75,Q03,Q03-TIM-XL,quần short kaki,"[""quần đùi"", ""quần short"", ""short kaki"", ""quan dui""]",tím,XL,159000,35
+4,76,A01,A01-DEN-S,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",đen,S,139000,26
+4,77,A01,A01-DEN-M,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",đen,M,139000,37
+4,78,A01,A01-DEN-L,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",đen,L,139000,36
+4,79,A01,A01-DEN-XL,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",đen,XL,139000,41
+4,80,A01,A01-TRANG-S,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",trắng,S,139000,4
+4,81,A01,A01-TRANG-M,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",trắng,M,139000,26
+4,82,A01,A01-TRANG-L,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",trắng,L,139000,56
+4,83,A01,A01-TRANG-XL,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",trắng,XL,139000,18
+4,84,A01,A01-BE-S,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",be,S,139000,0
+4,85,A01,A01-BE-M,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",be,M,139000,8
+4,86,A01,A01-BE-L,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",be,L,139000,34
+4,87,A01,A01-BE-XL,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",be,XL,139000,51
+4,88,A01,A01-XAM-S,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xám,S,139000,11
+4,89,A01,A01-XAM-M,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xám,M,139000,33
+4,90,A01,A01-XAM-L,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xám,L,139000,13
+4,91,A01,A01-XAM-XL,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xám,XL,139000,58
+4,92,A01,A01-XANHBO-S,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xanh bơ,S,139000,16
+4,93,A01,A01-XANHBO-M,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xanh bơ,M,139000,51
+4,94,A01,A01-XANHBO-L,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xanh bơ,L,139000,15
+4,95,A01,A01-XANHBO-XL,áo thun cotton cổ tròn,"[""áo thun"", ""áo phông"", ""áo cổ tròn"", ""ao thun"", ""áo""]",xanh bơ,XL,139000,28
+5,96,A02,A02-TRANG-S,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",trắng,S,209000,36
+5,97,A02,A02-TRANG-M,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",trắng,M,209000,18
+5,98,A02,A02-TRANG-L,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",trắng,L,209000,24
+5,99,A02,A02-TRANG-XL,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",trắng,XL,209000,0
+5,100,A02,A02-XANHDUON-S,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",xanh dương,S,209000,40
+5,101,A02,A02-XANHDUON-M,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",xanh dương,M,209000,7
+5,102,A02,A02-XANHDUON-L,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",xanh dương,L,209000,6
+5,103,A02,A02-XANHDUON-XL,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",xanh dương,XL,209000,60
+5,104,A02,A02-BE-S,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",be,S,209000,0
+5,105,A02,A02-BE-M,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",be,M,209000,35
+5,106,A02,A02-BE-L,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",be,L,209000,45
+5,107,A02,A02-BE-XL,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",be,XL,209000,37
+5,108,A02,A02-DEN-S,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đen,S,209000,59
+5,109,A02,A02-DEN-M,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đen,M,209000,33
+5,110,A02,A02-DEN-L,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đen,L,209000,33
+5,111,A02,A02-DEN-XL,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đen,XL,209000,15
+5,112,A02,A02-DODO-S,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đỏ đô,S,209000,45
+5,113,A02,A02-DODO-M,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đỏ đô,M,209000,30
+5,114,A02,A02-DODO-L,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đỏ đô,L,209000,58
+5,115,A02,A02-DODO-XL,áo sơ mi form rộng,"[""áo sơ mi"", ""sơ mi rộng"", ""so mi rong"", ""sơ mi""]",đỏ đô,XL,209000,46
+6,116,A03,A03-DEN-M,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,M,189000,0
+6,117,A03,A03-DEN-L,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,L,189000,54
+6,118,A03,A03-DEN-XL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,XL,189000,18
+6,119,A03,A03-DEN-XXL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,XXL,189000,37
+6,120,A03,A03-TRANG-M,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,M,189000,30
+6,121,A03,A03-TRANG-L,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,L,189000,32
+6,122,A03,A03-TRANG-XL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,XL,189000,7
+6,123,A03,A03-TRANG-XXL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,XXL,189000,58
+6,124,A03,A03-XANHNAVY-M,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,M,189000,9
+6,125,A03,A03-XANHNAVY-L,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,L,189000,0
+6,126,A03,A03-XANHNAVY-XL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,XL,189000,56
+6,127,A03,A03-XANHNAVY-XXL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,XXL,189000,0
+6,128,A03,A03-XAM-M,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,M,189000,51
+6,129,A03,A03-XAM-L,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,L,189000,13
+6,130,A03,A03-XAM-XL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,XL,189000,33
+6,131,A03,A03-XAM-XXL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,XXL,189000,28
+6,132,A03,A03-NAU-M,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",nâu,M,189000,13
+6,133,A03,A03-NAU-L,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",nâu,L,189000,27
+6,134,A03,A03-NAU-XL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",nâu,XL,189000,53
+6,135,A03,A03-NAU-XXL,áo polo thể thao,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",nâu,XXL,189000,21
+7,136,A04,A04-DEN-M,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",đen,M,289000,49
+7,137,A04,A04-DEN-L,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",đen,L,289000,38
+7,138,A04,A04-DEN-XL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",đen,XL,289000,34
+7,139,A04,A04-DEN-XXL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",đen,XXL,289000,21
+7,140,A04,A04-XAM-M,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xám,M,289000,6
+7,141,A04,A04-XAM-L,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xám,L,289000,37
+7,142,A04,A04-XAM-XL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xám,XL,289000,0
+7,143,A04,A04-XAM-XXL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xám,XXL,289000,6
+7,144,A04,A04-XANHREU-M,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xanh rêu,M,289000,35
+7,145,A04,A04-XANHREU-L,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xanh rêu,L,289000,36
+7,146,A04,A04-XANHREU-XL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xanh rêu,XL,289000,35
+7,147,A04,A04-XANHREU-XXL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",xanh rêu,XXL,289000,14
+7,148,A04,A04-BE-M,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",be,M,289000,0
+7,149,A04,A04-BE-L,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",be,L,289000,0
+7,150,A04,A04-BE-XL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",be,XL,289000,28
+7,151,A04,A04-BE-XXL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",be,XXL,289000,59
+7,152,A04,A04-VANG-M,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",vàng,M,289000,40
+7,153,A04,A04-VANG-L,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",vàng,L,289000,42
+7,154,A04,A04-VANG-XL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",vàng,XL,289000,45
+7,155,A04,A04-VANG-XXL,áo khoác dù chống gió,"[""áo khoác dù"", ""áo khoác"", ""khoác dù"", ""ao khoac du""]",vàng,XXL,289000,36
+8,156,AT01,AT01-DEN-S,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",đen,S,129000,19
+8,157,AT01,AT01-DEN-M,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",đen,M,129000,48
+8,158,AT01,AT01-DEN-L,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",đen,L,129000,19
+8,159,AT01,AT01-DEN-XL,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",đen,XL,129000,45
+8,160,AT01,AT01-TRANG-S,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",trắng,S,129000,32
+8,161,AT01,AT01-TRANG-M,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",trắng,M,129000,51
+8,162,AT01,AT01-TRANG-L,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",trắng,L,129000,3
+8,163,AT01,AT01-TRANG-XL,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",trắng,XL,129000,39
+8,164,AT01,AT01-BE-S,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",be,S,129000,7
+8,165,AT01,AT01-BE-M,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",be,M,129000,35
+8,166,AT01,AT01-BE-L,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",be,L,129000,25
+8,167,AT01,AT01-BE-XL,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",be,XL,129000,59
+8,168,AT01,AT01-XAM-S,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xám,S,129000,21
+8,169,AT01,AT01-XAM-M,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xám,M,129000,56
+8,170,AT01,AT01-XAM-L,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xám,L,129000,22
+8,171,AT01,AT01-XAM-XL,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xám,XL,129000,54
+8,172,AT01,AT01-XANHREU-S,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xanh rêu,S,129000,3
+8,173,AT01,AT01-XANHREU-M,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xanh rêu,M,129000,38
+8,174,AT01,AT01-XANHREU-L,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xanh rêu,L,129000,45
+8,175,AT01,AT01-XANHREU-XL,áo thun basic,"[""áo thun"", ""áo phông"", ""thun"", ""ao thun"", ""ao phong""]",xanh rêu,XL,129000,59
+9,176,AT02,AT02-DEN-M,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",đen,M,159000,59
+9,177,AT02,AT02-DEN-L,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",đen,L,159000,38
+9,178,AT02,AT02-DEN-XL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",đen,XL,159000,21
+9,179,AT02,AT02-DEN-XXL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",đen,XXL,159000,48
+9,180,AT02,AT02-TRANG-M,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",trắng,M,159000,46
+9,181,AT02,AT02-TRANG-L,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",trắng,L,159000,19
+9,182,AT02,AT02-TRANG-XL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",trắng,XL,159000,19
+9,183,AT02,AT02-TRANG-XXL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",trắng,XXL,159000,57
+9,184,AT02,AT02-NAU-M,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",nâu,M,159000,0
+9,185,AT02,AT02-NAU-L,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",nâu,L,159000,56
+9,186,AT02,AT02-NAU-XL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",nâu,XL,159000,3
+9,187,AT02,AT02-NAU-XXL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",nâu,XXL,159000,11
+9,188,AT02,AT02-XANHTHAN-M,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh than,M,159000,19
+9,189,AT02,AT02-XANHTHAN-L,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh than,L,159000,31
+9,190,AT02,AT02-XANHTHAN-XL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh than,XL,159000,30
+9,191,AT02,AT02-XANHTHAN-XXL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh than,XXL,159000,10
+9,192,AT02,AT02-XANHNAVY-M,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh navy,M,159000,0
+9,193,AT02,AT02-XANHNAVY-L,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh navy,L,159000,60
+9,194,AT02,AT02-XANHNAVY-XL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh navy,XL,159000,5
+9,195,AT02,AT02-XANHNAVY-XXL,áo thun oversize,"[""áo phông rộng"", ""thun oversize"", ""ao thun rong"", ""oversize""]",xanh navy,XXL,159000,40
+10,196,AT03,AT03-DEN-M,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,M,199000,11
+10,197,AT03,AT03-DEN-L,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,L,199000,0
+10,198,AT03,AT03-DEN-XL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,XL,199000,53
+10,199,AT03,AT03-DEN-XXL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",đen,XXL,199000,5
+10,200,AT03,AT03-TRANG-M,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,M,199000,16
+10,201,AT03,AT03-TRANG-L,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,L,199000,45
+10,202,AT03,AT03-TRANG-XL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,XL,199000,52
+10,203,AT03,AT03-TRANG-XXL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",trắng,XXL,199000,58
+10,204,AT03,AT03-XANHNAVY-M,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,M,199000,42
+10,205,AT03,AT03-XANHNAVY-L,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,L,199000,18
+10,206,AT03,AT03-XANHNAVY-XL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,XL,199000,54
+10,207,AT03,AT03-XANHNAVY-XXL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xanh navy,XXL,199000,59
+10,208,AT03,AT03-XAM-M,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,M,199000,14
+10,209,AT03,AT03-XAM-L,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,L,199000,24
+10,210,AT03,AT03-XAM-XL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,XL,199000,29
+10,211,AT03,AT03-XAM-XXL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",xám,XXL,199000,58
+10,212,AT03,AT03-TIM-M,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",tím,M,199000,18
+10,213,AT03,AT03-TIM-L,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",tím,L,199000,53
+10,214,AT03,AT03-TIM-XL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",tím,XL,199000,27
+10,215,AT03,AT03-TIM-XXL,áo polo nam,"[""áo polo"", ""polo"", ""ao polo"", ""áo có cổ""]",tím,XXL,199000,57
+11,216,AT04,AT04-TRANG-S,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",trắng,S,219000,55
+11,217,AT04,AT04-TRANG-M,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",trắng,M,219000,25
+11,218,AT04,AT04-TRANG-L,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",trắng,L,219000,53
+11,219,AT04,AT04-TRANG-XL,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",trắng,XL,219000,17
+11,220,AT04,AT04-BE-S,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",be,S,219000,0
+11,221,AT04,AT04-BE-M,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",be,M,219000,24
+11,222,AT04,AT04-BE-L,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",be,L,219000,7
+11,223,AT04,AT04-BE-XL,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",be,XL,219000,20
+11,224,AT04,AT04-XANHDUON-S,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",xanh dương,S,219000,35
+11,225,AT04,AT04-XANHDUON-M,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",xanh dương,M,219000,56
+11,226,AT04,AT04-XANHDUON-L,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",xanh dương,L,219000,4
+11,227,AT04,AT04-XANHDUON-XL,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",xanh dương,XL,219000,19
+11,228,AT04,AT04-HONGPHAN-S,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",hồng phấn,S,219000,19
+11,229,AT04,AT04-HONGPHAN-M,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",hồng phấn,M,219000,0
+11,230,AT04,AT04-HONGPHAN-L,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",hồng phấn,L,219000,25
+11,231,AT04,AT04-HONGPHAN-XL,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",hồng phấn,XL,219000,23
+11,232,AT04,AT04-VANG-S,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",vàng,S,219000,35
+11,233,AT04,AT04-VANG-M,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",vàng,M,219000,60
+11,234,AT04,AT04-VANG-L,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",vàng,L,219000,19
+11,235,AT04,AT04-VANG-XL,áo sơ mi lụa,"[""áo sơ mi"", ""sơ mi"", ""so mi"", ""sơ mi lụa""]",vàng,XL,219000,0
+12,236,AT05,AT05-DODEN-M,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đỏ đen,M,189000,54
+12,237,AT05,AT05-DODEN-L,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đỏ đen,L,189000,49
+12,238,AT05,AT05-DODEN-XL,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đỏ đen,XL,189000,50
+12,239,AT05,AT05-XANHTRAN-M,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh trắng,M,189000,26
+12,240,AT05,AT05-XANHTRAN-L,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh trắng,L,189000,45
+12,241,AT05,AT05-XANHTRAN-XL,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh trắng,XL,189000,42
+12,242,AT05,AT05-NAUBE-M,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",nâu be,M,189000,57
+12,243,AT05,AT05-NAUBE-L,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",nâu be,L,189000,60
+12,244,AT05,AT05-NAUBE-XL,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",nâu be,XL,189000,22
+12,245,AT05,AT05-XANHREU-M,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh rêu,M,189000,23
+12,246,AT05,AT05-XANHREU-L,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh rêu,L,189000,21
+12,247,AT05,AT05-XANHREU-XL,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",xanh rêu,XL,189000,15
+12,248,AT05,AT05-DEN-M,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đen,M,189000,27
+12,249,AT05,AT05-DEN-L,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đen,L,189000,60
+12,250,AT05,AT05-DEN-XL,áo sơ mi kẻ caro,"[""sơ mi caro"", ""áo caro"", ""so mi ke"", ""caro""]",đen,XL,189000,39
+13,251,AT06,AT06-DEN-S,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",đen,S,115000,56
+13,252,AT06,AT06-DEN-M,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",đen,M,115000,0
+13,253,AT06,AT06-DEN-L,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",đen,L,115000,30
+13,254,AT06,AT06-TRANG-S,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",trắng,S,115000,41
+13,255,AT06,AT06-TRANG-M,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",trắng,M,115000,32
+13,256,AT06,AT06-TRANG-L,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",trắng,L,115000,46
+13,257,AT06,AT06-HONG-S,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",hồng,S,115000,33
+13,258,AT06,AT06-HONG-M,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",hồng,M,115000,53
+13,259,AT06,AT06-HONG-L,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",hồng,L,115000,45
+13,260,AT06,AT06-XANHBO-S,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh bơ,S,115000,35
+13,261,AT06,AT06-XANHBO-M,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh bơ,M,115000,42
+13,262,AT06,AT06-XANHBO-L,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh bơ,L,115000,55
+13,263,AT06,AT06-XANHREU-S,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh rêu,S,115000,18
+13,264,AT06,AT06-XANHREU-M,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh rêu,M,115000,17
+13,265,AT06,AT06-XANHREU-L,áo croptop gân,"[""áo croptop"", ""croptop"", ""ao crop"", ""áo ngắn""]",xanh rêu,L,115000,12
+14,266,AT07,AT07-DEN-S,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đen,S,89000,0
+14,267,AT07,AT07-DEN-M,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đen,M,89000,42
+14,268,AT07,AT07-DEN-L,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đen,L,89000,7
+14,269,AT07,AT07-TRANG-S,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",trắng,S,89000,59
+14,270,AT07,AT07-TRANG-M,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",trắng,M,89000,15
+14,271,AT07,AT07-TRANG-L,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",trắng,L,89000,27
+14,272,AT07,AT07-DODO-S,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đỏ đô,S,89000,18
+14,273,AT07,AT07-DODO-M,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đỏ đô,M,89000,47
+14,274,AT07,AT07-DODO-L,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",đỏ đô,L,89000,0
+14,275,AT07,AT07-BE-S,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",be,S,89000,52
+14,276,AT07,AT07-BE-M,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",be,M,89000,52
+14,277,AT07,AT07-BE-L,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",be,L,89000,14
+14,278,AT07,AT07-XAM-S,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",xám,S,89000,47
+14,279,AT07,AT07-XAM-M,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",xám,M,89000,6
+14,280,AT07,AT07-XAM-L,áo hai dây lụa,"[""áo 2 dây"", ""hai dây"", ""ao 2 day"", ""2 dây""]",xám,L,89000,57
+15,281,AT08,AT08-BE-FREESIZE,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",be,Freesize,179000,54
+15,282,AT08,AT08-BE-S,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",be,S,179000,36
+15,283,AT08,AT08-BE-M,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",be,M,179000,41
+15,284,AT08,AT08-BE-L,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",be,L,179000,51
+15,285,AT08,AT08-NAU-FREESIZE,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",nâu,Freesize,179000,42
+15,286,AT08,AT08-NAU-S,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",nâu,S,179000,60
+15,287,AT08,AT08-NAU-M,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",nâu,M,179000,56
+15,288,AT08,AT08-NAU-L,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",nâu,L,179000,31
+15,289,AT08,AT08-DEN-FREESIZE,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",đen,Freesize,179000,50
+15,290,AT08,AT08-DEN-S,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",đen,S,179000,31
+15,291,AT08,AT08-DEN-M,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",đen,M,179000,18
+15,292,AT08,AT08-DEN-L,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",đen,L,179000,20
+15,293,AT08,AT08-KEM-FREESIZE,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",kem,Freesize,179000,36
+15,294,AT08,AT08-KEM-S,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",kem,S,179000,18
+15,295,AT08,AT08-KEM-M,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",kem,M,179000,7
+15,296,AT08,AT08-KEM-L,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",kem,L,179000,18
+15,297,AT08,AT08-XAM-FREESIZE,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",xám,Freesize,179000,23
+15,298,AT08,AT08-XAM-S,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",xám,S,179000,8
+15,299,AT08,AT08-XAM-M,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",xám,M,179000,17
+15,300,AT08,AT08-XAM-L,áo len tăm,"[""áo len"", ""len tăm"", ""ao len"", ""len mỏng""]",xám,L,179000,12
+16,301,AT09,AT09-KEM-FREESIZE,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",kem,Freesize,249000,0
+16,302,AT09,AT09-KEM-M,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",kem,M,249000,37
+16,303,AT09,AT09-KEM-L,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",kem,L,249000,6
+16,304,AT09,AT09-NAUDAT-FREESIZE,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",nâu đất,Freesize,249000,29
+16,305,AT09,AT09-NAUDAT-M,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",nâu đất,M,249000,52
+16,306,AT09,AT09-NAUDAT-L,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",nâu đất,L,249000,47
+16,307,AT09,AT09-DEN-FREESIZE,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",đen,Freesize,249000,0
+16,308,AT09,AT09-DEN-M,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",đen,M,249000,39
+16,309,AT09,AT09-DEN-L,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",đen,L,249000,3
+16,310,AT09,AT09-XAM-FREESIZE,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xám,Freesize,249000,22
+16,311,AT09,AT09-XAM-M,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xám,M,249000,57
+16,312,AT09,AT09-XAM-L,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xám,L,249000,56
+16,313,AT09,AT09-XANHNAVY-FREESIZE,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xanh navy,Freesize,249000,50
+16,314,AT09,AT09-XANHNAVY-M,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xanh navy,M,249000,54
+16,315,AT09,AT09-XANHNAVY-L,áo cardigan len,"[""cardigan"", ""áo khoác len"", ""ao cardigan""]",xanh navy,L,249000,17
+17,316,AT10,AT10-DEN-M,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",đen,M,279000,30
+17,317,AT10,AT10-DEN-L,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",đen,L,279000,27
+17,318,AT10,AT10-DEN-XL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",đen,XL,279000,46
+17,319,AT10,AT10-DEN-XXL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",đen,XXL,279000,49
+17,320,AT10,AT10-XAMTIEU-M,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xám tiêu,M,279000,32
+17,321,AT10,AT10-XAMTIEU-L,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xám tiêu,L,279000,42
+17,322,AT10,AT10-XAMTIEU-XL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xám tiêu,XL,279000,28
+17,323,AT10,AT10-XAMTIEU-XXL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xám tiêu,XXL,279000,45
+17,324,AT10,AT10-XANHREU-M,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xanh rêu,M,279000,0
+17,325,AT10,AT10-XANHREU-L,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xanh rêu,L,279000,11
+17,326,AT10,AT10-XANHREU-XL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xanh rêu,XL,279000,14
+17,327,AT10,AT10-XANHREU-XXL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",xanh rêu,XXL,279000,0
+17,328,AT10,AT10-TRANG-M,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",trắng,M,279000,16
+17,329,AT10,AT10-TRANG-L,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",trắng,L,279000,24
+17,330,AT10,AT10-TRANG-XL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",trắng,XL,279000,27
+17,331,AT10,AT10-TRANG-XXL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",trắng,XXL,279000,56
+17,332,AT10,AT10-VANG-M,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",vàng,M,279000,56
+17,333,AT10,AT10-VANG-L,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",vàng,L,279000,4
+17,334,AT10,AT10-VANG-XL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",vàng,XL,279000,6
+17,335,AT10,AT10-VANG-XXL,áo hoodie nỉ bông,"[""hoodie"", ""áo hoodie"", ""ao hoodie"", ""áo nỉ mũ""]",vàng,XXL,279000,25
+18,336,AT11,AT11-DEN-M,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",đen,M,229000,52
+18,337,AT11,AT11-DEN-L,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",đen,L,229000,5
+18,338,AT11,AT11-DEN-XL,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",đen,XL,229000,18
+18,339,AT11,AT11-TRANG-M,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",trắng,M,229000,4
+18,340,AT11,AT11-TRANG-L,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",trắng,L,229000,18
+18,341,AT11,AT11-TRANG-XL,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",trắng,XL,229000,45
+18,342,AT11,AT11-BE-M,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",be,M,229000,16
+18,343,AT11,AT11-BE-L,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",be,L,229000,19
+18,344,AT11,AT11-BE-XL,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",be,XL,229000,13
+18,345,AT11,AT11-XANHNAVY-M,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh navy,M,229000,50
+18,346,AT11,AT11-XANHNAVY-L,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh navy,L,229000,52
+18,347,AT11,AT11-XANHNAVY-XL,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh navy,XL,229000,22
+18,348,AT11,AT11-XANHDUON-M,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh dương,M,229000,4
+18,349,AT11,AT11-XANHDUON-L,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh dương,L,229000,39
+18,350,AT11,AT11-XANHDUON-XL,áo sweater nỉ,"[""sweater"", ""áo sweater"", ""áo nỉ"", ""ao ni""]",xanh dương,XL,229000,27
+19,351,AK01,AK01-DEN-M,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đen,M,329000,0
+19,352,AK01,AK01-DEN-L,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đen,L,329000,43
+19,353,AK01,AK01-DEN-XL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đen,XL,329000,47
+19,354,AK01,AK01-DEN-XXL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đen,XXL,329000,57
+19,355,AK01,AK01-XANHREU-M,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh rêu,M,329000,54
+19,356,AK01,AK01-XANHREU-L,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh rêu,L,329000,39
+19,357,AK01,AK01-XANHREU-XL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh rêu,XL,329000,25
+19,358,AK01,AK01-XANHREU-XXL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh rêu,XXL,329000,45
+19,359,AK01,AK01-BE-M,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",be,M,329000,35
+19,360,AK01,AK01-BE-L,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",be,L,329000,3
+19,361,AK01,AK01-BE-XL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",be,XL,329000,55
+19,362,AK01,AK01-BE-XXL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",be,XXL,329000,30
+19,363,AK01,AK01-DODO-M,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đỏ đô,M,329000,43
+19,364,AK01,AK01-DODO-L,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đỏ đô,L,329000,32
+19,365,AK01,AK01-DODO-XL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đỏ đô,XL,329000,30
+19,366,AK01,AK01-DODO-XXL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",đỏ đô,XXL,329000,36
+19,367,AK01,AK01-XANHNAVY-M,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh navy,M,329000,20
+19,368,AK01,AK01-XANHNAVY-L,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh navy,L,329000,37
+19,369,AK01,AK01-XANHNAVY-XL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh navy,XL,329000,32
+19,370,AK01,AK01-XANHNAVY-XXL,áo khoác bomber,"[""bomber"", ""áo bomber"", ""khoác bomber"", ""ao khoac bomber""]",xanh navy,XXL,329000,49
+20,371,AK02,AK02-XANHNHAT-S,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh nhạt,S,349000,18
+20,372,AK02,AK02-XANHNHAT-M,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh nhạt,M,349000,8
+20,373,AK02,AK02-XANHNHAT-L,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh nhạt,L,349000,31
+20,374,AK02,AK02-XANHNHAT-XL,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh nhạt,XL,349000,32
+20,375,AK02,AK02-XANHDAM-S,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh đậm,S,349000,45
+20,376,AK02,AK02-XANHDAM-M,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh đậm,M,349000,4
+20,377,AK02,AK02-XANHDAM-L,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh đậm,L,349000,23
+20,378,AK02,AK02-XANHDAM-XL,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh đậm,XL,349000,16
+20,379,AK02,AK02-DEN-S,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",đen,S,349000,19
+20,380,AK02,AK02-DEN-M,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",đen,M,349000,59
+20,381,AK02,AK02-DEN-L,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",đen,L,349000,59
+20,382,AK02,AK02-DEN-XL,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",đen,XL,349000,3
+20,383,AK02,AK02-VANG-S,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",vàng,S,349000,15
+20,384,AK02,AK02-VANG-M,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",vàng,M,349000,49
+20,385,AK02,AK02-VANG-L,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",vàng,L,349000,38
+20,386,AK02,AK02-VANG-XL,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",vàng,XL,349000,47
+20,387,AK02,AK02-XANHNAVY-S,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh navy,S,349000,48
+20,388,AK02,AK02-XANHNAVY-M,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh navy,M,349000,53
+20,389,AK02,AK02-XANHNAVY-L,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh navy,L,349000,0
+20,390,AK02,AK02-XANHNAVY-XL,áo khoác jean,"[""khoác jean"", ""áo jean"", ""ao khoac bo"", ""khoác bò""]",xanh navy,XL,349000,28
+21,391,AK03,AK03-DEN-S,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",đen,S,389000,40
+21,392,AK03,AK03-DEN-M,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",đen,M,389000,38
+21,393,AK03,AK03-DEN-L,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",đen,L,389000,30
+21,394,AK03,AK03-DEN-XL,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",đen,XL,389000,38
+21,395,AK03,AK03-BE-S,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",be,S,389000,47
+21,396,AK03,AK03-BE-M,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",be,M,389000,22
+21,397,AK03,AK03-BE-L,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",be,L,389000,10
+21,398,AK03,AK03-BE-XL,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",be,XL,389000,23
+21,399,AK03,AK03-NAUTAY-S,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",nâu tây,S,389000,37
+21,400,AK03,AK03-NAUTAY-M,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",nâu tây,M,389000,47
+21,401,AK03,AK03-NAUTAY-L,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",nâu tây,L,389000,16
+21,402,AK03,AK03-NAUTAY-XL,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",nâu tây,XL,389000,20
+21,403,AK03,AK03-XAM-S,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xám,S,389000,51
+21,404,AK03,AK03-XAM-M,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xám,M,389000,21
+21,405,AK03,AK03-XAM-L,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xám,L,389000,56
+21,406,AK03,AK03-XAM-XL,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xám,XL,389000,17
+21,407,AK03,AK03-XANHREU-S,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xanh rêu,S,389000,22
+21,408,AK03,AK03-XANHREU-M,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xanh rêu,M,389000,0
+21,409,AK03,AK03-XANHREU-L,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xanh rêu,L,389000,20
+21,410,AK03,AK03-XANHREU-XL,áo blazer dáng rộng,"[""blazer"", ""áo blazer"", ""ao vest"", ""áo vest""]",xanh rêu,XL,389000,0
+22,411,AK04,AK04-XAM-M,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xám,M,149000,47
+22,412,AK04,AK04-XAM-L,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xám,L,149000,43
+22,413,AK04,AK04-XAM-XL,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xám,XL,149000,34
+22,414,AK04,AK04-HONG-M,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",hồng,M,149000,3
+22,415,AK04,AK04-HONG-L,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",hồng,L,149000,33
+22,416,AK04,AK04-HONG-XL,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",hồng,XL,149000,24
+22,417,AK04,AK04-XANHNGOC-M,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xanh ngọc,M,149000,6
+22,418,AK04,AK04-XANHNGOC-L,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xanh ngọc,L,149000,58
+22,419,AK04,AK04-XANHNGOC-XL,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",xanh ngọc,XL,149000,55
+22,420,AK04,AK04-DEN-M,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",đen,M,149000,0
+22,421,AK04,AK04-DEN-L,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",đen,L,149000,39
+22,422,AK04,AK04-DEN-XL,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",đen,XL,149000,6
+22,423,AK04,AK04-TRANG-M,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",trắng,M,149000,54
+22,424,AK04,AK04-TRANG-L,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",trắng,L,149000,22
+22,425,AK04,AK04-TRANG-XL,áo khoác chống nắng,"[""áo chống nắng"", ""chống nắng"", ""ao nang""]",trắng,XL,149000,18
+23,426,QJ01,QJ01-XANHNHAT-26,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,26,259000,29
+23,427,QJ01,QJ01-XANHNHAT-27,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,27,259000,53
+23,428,QJ01,QJ01-XANHNHAT-28,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,28,259000,52
+23,429,QJ01,QJ01-XANHNHAT-29,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,29,259000,31
+23,430,QJ01,QJ01-XANHNHAT-30,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,30,259000,22
+23,431,QJ01,QJ01-XANHNHAT-31,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,31,259000,30
+23,432,QJ01,QJ01-XANHNHAT-32,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh nhạt,32,259000,42
+23,433,QJ01,QJ01-XANHDAM-26,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,26,259000,0
+23,434,QJ01,QJ01-XANHDAM-27,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,27,259000,9
+23,435,QJ01,QJ01-XANHDAM-28,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,28,259000,16
+23,436,QJ01,QJ01-XANHDAM-29,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,29,259000,19
+23,437,QJ01,QJ01-XANHDAM-30,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,30,259000,13
+23,438,QJ01,QJ01-XANHDAM-31,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,31,259000,38
+23,439,QJ01,QJ01-XANHDAM-32,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xanh đậm,32,259000,0
+23,440,QJ01,QJ01-DEN-26,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,26,259000,0
+23,441,QJ01,QJ01-DEN-27,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,27,259000,41
+23,442,QJ01,QJ01-DEN-28,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,28,259000,5
+23,443,QJ01,QJ01-DEN-29,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,29,259000,48
+23,444,QJ01,QJ01-DEN-30,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,30,259000,58
+23,445,QJ01,QJ01-DEN-31,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,31,259000,46
+23,446,QJ01,QJ01-DEN-32,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",đen,32,259000,19
+23,447,QJ01,QJ01-XAMKHOI-26,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,26,259000,43
+23,448,QJ01,QJ01-XAMKHOI-27,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,27,259000,54
+23,449,QJ01,QJ01-XAMKHOI-28,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,28,259000,30
+23,450,QJ01,QJ01-XAMKHOI-29,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,29,259000,17
+23,451,QJ01,QJ01-XAMKHOI-30,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,30,259000,20
+23,452,QJ01,QJ01-XAMKHOI-31,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,31,259000,7
+23,453,QJ01,QJ01-XAMKHOI-32,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",xám khói,32,259000,0
+23,454,QJ01,QJ01-BE-26,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,26,259000,41
+23,455,QJ01,QJ01-BE-27,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,27,259000,39
+23,456,QJ01,QJ01-BE-28,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,28,259000,31
+23,457,QJ01,QJ01-BE-29,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,29,259000,47
+23,458,QJ01,QJ01-BE-30,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,30,259000,28
+23,459,QJ01,QJ01-BE-31,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,31,259000,35
+23,460,QJ01,QJ01-BE-32,quần jean ống rộng,"[""quần jean"", ""jean ống rộng"", ""quan bo"", ""quần bò""]",be,32,259000,31
+24,461,QJ02,QJ02-DEN-26,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,26,239000,0
+24,462,QJ02,QJ02-DEN-27,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,27,239000,23
+24,463,QJ02,QJ02-DEN-28,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,28,239000,4
+24,464,QJ02,QJ02-DEN-29,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,29,239000,46
+24,465,QJ02,QJ02-DEN-30,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,30,239000,39
+24,466,QJ02,QJ02-DEN-31,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",đen,31,239000,4
+24,467,QJ02,QJ02-XANHDAM-26,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,26,239000,46
+24,468,QJ02,QJ02-XANHDAM-27,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,27,239000,39
+24,469,QJ02,QJ02-XANHDAM-28,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,28,239000,0
+24,470,QJ02,QJ02-XANHDAM-29,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,29,239000,33
+24,471,QJ02,QJ02-XANHDAM-30,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,30,239000,31
+24,472,QJ02,QJ02-XANHDAM-31,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh đậm,31,239000,14
+24,473,QJ02,QJ02-XANHNHAT-26,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,26,239000,30
+24,474,QJ02,QJ02-XANHNHAT-27,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,27,239000,34
+24,475,QJ02,QJ02-XANHNHAT-28,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,28,239000,33
+24,476,QJ02,QJ02-XANHNHAT-29,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,29,239000,24
+24,477,QJ02,QJ02-XANHNHAT-30,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,30,239000,9
+24,478,QJ02,QJ02-XANHNHAT-31,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",xanh nhạt,31,239000,24
+24,479,QJ02,QJ02-BE-26,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,26,239000,34
+24,480,QJ02,QJ02-BE-27,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,27,239000,28
+24,481,QJ02,QJ02-BE-28,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,28,239000,38
+24,482,QJ02,QJ02-BE-29,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,29,239000,0
+24,483,QJ02,QJ02-BE-30,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,30,239000,19
+24,484,QJ02,QJ02-BE-31,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",be,31,239000,52
+24,485,QJ02,QJ02-VANG-26,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,26,239000,35
+24,486,QJ02,QJ02-VANG-27,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,27,239000,3
+24,487,QJ02,QJ02-VANG-28,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,28,239000,37
+24,488,QJ02,QJ02-VANG-29,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,29,239000,6
+24,489,QJ02,QJ02-VANG-30,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,30,239000,26
+24,490,QJ02,QJ02-VANG-31,quần jean skinny,"[""jean ôm"", ""quần bò ôm"", ""skinny"", ""quan jean om""]",vàng,31,239000,34
+25,491,QJ03,QJ03-XANHNHAT-S,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",xanh nhạt,S,169000,16
+25,492,QJ03,QJ03-XANHNHAT-M,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",xanh nhạt,M,169000,11
+25,493,QJ03,QJ03-XANHNHAT-L,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",xanh nhạt,L,169000,31
+25,494,QJ03,QJ03-XANHNHAT-XL,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",xanh nhạt,XL,169000,34
+25,495,QJ03,QJ03-DEN-S,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đen,S,169000,43
+25,496,QJ03,QJ03-DEN-M,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đen,M,169000,18
+25,497,QJ03,QJ03-DEN-L,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đen,L,169000,22
+25,498,QJ03,QJ03-DEN-XL,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đen,XL,169000,38
+25,499,QJ03,QJ03-TRANG-S,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",trắng,S,169000,17
+25,500,QJ03,QJ03-TRANG-M,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",trắng,M,169000,10
+25,501,QJ03,QJ03-TRANG-L,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",trắng,L,169000,10
+25,502,QJ03,QJ03-TRANG-XL,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",trắng,XL,169000,12
+25,503,QJ03,QJ03-TIM-S,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",tím,S,169000,48
+25,504,QJ03,QJ03-TIM-M,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",tím,M,169000,48
+25,505,QJ03,QJ03-TIM-L,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",tím,L,169000,56
+25,506,QJ03,QJ03-TIM-XL,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",tím,XL,169000,33
+25,507,QJ03,QJ03-DODO-S,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đỏ đô,S,169000,38
+25,508,QJ03,QJ03-DODO-M,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đỏ đô,M,169000,15
+25,509,QJ03,QJ03-DODO-L,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đỏ đô,L,169000,35
+25,510,QJ03,QJ03-DODO-XL,quần short jean,"[""short jean"", ""quần đùi bò"", ""sooc jean"", ""quan sooc""]",đỏ đô,XL,169000,11
+26,511,QT01,QT01-DEN-S,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",đen,S,249000,53
+26,512,QT01,QT01-DEN-M,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",đen,M,249000,24
+26,513,QT01,QT01-DEN-L,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",đen,L,249000,35
+26,514,QT01,QT01-DEN-XL,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",đen,XL,249000,3
+26,515,QT01,QT01-BE-S,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",be,S,249000,22
+26,516,QT01,QT01-BE-M,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",be,M,249000,40
+26,517,QT01,QT01-BE-L,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",be,L,249000,34
+26,518,QT01,QT01-BE-XL,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",be,XL,249000,31
+26,519,QT01,QT01-XAM-S,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xám,S,249000,25
+26,520,QT01,QT01-XAM-M,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xám,M,249000,51
+26,521,QT01,QT01-XAM-L,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xám,L,249000,32
+26,522,QT01,QT01-XAM-XL,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xám,XL,249000,58
+26,523,QT01,QT01-NAU-S,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",nâu,S,249000,47
+26,524,QT01,QT01-NAU-M,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",nâu,M,249000,27
+26,525,QT01,QT01-NAU-L,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",nâu,L,249000,52
+26,526,QT01,QT01-NAU-XL,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",nâu,XL,249000,23
+26,527,QT01,QT01-XANHNAVY-S,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xanh navy,S,249000,48
+26,528,QT01,QT01-XANHNAVY-M,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xanh navy,M,249000,27
+26,529,QT01,QT01-XANHNAVY-L,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xanh navy,L,249000,45
+26,530,QT01,QT01-XANHNAVY-XL,quần tây ống suông,"[""quần tây"", ""quần âu"", ""quan tay"", ""quần suông""]",xanh navy,XL,249000,44
+27,531,QT02,QT02-BE-28,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,28,269000,5
+27,532,QT02,QT02-BE-29,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,29,269000,40
+27,533,QT02,QT02-BE-30,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,30,269000,9
+27,534,QT02,QT02-BE-31,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,31,269000,31
+27,535,QT02,QT02-BE-32,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,32,269000,32
+27,536,QT02,QT02-BE-34,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",be,34,269000,0
+27,537,QT02,QT02-XANHREU-28,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,28,269000,58
+27,538,QT02,QT02-XANHREU-29,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,29,269000,12
+27,539,QT02,QT02-XANHREU-30,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,30,269000,0
+27,540,QT02,QT02-XANHREU-31,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,31,269000,19
+27,541,QT02,QT02-XANHREU-32,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,32,269000,47
+27,542,QT02,QT02-XANHREU-34,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh rêu,34,269000,8
+27,543,QT02,QT02-DEN-28,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,28,269000,57
+27,544,QT02,QT02-DEN-29,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,29,269000,37
+27,545,QT02,QT02-DEN-30,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,30,269000,23
+27,546,QT02,QT02-DEN-31,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,31,269000,59
+27,547,QT02,QT02-DEN-32,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,32,269000,58
+27,548,QT02,QT02-DEN-34,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",đen,34,269000,42
+27,549,QT02,QT02-NAU-28,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,28,269000,0
+27,550,QT02,QT02-NAU-29,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,29,269000,21
+27,551,QT02,QT02-NAU-30,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,30,269000,50
+27,552,QT02,QT02-NAU-31,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,31,269000,9
+27,553,QT02,QT02-NAU-32,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,32,269000,48
+27,554,QT02,QT02-NAU-34,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",nâu,34,269000,31
+27,555,QT02,QT02-XANHNAVY-28,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,28,269000,22
+27,556,QT02,QT02-XANHNAVY-29,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,29,269000,5
+27,557,QT02,QT02-XANHNAVY-30,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,30,269000,6
+27,558,QT02,QT02-XANHNAVY-31,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,31,269000,26
+27,559,QT02,QT02-XANHNAVY-32,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,32,269000,18
+27,560,QT02,QT02-XANHNAVY-34,quần kaki túi hộp,"[""quần kaki"", ""kaki túi hộp"", ""cargo"", ""quan tui hop""]",xanh navy,34,269000,39
+28,561,QT03,QT03-DEN-M,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",đen,M,189000,8
+28,562,QT03,QT03-DEN-L,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",đen,L,189000,27
+28,563,QT03,QT03-DEN-XL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",đen,XL,189000,18
+28,564,QT03,QT03-DEN-XXL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",đen,XXL,189000,40
+28,565,QT03,QT03-XAM-M,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xám,M,189000,32
+28,566,QT03,QT03-XAM-L,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xám,L,189000,32
+28,567,QT03,QT03-XAM-XL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xám,XL,189000,3
+28,568,QT03,QT03-XAM-XXL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xám,XXL,189000,32
+28,569,QT03,QT03-TRANG-M,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",trắng,M,189000,46
+28,570,QT03,QT03-TRANG-L,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",trắng,L,189000,7
+28,571,QT03,QT03-TRANG-XL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",trắng,XL,189000,25
+28,572,QT03,QT03-TRANG-XXL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",trắng,XXL,189000,22
+28,573,QT03,QT03-XANHBO-M,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh bơ,M,189000,30
+28,574,QT03,QT03-XANHBO-L,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh bơ,L,189000,32
+28,575,QT03,QT03-XANHBO-XL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh bơ,XL,189000,15
+28,576,QT03,QT03-XANHBO-XXL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh bơ,XXL,189000,57
+28,577,QT03,QT03-XANHNAVY-M,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh navy,M,189000,18
+28,578,QT03,QT03-XANHNAVY-L,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh navy,L,189000,25
+28,579,QT03,QT03-XANHNAVY-XL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh navy,XL,189000,47
+28,580,QT03,QT03-XANHNAVY-XXL,quần jogger nỉ,"[""jogger"", ""quần jogger"", ""quan ni"", ""quần thể thao""]",xanh navy,XXL,189000,56
+29,581,QT04,QT04-DEN-S,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",đen,S,139000,39
+29,582,QT04,QT04-DEN-M,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",đen,M,139000,52
+29,583,QT04,QT04-DEN-L,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",đen,L,139000,6
+29,584,QT04,QT04-DEN-XL,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",đen,XL,139000,50
+29,585,QT04,QT04-XAMDAM-S,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",xám đậm,S,139000,60
+29,586,QT04,QT04-XAMDAM-M,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",xám đậm,M,139000,52
+29,587,QT04,QT04-XAMDAM-L,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",xám đậm,L,139000,41
+29,588,QT04,QT04-XAMDAM-XL,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",xám đậm,XL,139000,17
+29,589,QT04,QT04-NAU-S,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",nâu,S,139000,42
+29,590,QT04,QT04-NAU-M,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",nâu,M,139000,51
+29,591,QT04,QT04-NAU-L,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",nâu,L,139000,45
+29,592,QT04,QT04-NAU-XL,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",nâu,XL,139000,11
+29,593,QT04,QT04-TIM-S,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",tím,S,139000,60
+29,594,QT04,QT04-TIM-M,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",tím,M,139000,5
+29,595,QT04,QT04-TIM-L,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",tím,L,139000,31
+29,596,QT04,QT04-TIM-XL,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",tím,XL,139000,0
+29,597,QT04,QT04-HONG-S,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",hồng,S,139000,11
+29,598,QT04,QT04-HONG-M,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",hồng,M,139000,21
+29,599,QT04,QT04-HONG-L,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",hồng,L,139000,29
+29,600,QT04,QT04-HONG-XL,quần legging nâng mông,"[""legging"", ""quần legging"", ""quan tap""]",hồng,XL,139000,11
+30,601,CV01,CV01-DEN-S,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",đen,S,179000,26
+30,602,CV01,CV01-DEN-M,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",đen,M,179000,20
+30,603,CV01,CV01-DEN-L,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",đen,L,179000,19
+30,604,CV01,CV01-DEN-XL,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",đen,XL,179000,33
+30,605,CV01,CV01-TRANG-S,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",trắng,S,179000,21
+30,606,CV01,CV01-TRANG-M,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",trắng,M,179000,24
+30,607,CV01,CV01-TRANG-L,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",trắng,L,179000,32
+30,608,CV01,CV01-TRANG-XL,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",trắng,XL,179000,12
+30,609,CV01,CV01-BE-S,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",be,S,179000,17
+30,610,CV01,CV01-BE-M,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",be,M,179000,49
+30,611,CV01,CV01-BE-L,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",be,L,179000,28
+30,612,CV01,CV01-BE-XL,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",be,XL,179000,54
+30,613,CV01,CV01-NAU-S,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",nâu,S,179000,8
+30,614,CV01,CV01-NAU-M,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",nâu,M,179000,3
+30,615,CV01,CV01-NAU-L,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",nâu,L,179000,10
+30,616,CV01,CV01-NAU-XL,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",nâu,XL,179000,46
+30,617,CV01,CV01-TIM-S,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",tím,S,179000,19
+30,618,CV01,CV01-TIM-M,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",tím,M,179000,55
+30,619,CV01,CV01-TIM-L,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",tím,L,179000,26
+30,620,CV01,CV01-TIM-XL,chân váy chữ A,"[""chân váy"", ""váy chữ A"", ""chan vay"", ""cv chữ a""]",tím,XL,179000,17
+31,621,CV02,CV02-DEN-S,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",đen,S,189000,0
+31,622,CV02,CV02-DEN-M,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",đen,M,189000,38
+31,623,CV02,CV02-DEN-L,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",đen,L,189000,42
+31,624,CV02,CV02-XAM-S,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",xám,S,189000,7
+31,625,CV02,CV02-XAM-M,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",xám,M,189000,32
+31,626,CV02,CV02-XAM-L,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",xám,L,189000,22
+31,627,CV02,CV02-TRANG-S,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",trắng,S,189000,10
+31,628,CV02,CV02-TRANG-M,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",trắng,M,189000,5
+31,629,CV02,CV02-TRANG-L,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",trắng,L,189000,34
+31,630,CV02,CV02-BE-S,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",be,S,189000,18
+31,631,CV02,CV02-BE-M,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",be,M,189000,11
+31,632,CV02,CV02-BE-L,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",be,L,189000,26
+31,633,CV02,CV02-KEM-S,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",kem,S,189000,50
+31,634,CV02,CV02-KEM-M,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",kem,M,189000,37
+31,635,CV02,CV02-KEM-L,chân váy xếp ly,"[""váy xếp ly"", ""chân váy ly"", ""xếp ly""]",kem,L,189000,50
+32,636,VD01,VD01-VANG-S,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",vàng,S,269000,44
+32,637,VD01,VD01-VANG-M,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",vàng,M,269000,34
+32,638,VD01,VD01-VANG-L,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",vàng,L,269000,20
+32,639,VD01,VD01-VANG-XL,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",vàng,XL,269000,0
+32,640,VD01,VD01-HONG-S,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",hồng,S,269000,31
+32,641,VD01,VD01-HONG-M,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",hồng,M,269000,18
+32,642,VD01,VD01-HONG-L,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",hồng,L,269000,9
+32,643,VD01,VD01-HONG-XL,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",hồng,XL,269000,26
+32,644,VD01,VD01-XANHDUON-S,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xanh dương,S,269000,44
+32,645,VD01,VD01-XANHDUON-M,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xanh dương,M,269000,28
+32,646,VD01,VD01-XANHDUON-L,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xanh dương,L,269000,10
+32,647,VD01,VD01-XANHDUON-XL,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xanh dương,XL,269000,55
+32,648,VD01,VD01-TRANG-S,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",trắng,S,269000,45
+32,649,VD01,VD01-TRANG-M,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",trắng,M,269000,43
+32,650,VD01,VD01-TRANG-L,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",trắng,L,269000,4
+32,651,VD01,VD01-TRANG-XL,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",trắng,XL,269000,0
+32,652,VD01,VD01-XAM-S,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xám,S,269000,11
+32,653,VD01,VD01-XAM-M,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xám,M,269000,16
+32,654,VD01,VD01-XAM-L,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xám,L,269000,0
+32,655,VD01,VD01-XAM-XL,váy đầm hoa nhí,"[""váy hoa"", ""đầm hoa nhí"", ""vay hoa nhi"", ""đầm hoa""]",xám,XL,269000,16
+33,656,VD02,VD02-TRANG-S,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",trắng,S,219000,58
+33,657,VD02,VD02-TRANG-M,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",trắng,M,219000,52
+33,658,VD02,VD02-TRANG-L,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",trắng,L,219000,60
+33,659,VD02,VD02-DEN-S,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đen,S,219000,20
+33,660,VD02,VD02-DEN-M,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đen,M,219000,12
+33,661,VD02,VD02-DEN-L,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đen,L,219000,37
+33,662,VD02,VD02-DO-S,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đỏ,S,219000,14
+33,663,VD02,VD02-DO-M,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đỏ,M,219000,58
+33,664,VD02,VD02-DO-L,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",đỏ,L,219000,0
+33,665,VD02,VD02-BE-S,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",be,S,219000,0
+33,666,VD02,VD02-BE-M,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",be,M,219000,18
+33,667,VD02,VD02-BE-L,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",be,L,219000,4
+33,668,VD02,VD02-TIM-S,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",tím,S,219000,6
+33,669,VD02,VD02-TIM-M,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",tím,M,219000,29
+33,670,VD02,VD02-TIM-L,váy babydoll,"[""babydoll"", ""đầm babydoll"", ""vay babydoll""]",tím,L,219000,50
+34,671,VD03,VD03-DEN-S,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đen,S,299000,52
+34,672,VD03,VD03-DEN-M,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đen,M,299000,40
+34,673,VD03,VD03-DEN-L,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đen,L,299000,35
+34,674,VD03,VD03-DODO-S,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đỏ đô,S,299000,42
+34,675,VD03,VD03-DODO-M,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đỏ đô,M,299000,0
+34,676,VD03,VD03-DODO-L,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",đỏ đô,L,299000,58
+34,677,VD03,VD03-TRANG-S,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",trắng,S,299000,22
+34,678,VD03,VD03-TRANG-M,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",trắng,M,299000,4
+34,679,VD03,VD03-TRANG-L,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",trắng,L,299000,0
+34,680,VD03,VD03-BE-S,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",be,S,299000,28
+34,681,VD03,VD03-BE-M,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",be,M,299000,9
+34,682,VD03,VD03-BE-L,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",be,L,299000,31
+34,683,VD03,VD03-NAU-S,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",nâu,S,299000,0
+34,684,VD03,VD03-NAU-M,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",nâu,M,299000,41
+34,685,VD03,VD03-NAU-L,đầm body dự tiệc,"[""đầm body"", ""váy body"", ""vay du tiec"", ""đầm ôm""]",nâu,L,299000,11
+35,686,ST01,ST01-HONG-M,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",hồng,M,199000,40
+35,687,ST01,ST01-HONG-L,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",hồng,L,199000,23
+35,688,ST01,ST01-HONG-XL,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",hồng,XL,199000,41
+35,689,ST01,ST01-XANHNAVY-M,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",xanh navy,M,199000,32
+35,690,ST01,ST01-XANHNAVY-L,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",xanh navy,L,199000,30
+35,691,ST01,ST01-XANHNAVY-XL,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",xanh navy,XL,199000,47
+35,692,ST01,ST01-DODO-M,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",đỏ đô,M,199000,44
+35,693,ST01,ST01-DODO-L,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",đỏ đô,L,199000,52
+35,694,ST01,ST01-DODO-XL,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",đỏ đô,XL,199000,58
+35,695,ST01,ST01-KEM-M,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",kem,M,199000,31
+35,696,ST01,ST01-KEM-L,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",kem,L,199000,29
+35,697,ST01,ST01-KEM-XL,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",kem,XL,199000,32
+35,698,ST01,ST01-NAU-M,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",nâu,M,199000,49
+35,699,ST01,ST01-NAU-L,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",nâu,L,199000,30
+35,700,ST01,ST01-NAU-XL,set bộ đồ ngủ lụa,"[""đồ ngủ"", ""pijama"", ""bộ lụa"", ""set ngu""]",nâu,XL,199000,19
+36,701,ST02,ST02-DEN-S,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",đen,S,259000,33
+36,702,ST02,ST02-DEN-M,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",đen,M,259000,0
+36,703,ST02,ST02-DEN-L,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",đen,L,259000,8
+36,704,ST02,ST02-DEN-XL,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",đen,XL,259000,50
+36,705,ST02,ST02-XAM-S,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xám,S,259000,54
+36,706,ST02,ST02-XAM-M,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xám,M,259000,6
+36,707,ST02,ST02-XAM-L,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xám,L,259000,38
+36,708,ST02,ST02-XAM-XL,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xám,XL,259000,45
+36,709,ST02,ST02-XANHREU-S,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xanh rêu,S,259000,25
+36,710,ST02,ST02-XANHREU-M,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xanh rêu,M,259000,51
+36,711,ST02,ST02-XANHREU-L,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xanh rêu,L,259000,49
+36,712,ST02,ST02-XANHREU-XL,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",xanh rêu,XL,259000,0
+36,713,ST02,ST02-HONG-S,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",hồng,S,259000,22
+36,714,ST02,ST02-HONG-M,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",hồng,M,259000,39
+36,715,ST02,ST02-HONG-L,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",hồng,L,259000,12
+36,716,ST02,ST02-HONG-XL,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",hồng,XL,259000,17
+36,717,ST02,ST02-NAU-S,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",nâu,S,259000,25
+36,718,ST02,ST02-NAU-M,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",nâu,M,259000,26
+36,719,ST02,ST02-NAU-L,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",nâu,L,259000,20
+36,720,ST02,ST02-NAU-XL,set thể thao nữ,"[""set thể thao"", ""bộ thể thao"", ""bo tap""]",nâu,XL,259000,54
+37,721,GI01,GI01-TRANG-36,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,36,399000,55
+37,722,GI01,GI01-TRANG-37,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,37,399000,46
+37,723,GI01,GI01-TRANG-38,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,38,399000,4
+37,724,GI01,GI01-TRANG-39,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,39,399000,45
+37,725,GI01,GI01-TRANG-40,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,40,399000,20
+37,726,GI01,GI01-TRANG-41,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,41,399000,0
+37,727,GI01,GI01-TRANG-42,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,42,399000,51
+37,728,GI01,GI01-TRANG-43,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",trắng,43,399000,24
+37,729,GI01,GI01-DEN-36,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,36,399000,14
+37,730,GI01,GI01-DEN-37,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,37,399000,39
+37,731,GI01,GI01-DEN-38,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,38,399000,7
+37,732,GI01,GI01-DEN-39,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,39,399000,43
+37,733,GI01,GI01-DEN-40,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,40,399000,8
+37,734,GI01,GI01-DEN-41,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,41,399000,16
+37,735,GI01,GI01-DEN-42,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,42,399000,32
+37,736,GI01,GI01-DEN-43,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đen,43,399000,26
+37,737,GI01,GI01-BE-36,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,36,399000,23
+37,738,GI01,GI01-BE-37,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,37,399000,39
+37,739,GI01,GI01-BE-38,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,38,399000,59
+37,740,GI01,GI01-BE-39,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,39,399000,0
+37,741,GI01,GI01-BE-40,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,40,399000,42
+37,742,GI01,GI01-BE-41,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,41,399000,0
+37,743,GI01,GI01-BE-42,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,42,399000,31
+37,744,GI01,GI01-BE-43,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",be,43,399000,34
+37,745,GI01,GI01-DODO-36,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,36,399000,29
+37,746,GI01,GI01-DODO-37,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,37,399000,51
+37,747,GI01,GI01-DODO-38,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,38,399000,25
+37,748,GI01,GI01-DODO-39,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,39,399000,21
+37,749,GI01,GI01-DODO-40,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,40,399000,40
+37,750,GI01,GI01-DODO-41,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,41,399000,45
+37,751,GI01,GI01-DODO-42,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,42,399000,17
+37,752,GI01,GI01-DODO-43,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",đỏ đô,43,399000,41
+37,753,GI01,GI01-KEM-36,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,36,399000,0
+37,754,GI01,GI01-KEM-37,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,37,399000,16
+37,755,GI01,GI01-KEM-38,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,38,399000,51
+37,756,GI01,GI01-KEM-39,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,39,399000,23
+37,757,GI01,GI01-KEM-40,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,40,399000,34
+37,758,GI01,GI01-KEM-41,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,41,399000,14
+37,759,GI01,GI01-KEM-42,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,42,399000,37
+37,760,GI01,GI01-KEM-43,giày sneaker trắng,"[""giày sneaker"", ""sneaker"", ""giày thể thao"", ""giay trang""]",kem,43,399000,35
+38,761,GI02,GI02-DEN-36,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,36,189000,0
+38,762,GI02,GI02-DEN-37,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,37,189000,5
+38,763,GI02,GI02-DEN-38,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,38,189000,32
+38,764,GI02,GI02-DEN-39,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,39,189000,58
+38,765,GI02,GI02-DEN-40,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,40,189000,30
+38,766,GI02,GI02-DEN-41,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,41,189000,48
+38,767,GI02,GI02-DEN-42,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",đen,42,189000,21
+38,768,GI02,GI02-BE-36,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,36,189000,4
+38,769,GI02,GI02-BE-37,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,37,189000,13
+38,770,GI02,GI02-BE-38,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,38,189000,42
+38,771,GI02,GI02-BE-39,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,39,189000,47
+38,772,GI02,GI02-BE-40,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,40,189000,8
+38,773,GI02,GI02-BE-41,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,41,189000,9
+38,774,GI02,GI02-BE-42,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",be,42,189000,40
+38,775,GI02,GI02-NAU-36,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,36,189000,8
+38,776,GI02,GI02-NAU-37,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,37,189000,22
+38,777,GI02,GI02-NAU-38,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,38,189000,17
+38,778,GI02,GI02-NAU-39,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,39,189000,13
+38,779,GI02,GI02-NAU-40,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,40,189000,0
+38,780,GI02,GI02-NAU-41,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,41,189000,36
+38,781,GI02,GI02-NAU-42,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",nâu,42,189000,60
+38,782,GI02,GI02-KEM-36,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,36,189000,25
+38,783,GI02,GI02-KEM-37,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,37,189000,55
+38,784,GI02,GI02-KEM-38,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,38,189000,12
+38,785,GI02,GI02-KEM-39,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,39,189000,12
+38,786,GI02,GI02-KEM-40,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,40,189000,14
+38,787,GI02,GI02-KEM-41,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,41,189000,51
+38,788,GI02,GI02-KEM-42,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",kem,42,189000,7
+38,789,GI02,GI02-HONG-36,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,36,189000,52
+38,790,GI02,GI02-HONG-37,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,37,189000,32
+38,791,GI02,GI02-HONG-38,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,38,189000,51
+38,792,GI02,GI02-HONG-39,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,39,189000,46
+38,793,GI02,GI02-HONG-40,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,40,189000,39
+38,794,GI02,GI02-HONG-41,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,41,189000,42
+38,795,GI02,GI02-HONG-42,dép sandal quai ngang,"[""sandal"", ""dép sandal"", ""giày sandal"", ""dep quai ngang""]",hồng,42,189000,43
+39,796,GI03,GI03-DEN-35,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đen,35,319000,33
+39,797,GI03,GI03-DEN-36,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đen,36,319000,22
+39,798,GI03,GI03-DEN-37,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đen,37,319000,40
+39,799,GI03,GI03-DEN-38,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đen,38,319000,0
+39,800,GI03,GI03-DEN-39,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đen,39,319000,22
+39,801,GI03,GI03-KEM-35,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",kem,35,319000,5
+39,802,GI03,GI03-KEM-36,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",kem,36,319000,0
+39,803,GI03,GI03-KEM-37,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",kem,37,319000,7
+39,804,GI03,GI03-KEM-38,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",kem,38,319000,57
+39,805,GI03,GI03-KEM-39,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",kem,39,319000,41
+39,806,GI03,GI03-DODO-35,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đỏ đô,35,319000,32
+39,807,GI03,GI03-DODO-36,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đỏ đô,36,319000,53
+39,808,GI03,GI03-DODO-37,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đỏ đô,37,319000,5
+39,809,GI03,GI03-DODO-38,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đỏ đô,38,319000,54
+39,810,GI03,GI03-DODO-39,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",đỏ đô,39,319000,15
+39,811,GI03,GI03-XANHREU-35,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xanh rêu,35,319000,33
+39,812,GI03,GI03-XANHREU-36,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xanh rêu,36,319000,6
+39,813,GI03,GI03-XANHREU-37,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xanh rêu,37,319000,54
+39,814,GI03,GI03-XANHREU-38,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xanh rêu,38,319000,24
+39,815,GI03,GI03-XANHREU-39,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xanh rêu,39,319000,8
+39,816,GI03,GI03-XAM-35,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xám,35,319000,14
+39,817,GI03,GI03-XAM-36,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xám,36,319000,0
+39,818,GI03,GI03-XAM-37,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xám,37,319000,31
+39,819,GI03,GI03-XAM-38,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xám,38,319000,42
+39,820,GI03,GI03-XAM-39,giày cao gót mũi nhọn,"[""cao gót"", ""giày cao gót"", ""giay got""]",xám,39,319000,26
+40,821,TX01,TX01-DEN-FREESIZE,túi xách đeo chéo,"[""túi đeo chéo"", ""túi xách"", ""tui cheo"", ""túi""]",đen,Freesize,229000,52
+40,822,TX01,TX01-TRANG-FREESIZE,túi xách đeo chéo,"[""túi đeo chéo"", ""túi xách"", ""tui cheo"", ""túi""]",trắng,Freesize,229000,41
+40,823,TX01,TX01-NAU-FREESIZE,túi xách đeo chéo,"[""túi đeo chéo"", ""túi xách"", ""tui cheo"", ""túi""]",nâu,Freesize,229000,0
+40,824,TX01,TX01-BE-FREESIZE,túi xách đeo chéo,"[""túi đeo chéo"", ""túi xách"", ""tui cheo"", ""túi""]",be,Freesize,229000,24
+40,825,TX01,TX01-HONG-FREESIZE,túi xách đeo chéo,"[""túi đeo chéo"", ""túi xách"", ""tui cheo"", ""túi""]",hồng,Freesize,229000,0
+41,826,TX02,TX02-TRANG-FREESIZE,túi tote vải canvas,"[""túi tote"", ""tote"", ""tui vai"", ""túi canvas""]",trắng,Freesize,99000,27
+41,827,TX02,TX02-DEN-FREESIZE,túi tote vải canvas,"[""túi tote"", ""tote"", ""tui vai"", ""túi canvas""]",đen,Freesize,99000,49
+41,828,TX02,TX02-BE-FREESIZE,túi tote vải canvas,"[""túi tote"", ""tote"", ""tui vai"", ""túi canvas""]",be,Freesize,99000,41
+41,829,TX02,TX02-XANHREU-FREESIZE,túi tote vải canvas,"[""túi tote"", ""tote"", ""tui vai"", ""túi canvas""]",xanh rêu,Freesize,99000,24
+41,830,TX02,TX02-NAU-FREESIZE,túi tote vải canvas,"[""túi tote"", ""tote"", ""tui vai"", ""túi canvas""]",nâu,Freesize,99000,45
+42,831,PK01,PK01-DEN-FREESIZE,mũ lưỡi trai thêu chữ,"[""mũ lưỡi trai"", ""nón kết"", ""mu luoi trai"", ""mũ""]",đen,Freesize,89000,22
+42,832,PK01,PK01-TRANG-FREESIZE,mũ lưỡi trai thêu chữ,"[""mũ lưỡi trai"", ""nón kết"", ""mu luoi trai"", ""mũ""]",trắng,Freesize,89000,47
+42,833,PK01,PK01-BE-FREESIZE,mũ lưỡi trai thêu chữ,"[""mũ lưỡi trai"", ""nón kết"", ""mu luoi trai"", ""mũ""]",be,Freesize,89000,11
+42,834,PK01,PK01-XANHNAVY-FREESIZE,mũ lưỡi trai thêu chữ,"[""mũ lưỡi trai"", ""nón kết"", ""mu luoi trai"", ""mũ""]",xanh navy,Freesize,89000,8
+42,835,PK01,PK01-XANHREU-FREESIZE,mũ lưỡi trai thêu chữ,"[""mũ lưỡi trai"", ""nón kết"", ""mu luoi trai"", ""mũ""]",xanh rêu,Freesize,89000,27
+43,836,PK02,PK02-DEN-FREESIZE,kính râm thời trang,"[""kính râm"", ""kính mát"", ""kinh ram"", ""mắt kính""]",đen,Freesize,129000,45
+43,837,PK02,PK02-NAUTRA-FREESIZE,kính râm thời trang,"[""kính râm"", ""kính mát"", ""kinh ram"", ""mắt kính""]",nâu trà,Freesize,129000,50
+43,838,PK02,PK02-TRANG-FREESIZE,kính râm thời trang,"[""kính râm"", ""kính mát"", ""kinh ram"", ""mắt kính""]",trắng,Freesize,129000,36
+43,839,PK02,PK02-TIM-FREESIZE,kính râm thời trang,"[""kính râm"", ""kính mát"", ""kinh ram"", ""mắt kính""]",tím,Freesize,129000,45
+43,840,PK02,PK02-XANHDUON-FREESIZE,kính râm thời trang,"[""kính râm"", ""kính mát"", ""kinh ram"", ""mắt kính""]",xanh dương,Freesize,129000,26

@@ -186,25 +186,53 @@
   }
 
   function handleEvent(ev) {
-    const rawType = String(ev.type || 'unknown').toLowerCase();
+    // Hỗ trợ cả schema chuẩn của frontend lẫn payload thô từ TikTok-Live-Connector
+    let rawType = String(ev.type || '').toLowerCase();
+    if (!rawType) {
+      if (typeof ev.comment === 'string') rawType = 'comment';
+      else if (ev.giftId != null || ev.giftName) rawType = 'gift';
+      else if (ev.likeCount != null) rawType = 'like';
+      else rawType = 'unknown';
+    }
     const type = TYPE_ALIAS[rawType] || rawType;
-    const ms = toMs(ev.ts);
+    const ms = toMs(ev.ts ?? ev.createTime ?? ev.common?.createTime);
     pushRaw(type, JSON.stringify(ev), ms);
 
     const ses = state.session;
     ses.total++;
     if (type !== 'comment' && type !== 'purchase') return;
 
-    const user = ev.user && typeof ev.user === 'object' ? ev.user : {};
-    const userKey = String(user.id ?? user.unique_id ?? user.nickname ?? 'unknown');
-    const text = String(ev.text ?? '').normalize('NFC');
+    const user = ev.user && typeof ev.user === 'object' ? ev.user : ev;
+    const userKey = String(user.id ?? user.userId ?? user.unique_id ?? user.uniqueId ?? user.nickname ?? 'unknown');
+    const text = String(ev.text ?? ev.comment ?? '').normalize('NFC');
     const info = parseInfo(text);
     let items = [];
 
     if (type === 'comment') {
       ses.comments++;
       ses.commenters.add(userKey);
-      items = parseItems(text);
+      if (ev.nlp && typeof ev.nlp === 'object') {
+        const intent = String(ev.nlp.intent || '');
+        if (intent === 'HUY_DON' || ev.nlp.order?.status === 'CANCELLED') {
+          ses.orders.delete(userKey);
+          return;
+        }
+        const parsed = ev.nlp.parsed || {};
+        if (parsed.phone) info.phone = cleanPhone(parsed.phone);
+        if (parsed.address) info.address = String(parsed.address).trim();
+        const nlpItems = Array.isArray(parsed.items) ? parsed.items : [];
+        items = nlpItems
+          .map((it) => ({
+            code: String(it.sku_prefix || it.product_name_raw || '').trim().toUpperCase(),
+            qty: Math.max(1, Number(it.so_luong ?? it.quantity) || 1),
+          }))
+          .filter((it) => it.code);
+        if (intent === 'DAT_HANG' || intent === 'SUA_DON') {
+          info.name = info.name || user.nickname || userKey;
+        }
+      } else {
+        items = parseItems(text);
+      }
     } else {
       for (const k of ['name', 'phone', 'address']) {
         const v = String(ev.buyer?.[k] ?? '').trim();
@@ -215,7 +243,8 @@
         : parseItems(text);
     }
 
-    const isBuy = type === 'purchase' || items.length > 0;
+    const isNlpOrder = Boolean(ev.nlp && ['DAT_HANG', 'SUA_DON'].includes(ev.nlp.intent));
+    const isBuy = type === 'purchase' || items.length > 0 || isNlpOrder;
     if (isBuy) {
       ses.buys++;
       if (type === 'comment') ses.buyComments++;
@@ -234,6 +263,11 @@
     order.updated = ms;
     for (const it of items) order.items.set(it.code, it.qty);
     Object.assign(order, info);
+    const nlpMissing = ev.nlp?.order?.thieu ?? ev.nlp?.order?.missing_fields;
+    if (Array.isArray(nlpMissing)) {
+      order.nlpMissing = nlpMissing;
+      order.nlpStatus = ev.nlp.order.status;
+    }
   }
 
   // ---------- phân tích comment ----------
@@ -269,7 +303,14 @@
     return info;
   }
 
+  const NLP_MISSING_LABEL = { phone: 'SĐT', address: 'Địa chỉ', mau: 'Màu sắc', size: 'Kích cỡ' };
+
   function missingOf(order) {
+    if (Array.isArray(order.nlpMissing)) {
+      const miss = order.nlpMissing.map((f) => NLP_MISSING_LABEL[f] || f);
+      if (!order.items.size && !miss.includes('Sản phẩm')) miss.unshift('Sản phẩm');
+      return miss;
+    }
     const miss = [];
     if (!order.items.size) miss.push('Sản phẩm');
     for (const code of order.items.keys()) {
@@ -523,6 +564,32 @@
     renderOrders();
   });
 
+  async function syncProductsFromBackend() {
+    try {
+      const base = state.settings.apiBase.trim().replace(/\/+$/, '');
+      const res = await fetch(`${base}/api/products`);
+      if (!res.ok) return;
+      const data = await res.json();
+      if (!Array.isArray(data.products) || !data.products.length) return;
+      const existing = new Set(state.products.map((p) => p.code));
+      let added = 0;
+      for (const p of data.products) {
+        if (!existing.has(p.code)) {
+          state.products.push(p);
+          existing.add(p.code);
+          added++;
+        }
+      }
+      if (added > 0) {
+        save(PRODUCTS_KEY, state.products);
+        renderProducts();
+      }
+    } catch {
+      // Bỏ qua nếu backend chưa chạy
+    }
+  }
+
   renderProducts();
   renderAll();
+  syncProductsFromBackend();
 })();

@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node.js
+node_modules/
+backend/node_modules/
+
+# Secrets & personal config
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+
+# Temporary / test databases & logs
+database/livestream_eval.db
+database/livestream_live_test.db
+*.log
+.DS_Store
+Thumbs.db

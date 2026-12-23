@@ -1,0 +1,7 @@
+underthesea
+scikit-learn
+sklearn-crfsuite
+seqeval
+rapidfuzz
+pandas
+joblib
