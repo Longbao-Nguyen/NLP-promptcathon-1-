@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Từ tin nhắn TikTok đến đơn hàng</title>
+<style>
+:root {
+  --bg: #eef1f0; --sheet: #ffffff; --ink: #17201e; --soft: #55625e; --rule: #cfd7d4; --accent: #b3123c;
+  --ma: #d6e4ff; --mau: #ffe0c2; --sl: #cdeed6; --size: #e8dcfb; --sdt: #fff0ad; --dc: #c9eef0; --sai: #ffd3d6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 "Be Vietnam Pro", "Segoe UI", Roboto, "Noto Sans", Ubuntu, sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 48px 20px 72px; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: 25px; line-height: 1.3; margin: 56px 0 12px; }
+h3 { font-size: 20px; line-height: 1.35; margin: 0 0 8px; }
+p { margin: 0 0 12px; max-width: 68ch; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: .9em; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+.soft { color: var(--soft); }
+
+.comment { display: inline-block; max-width: 100%; margin: 8px 0 4px; padding: 14px 18px; background: var(--ink); color: #fff; border-radius: 4px 18px 18px 18px; font-size: 19px; }
+.comment small { display: block; color: #b9c4c0; font-size: 13px; }
+
+.steps { list-style: none; margin: 24px 0 0; padding: 0; }
+.steps > li { display: grid; grid-template-columns: 48px minmax(0, 1fr); padding-bottom: 28px; position: relative; }
+.steps > li::before { content: attr(data-n); width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 700; display: grid; place-items: center; z-index: 1; }
+.steps > li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 34px; bottom: 0; width: 2px; background: var(--rule); }
+.sheet { background: var(--sheet); border-radius: 8px; padding: 20px 22px; min-width: 0; }
+
+.io { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 8px 12px; margin: 14px 0; }
+.io dt { color: var(--soft); font-size: 14px; padding-top: 7px; }
+.io dd { margin: 0; padding: 6px 12px; background: #f5f7f6; border-radius: 6px; overflow-wrap: anywhere; }
+.know { border-top: 1px solid var(--rule); margin-top: 16px; padding-top: 14px; }
+.know dt { font-weight: 700; color: var(--accent); }
+.know dd { margin: 0 0 10px; max-width: 68ch; }
+.know dd:last-child { margin-bottom: 0; }
+
+.tokens { display: flex; flex-wrap: wrap; gap: 6px; }
+.tk { display: inline-flex; flex-direction: column; align-items: center; padding: 3px 8px; border-radius: 5px; background: #e6ebe9; line-height: 1.35; }
+.tk small { font-size: 12px; color: #3d4945; }
+.ma { background: var(--ma); } .mau { background: var(--mau); } .sl { background: var(--sl); }
+.size { background: var(--size); } .sdt { background: var(--sdt); } .dc { background: var(--dc); }
+.sai { background: var(--sai); outline: 2px solid var(--accent); }
+del { color: var(--accent); } ins { background: var(--sl); text-decoration: none; border-radius: 3px; padding: 0 3px; }
+
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); }
+th { font-size: 14px; color: var(--soft); font-weight: 600; }
+td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.win td { font-weight: 700; }
+
+.bill { width: min(340px, 100%); background: #fff; border: 1px solid var(--rule); padding: 20px 18px; font-size: 14px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.bill h4 { text-align: center; margin: 0 0 10px; font-size: 16px; }
+.bill div.r { display: flex; justify-content: space-between; gap: 12px; }
+.bill hr { border: 0; border-top: 1px dashed #999; margin: 10px 0; }
+.bill .t { font-size: 17px; font-weight: 700; }
+
+.toc { columns: 2; column-gap: 32px; padding-left: 24px; margin: 0 0 24px; }
+.toc li { break-inside: avoid; margin-bottom: 4px; }
+.lesson { margin-bottom: 20px; padding: 26px 28px; scroll-margin-top: 16px; }
+.lesson > h3 { font-size: 22px; margin-bottom: 12px; }
+.lesson h4 { font-size: 17px; margin: 24px 0 8px; }
+.lesson .scroll { margin: 4px 0 16px; }
+.lesson th.n { text-align: right; }
+.lesson td.n { white-space: nowrap; }
+.lesson .n + :not(.n) { padding-left: 20px; }
+.lesson td:last-child, .lesson th:last-child { padding-right: 0; }
+.eq { overflow-x: auto; overflow-y: hidden; margin: 6px 0 16px; padding: 14px 12px; background: #f5f7f6; border-radius: 6px; font-size: 18px; }
+.calc { padding: 10px 14px; background: #f5f7f6; border-radius: 6px; font-variant-numeric: tabular-nums; max-width: none; }
+mark { background: var(--sl); color: inherit; font-weight: 700; padding: 1px 5px; border-radius: 4px; }
+.qa details { border-bottom: 1px solid var(--rule); padding: 12px 0; }
+.qa details:last-child { border-bottom: 0; }
+.qa summary { cursor: pointer; font-weight: 600; }
+.qa p { margin: 8px 0 0; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 560px) { .toc { columns: 1; } .lesson { padding: 18px 16px; } }
+
+@media (max-width: 560px) {
+  .steps > li { grid-template-columns: minmax(0, 1fr); }
+  .steps > li::before { margin-bottom: 8px; }
+  .steps > li:not(:last-child)::after { display: none; }
+  .sheet { padding: 16px; }
+  .io { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .io dd + dt { margin-top: 8px; }
+}
+@media print { body { background: #fff; } .steps > li, .bill { break-inside: avoid; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Từ tin nhắn TikTok đến đơn hàng</h1>
+<p>Trang này theo một tin nhắn đi qua toàn bộ hệ thống: chữ được biến đổi ra sao ở từng giai đoạn, và kiến thức nào đứng sau mỗi bước. Phần <a href="#kien-thuc">Kiến thức NLP chi tiết</a> có công thức, ví dụ tính tay và câu hỏi tự kiểm tra.</p>
+<div class="comment"><small>Khách An bình luận trong buổi live</small>chốt cho e A01 đen x2, trắng x3 size M nha sốp</div>
+<p class="soft">Tin nhắn và khách hàng là ví dụ tự đặt. Kết quả ở mỗi bước lấy từ việc chạy code và mô hình thật trên nhánh <code>feature/phan-loai-don</code>, ngày 23/12/2026.</p>
+
+<h2>Tin nhắn thứ nhất: khách chốt hàng</h2>
+<ol class="steps">
+
+<li data-n="1"><div class="sheet">
+  <h3>Nhận bình luận từ buổi live</h3>
+  <p>Máy chủ Node.js nghe sự kiện chat của TikTok, chỉ giữ lại người gửi, thời điểm và nội dung, rồi chuyển sang tiến trình Python.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>Sự kiện <code>chat</code> của TikTok, gồm nhiều trường kỹ thuật</dd>
+    <dt>Ra</dt><dd><code>{"user_id": "…", "raw_text": "chốt cho e A01 đen x2, trắng x3 size M nha sốp", "timestamp": "…"}</code></dd>
+  </dl>
+  <dl class="know">
+    <dt>Lập trình hướng sự kiện (event-driven)</dt><dd>Chương trình không hỏi liên tục “có tin mới chưa”, mà phản ứng mỗi khi có sự kiện. Phù hợp với live vì bình luận đến bất kỳ lúc nào.</dd>
+    <dt>Giao tiếp liên tiến trình bằng JSON Lines</dt><dd>Node.js và Python trao đổi qua stdin/stdout, mỗi dòng là một JSON. Python chỉ nạp mô hình một lần rồi xử lý mọi tin.</dd>
+  </dl>
+</div></li>
+
+<li data-n="2"><div class="sheet">
+  <h3>Chuẩn hóa chữ viết</h3>
+  <p>Chữ viết tắt được đổi về dạng đầy đủ, rồi chuyển thành chữ thường. Bản này chỉ dùng để đoán ý định; bản gốc vẫn giữ nguyên cho bước tìm thông tin.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>chốt cho <del>e</del> A01 đen x2, trắng x3 size <del>M</del> <del>nha</del> sốp</dd>
+    <dt>Ra</dt><dd>chốt cho <ins>em</ins> a01 đen x2, trắng x3 size <ins>mày</ins> <ins>nhé</ins> sốp</dd>
+  </dl>
+  <p><b>Điểm yếu nhìn thấy ở đây:</b> từ điển hiểu “m” là “mày”, nên size M cũng bị đổi. Đơn vẫn đúng vì size được đọc từ bản gốc ở bước 5.</p>
+  <dl class="know">
+    <dt><a href="#chuan-hoa">Chuẩn hóa Unicode NFC</a></dt><dd>Chữ “ố” có thể được lưu bằng một hoặc nhiều ký tự. NFC đưa về một dạng duy nhất để máy so sánh đúng.</dd>
+    <dt><a href="#chuan-hoa">Chuẩn hóa từ vựng bằng từ điển</a></dt><dd>Tra 359 cặp teencode, ví dụ “e” → “em”, “bn” → “bao nhiêu”. Nhờ vậy các cách viết khác nhau trở thành cùng một từ.</dd>
+  </dl>
+</div></li>
+
+<li data-n="3"><div class="sheet">
+  <h3>Đoán ý định của khách</h3>
+  <p>Câu được đổi thành các con số, rồi mô hình chấm xác suất cho năm loại ý định và chọn loại cao nhất.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>chốt cho em a01 đen x2, trắng x3 size mày nhé sốp</dd>
+    <dt>Số hóa</dt><dd>“cho em” 0,364 · “trắng” 0,317 · “đen” 0,262 · “chốt” 0,254 · “size” 0,175 …</dd>
+    <dt>Ra</dt><dd><b>DAT_HANG</b> (đặt hàng)</dd>
+  </dl>
+  <div class="scroll"><table>
+    <thead><tr><th>Ý định</th><th>Nghĩa</th><th style="text-align:right">Xác suất</th></tr></thead>
+    <tbody>
+      <tr class="win"><td>DAT_HANG</td><td>Đặt hàng</td><td class="n">75,6%</td></tr>
+      <tr><td>SUA_DON</td><td>Sửa đơn</td><td class="n">15,3%</td></tr>
+      <tr><td>HOI_THONG_TIN</td><td>Hỏi thông tin</td><td class="n">3,8%</td></tr>
+      <tr><td>HUY_DON</td><td>Huỷ đơn</td><td class="n">3,1%</td></tr>
+      <tr><td>KHAC</td><td>Trò chuyện khác</td><td class="n">2,2%</td></tr>
+    </tbody></table></div>
+  <dl class="know">
+    <dt><a href="#tf-idf">TF-IDF với n-gram</a></dt><dd>Mỗi từ hoặc cặp từ nhận một trọng số: cao khi xuất hiện trong câu này nhưng hiếm trong các câu khác. Cặp từ giúp giữ một phần ngữ cảnh, như “cho em”.</dd>
+    <dt><a href="#hoi-quy">Hồi quy logistic (học có giám sát)</a></dt><dd>Mô hình học từ 719 câu đã gán nhãn, cộng trọng số của các từ cho từng loại rồi đổi thành xác suất.</dd>
+  </dl>
+</div></li>
+
+<li data-n="4"><div class="sheet">
+  <h3>Tách từ và gán từ loại</h3>
+  <p>Câu gốc được cắt thành từng mảnh nhỏ. Mỗi mảnh nhớ vị trí trong câu và mang một nhãn từ loại.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>chốt cho e A01 đen x2, trắng x3 size M nha sốp</dd>
+    <dt>Ra</dt><dd><div class="tokens">
+      <span class="tk">chốt<small>N</small></span><span class="tk">cho<small>E</small></span><span class="tk">e<small>N</small></span><span class="tk">A01<small>Np</small></span><span class="tk">đen<small>A</small></span><span class="tk">x2<small>A</small></span><span class="tk">,<small>CH</small></span><span class="tk">trắng<small>A</small></span><span class="tk">x3<small>A</small></span><span class="tk">size<small>N</small></span><span class="tk">M<small>Np</small></span><span class="tk">nha<small>T</small></span><span class="tk">sốp<small>M</small></span>
+    </div></dd>
+  </dl>
+  <p class="soft">N danh từ, Np tên riêng, A tính từ, E giới từ, T trợ từ, M số từ, CH dấu câu. Công cụ gán từ loại cũng có lỗi: “chốt” là động từ nhưng bị gán N.</p>
+  <dl class="know">
+    <dt><a href="#tach-tu">Tách token (tokenization)</a></dt><dd>Biểu thức chính quy cắt câu thành từ, số và dấu câu, kèm vị trí ký tự để sau này lấy lại đúng đoạn chữ gốc.</dd>
+    <dt><a href="#tach-tu">Gán nhãn từ loại (POS tagging)</a></dt><dd>Thư viện underthesea cho biết từ nào là danh từ, tính từ… Màu thường là tính từ, nên đây là gợi ý cho bước sau.</dd>
+  </dl>
+</div></li>
+
+<li data-n="5"><div class="sheet">
+  <h3>Tìm thông tin đặt hàng trong câu</h3>
+  <p>Mô hình gán nhãn cho từng mảnh: mã, màu, size, số lượng, số điện thoại, địa chỉ. Ở câu này nó làm chưa tốt.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>13 mảnh ở bước 4, kèm đặc điểm của từng mảnh và hai mảnh hai bên</dd>
+    <dt>Ra</dt><dd><div class="tokens">
+      <span class="tk">chốt<small>O</small></span><span class="tk">cho<small>O</small></span><span class="tk">e<small>O</small></span><span class="tk sai">A01<small>B-SIZE</small></span><span class="tk mau">đen<small>B-MAU</small></span><span class="tk sai">x2<small>O</small></span><span class="tk">,<small>O</small></span><span class="tk sai">trắng<small>O</small></span><span class="tk sai">x3<small>O</small></span><span class="tk">size<small>O</small></span><span class="tk size">M<small>B-SIZE</small></span><span class="tk">nha<small>O</small></span><span class="tk">sốp<small>O</small></span>
+    </div></dd>
+  </dl>
+  <p>Khung đỏ là bốn chỗ sai: mã <code>A01</code> bị coi là size, còn “x2”, “trắng”, “x3” bị bỏ qua. Dữ liệu huấn luyện không có mã một chữ cái và không có cách viết “x2”.</p>
+  <dl class="know">
+    <dt><a href="#ner">Nhận dạng thực thể có tên (NER) với nhãn BIO</a></dt><dd>B là mảnh mở đầu một thông tin, I là phần tiếp theo, O là không liên quan. “Lê Lợi Huế” sẽ là B, I, I.</dd>
+    <dt><a href="#crf">Trường ngẫu nhiên có điều kiện (CRF)</a></dt><dd>Mô hình chọn chuỗi nhãn hợp lý nhất cho cả câu, thay vì đoán riêng từng từ. Nó dựa vào mặt chữ, từ loại và từ đứng cạnh.</dd>
+  </dl>
+</div></li>
+
+<li data-n="6"><div class="sheet">
+  <h3>Dùng quy tắc sửa chỗ mô hình sai</h3>
+  <p>Các mẫu chữ và danh mục sản phẩm được dùng để kiểm tra lại, bổ sung phần còn thiếu.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd><div class="tokens"><span class="tk sai">A01<small>size</small></span><span class="tk mau">đen<small>màu</small></span><span class="tk size">M<small>size</small></span></div></dd>
+    <dt>Ra</dt><dd><div class="tokens"><span class="tk ma">A01<small>mã</small></span><span class="tk mau">đen<small>màu</small></span><span class="tk sl">2<small>số lượng</small></span><span class="tk mau">trắng<small>màu</small></span><span class="tk sl">3<small>số lượng</small></span><span class="tk size">M<small>size</small></span></div></dd>
+  </dl>
+  <dl class="know">
+    <dt><a href="#quy-tac">Biểu thức chính quy (regex)</a></dt><dd>Mô tả dạng chữ cố định: “x” rồi đến số là số lượng; số 0 rồi chín chữ số là điện thoại; một hoặc hai chữ cái rồi hai chữ số là mã.</dd>
+    <dt><a href="#quy-tac">Từ điển thực thể (gazetteer)</a></dt><dd>Đối chiếu với danh sách mã và màu có thật của shop. <code>A01</code> có trong danh mục nên chắc chắn là mã, không phải size.</dd>
+    <dt><a href="#quy-tac">Hệ thống lai: học máy và quy tắc</a></dt><dd>Mô hình lo phần câu chữ đa dạng, quy tắc lo phần có khuôn dạng rõ. Hai bên bù lỗi cho nhau.</dd>
+  </dl>
+</div></li>
+
+<li data-n="7"><div class="sheet">
+  <h3>Ghép thông tin thành từng món</h3>
+  <p>Đọc từ trái sang phải để biết màu, size và số lượng thuộc về món nào. Mỗi màu thành một món riêng; size M nêu một lần nên dùng chung cho cả hai.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>A01 · đen · 2 · trắng · 3 · M</dd>
+    <dt>Ra</dt><dd>Món 1: A01, đen, M, số lượng 2<br>Món 2: A01, trắng, M, số lượng 3</dd>
+  </dl>
+  <dl class="know">
+    <dt><a href="#hoi-thoai">Điền khung thông tin (slot filling)</a></dt><dd>Mỗi món là một khung có các ô trống: sản phẩm, màu, size, số lượng. Thông tin tìm được sẽ điền dần vào ô phù hợp.</dd>
+    <dt>Quy tắc theo vị trí gần nhau</dt><dd>Màu và số lượng thường đứng ngay sau món mà chúng mô tả, nên được gán cho món gần nhất phía trước.</dd>
+  </dl>
+</div></li>
+
+<li data-n="8"><div class="sheet">
+  <h3>Khớp với danh mục của shop</h3>
+  <p>Mã khách gõ được đổi thành sản phẩm thật, kèm đúng phiên bản màu và size.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>A01, đen, M · A01, trắng, M</dd>
+    <dt>Ra</dt><dd>áo thun cotton cổ tròn, <code>A01-DEN-M</code><br>áo thun cotton cổ tròn, <code>A01-TRANG-M</code></dd>
+  </dl>
+  <p>Nếu khách gọi bằng tên và gõ sai, hệ thống so gần đúng: “aó hodie” khớp “ao hoodie” 94/100 điểm, ra áo hoodie nỉ bông. Còn “boot cổ thấp” không khớp món nào nên được báo là không có trong danh mục.</p>
+  <dl class="know">
+    <dt>Tra cứu chính xác trong cơ sở dữ liệu quan hệ</dt><dd>Danh mục nằm trong SQLite: một bảng sản phẩm và một bảng phiên bản. Có mã thì tra thẳng, không cần đoán.</dd>
+    <dt><a href="#so-khop">So khớp gần đúng (fuzzy matching)</a></dt><dd>Bỏ dấu tiếng Việt rồi đo độ giống nhau theo số ký tự phải thêm hoặc xóa để hai chuỗi trùng nhau. Thư viện dùng là RapidFuzz.</dd>
+  </dl>
+</div></li>
+
+<li data-n="9"><div class="sheet">
+  <h3>Tạo đơn và phân loại</h3>
+  <p>Hệ thống lưu đơn, kiểm tra còn thiếu gì, rồi xếp tin nhắn vào một trong ba nhóm.</p>
+  <dl class="io">
+    <dt>Vào</dt><dd>Ý định đặt hàng và hai món đã khớp danh mục</dd>
+    <dt>Ra</dt><dd><b>Đơn thiếu dữ liệu</b> (<code>DON_THIEU</code>): thiếu số điện thoại, địa chỉ<br>Câu hỏi gợi ý: “Dạ shop đã ghi nhận đơn, bạn bổ sung thêm số điện thoại, địa chỉ giao hàng giúp shop nhé!”</dd>
+  </dl>
+  <dl class="know">
+    <dt>Máy trạng thái hữu hạn</dt><dd>Mỗi đơn luôn ở một trạng thái rõ ràng, như thiếu thông tin, đủ thông tin hoặc đã huỷ. Tin nhắn mới làm đơn chuyển trạng thái.</dd>
+    <dt>Kiểm tra tính hợp lệ của dữ liệu</dt><dd>Đơn chỉ đủ khi số điện thoại đúng 10 chữ số, có địa chỉ, và mọi món có màu, size tồn tại trong danh mục.</dd>
+  </dl>
+</div></li>
+</ol>
+
+<h2>Tin nhắn thứ hai: khách bổ sung thông tin</h2>
+<div class="comment"><small>Khách An nhắn tiếp</small>0912345679, 3 Lê Lợi Huế nha</div>
+<ol class="steps" start="10">
+<li data-n="10"><div class="sheet">
+  <h3>Đi lại các bước trên, rồi nối vào đơn cũ</h3>
+  <p>Tin này không nhắc tới sản phẩm nào. Vì An đang có đơn thiếu thông tin, hệ thống hiểu đây là phần bổ sung.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Bước</th><th>Kết quả</th></tr></thead>
+    <tbody>
+      <tr><td>Chuẩn hóa</td><td>0912345679, 3 lê lợi huế <ins>nhé</ins></td></tr>
+      <tr><td>Ý định</td><td>DAT_HANG, 44,0%: cao nhất nhưng mô hình không chắc chắn</td></tr>
+      <tr><td>Mô hình tìm thông tin</td><td><div class="tokens"><span class="tk sdt">0912345679<small>SĐT</small></span><span class="tk sai">3<small>bỏ sót</small></span><span class="tk dc">Lê Lợi Huế<small>địa chỉ</small></span></div></td></tr>
+      <tr><td>Quy tắc sửa lại</td><td><div class="tokens"><span class="tk sdt">0912345679<small>SĐT</small></span><span class="tk dc">3 Lê Lợi Huế<small>địa chỉ</small></span></div></td></tr>
+      <tr><td>Trạng thái đơn</td><td>Thiếu dữ liệu → <b>Đơn hoàn chỉnh</b> (<code>DON_HOAN_CHINH</code>)</td></tr>
+    </tbody></table></div>
+  <dl class="know">
+    <dt><a href="#hoi-thoai">Theo dõi trạng thái hội thoại</a></dt><dd>Hệ thống nhớ những gì khách đã nói. Nhờ mã người dùng, thông tin từ nhiều tin nhắn được gom vào cùng một đơn.</dd>
+    <dt><a href="#danh-gia">Phân tích lỗi của mô hình</a></dt><dd>Dữ liệu huấn luyện chỉ có 4 số nhà khác nhau nên mô hình hay cắt mất số nhà. Biết nguyên nhân thì viết được quy tắc nối lại.</dd>
+  </dl>
+</div></li>
+<li data-n="11"><div class="sheet">
+  <h3>Hiển thị đơn và xuất hóa đơn</h3>
+  <p>Đơn được đẩy ngay lên màn hình của shop. Giá lấy từ danh mục, nhân với số lượng rồi cộng lại.</p>
+  <div class="bill" aria-label="Hóa đơn mẫu">
+    <h4>Hóa đơn bán hàng</h4><hr>
+    <div class="r"><b>áo thun cotton cổ tròn</b><b>278.000đ</b></div><div>Màu: đen · Size: M</div><div>2 × 139.000đ</div><br>
+    <div class="r"><b>áo thun cotton cổ tròn</b><b>417.000đ</b></div><div>Màu: trắng · Size: M</div><div>3 × 139.000đ</div><hr>
+    <div class="r"><span>Số lượng sản phẩm</span><span>5</span></div>
+    <div class="r t"><span>Tổng cộng</span><span>695.000đ</span></div><hr>
+    <b>Người nhận</b><div>An</div><div>0912345679</div><div>3 Lê Lợi Huế</div>
+  </div>
+  <dl class="know">
+    <dt>Server-Sent Events (SSE)</dt><dd>Máy chủ giữ một kết nối mở và chủ động đẩy dữ liệu xuống trình duyệt, nên đơn hiện ra mà không cần tải lại trang.</dd>
+    <dt>Kiểu trình bày riêng cho bản in (CSS print)</dt><dd>Khi in, trang ẩn mọi thứ trừ hóa đơn và đặt khổ giấy 80 mm như máy in nhiệt ở cửa hàng.</dd>
+  </dl>
+</div></li>
+</ol>
+
+<h2>Tin nhắn khác thì sao?</h2>
+<p>Ba tin dưới đây cũng đi qua cùng các bước, nhưng kết thúc khác nhau.</p>
+<div class="sheet scroll"><table>
+  <thead><tr><th>Tin gốc</th><th>Sau chuẩn hóa</th><th>Ý định</th><th>Kết quả</th></tr></thead>
+  <tbody>
+    <tr><td>lay e 2 aó hoodie den sz L nha</td><td>lay em 2 aó hoodie den size l nhé</td><td>DAT_HANG 71,6%</td><td>Đơn thiếu dữ liệu: 2 áo hoodie nỉ bông, đen, size L; chờ số điện thoại và địa chỉ</td></tr>
+    <tr><td>sốp ơi ship bn v?</td><td>sốp ơi ship bao nhiêu vậy?</td><td>HOI_THONG_TIN 67,8%</td><td>Tin nhắn thường, không tạo đơn</td></tr>
+    <tr><td>live vui quá sốp ơi</td><td>không đổi</td><td>KHAC 71,8%</td><td>Tin nhắn thường, không tạo đơn</td></tr>
+  </tbody></table></div>
+
+<h2 id="kien-thuc">Kiến thức NLP chi tiết</h2>
+<p>Phần này giải thích cơ sở lý thuyết của từng bước. Các ví dụ tính tay dùng trọng số thật của mô hình trong dự án; số liệu được làm tròn nên có thể lệch ở chữ số cuối.</p>
+<ol class="toc"><li><a href="#chuan-hoa">Chuẩn hóa văn bản</a></li><li><a href="#tach-tu">Tách từ và từ loại</a></li><li><a href="#tf-idf">Biểu diễn câu bằng TF-IDF</a></li><li><a href="#hoi-quy">Hồi quy logistic và softmax</a></li><li><a href="#ner">Nhận dạng thực thể và nhãn BIO</a></li><li><a href="#crf">Trường ngẫu nhiên có điều kiện (CRF)</a></li><li><a href="#quy-tac">Quy tắc và hệ thống lai</a></li><li><a href="#hoi-thoai">Điền khung và hội thoại hướng nhiệm vụ</a></li><li><a href="#so-khop">Đo độ giống nhau giữa hai chuỗi</a></li><li><a href="#danh-gia">Đánh giá mô hình</a></li><li><a href="#hien-dai">Vị trí của dự án trong NLP</a></li></ol>
+<section class="sheet lesson" id="chuan-hoa"><h3>1. Chuẩn hóa văn bản</h3><p>Máy so sánh văn bản theo mã ký tự, không theo hình chữ mà mắt người thấy. Vì vậy hai chuỗi trông giống hệt nhau vẫn có thể bị coi là khác nhau.</p>
+<h4>Unicode: dựng sẵn và tổ hợp</h4>
+<div class="scroll"><table><thead><tr><th>Dạng</th><th>Chữ “ố” được lưu thành</th><th>Số ký tự</th></tr></thead><tbody><tr><td>NFC (dựng sẵn)</td><td><code>U+1ED1</code></td><td>1</td></tr><tr><td>NFD (tổ hợp)</td><td><code>U+006F</code> o + <code>U+0302</code> dấu mũ + <code>U+0301</code> dấu sắc</td><td>3</td></tr></tbody></table></div>
+<p>Nếu khách gõ dạng NFD còn từ điển lưu dạng NFC, “chốt” sẽ không khớp “chốt”. Dự án đưa tất cả về NFC trước khi làm việc khác. NFD lại có ích khi muốn bỏ dấu: tách chữ và dấu ra, rồi xóa các ký tự dấu. Riêng “đ” là một chữ cái độc lập, không tách được, nên phải đổi thành “d” bằng một luật riêng.</p>
+<h4>Chuẩn hóa từ vựng</h4>
+<p>Mục đích là gộp nhiều cách viết về một dạng để giảm <b>độ thưa dữ liệu</b>. Nếu “ko”, “k”, “hông”, “không” là bốn từ khác nhau thì mỗi từ chỉ có một phần nhỏ ví dụ để học.</p>
+<p>Cái giá phải trả là <b>mất ngữ cảnh</b>. Tra từ điển không nhìn các từ xung quanh, nên “M” trong “size M” bị đổi thành “mày” giống như “m” trong câu trò chuyện. Cách tốt hơn là chỉ đổi khi ngữ cảnh cho phép, chẳng hạn bỏ qua “m” đứng sau “size”.</p>
+<p><b>Nguyên tắc rút ra:</b> mức chuẩn hóa phụ thuộc bài toán. Đoán ý định cần nghĩa chung nên chuẩn hóa mạnh. Tìm thực thể cần đúng từng ký tự nên dự án dùng câu gốc.</p></section><section class="sheet lesson" id="tach-tu"><h3>2. Tách từ và từ loại</h3><p>Tiếng Anh dùng dấu cách để ngăn các từ. Trong tiếng Việt, dấu cách ngăn các <b>âm tiết</b>, và một từ có thể gồm nhiều âm tiết. Đây là lý do tách từ tiếng Việt là một bài toán riêng.</p>
+<div class="scroll"><table><thead><tr><th>Cách cắt</th><th>“áo sơ mi trắng”</th></tr></thead><tbody><tr><td>Theo âm tiết</td><td>áo | sơ | mi | trắng</td></tr><tr><td>Theo từ</td><td>áo_sơ_mi | trắng</td></tr></tbody></table></div>
+<p>Dự án cắt theo âm tiết bằng biểu thức <code>\w+|[^\w\s]</code>: hoặc một dãy chữ và số, hoặc một dấu câu. Cách này đơn giản và không bao giờ cắt sai vị trí. Việc nối “áo”, “sơ”, “mi” thành một cụm được để cho nhãn BIO ở bước nhận dạng thực thể.</p>
+<p>Biểu thức này cũng gây ra một lỗi: “x2” là dãy chữ và số liền nhau nên thành <b>một</b> mảnh. Mô hình không thấy số 2 đứng riêng, mà chỉ thấy một “từ” lạ là “x2”.</p>
+<h4>Gán nhãn từ loại (POS tagging)</h4>
+<p>Mỗi từ được gán một vai trò ngữ pháp dựa vào chính nó và các từ quanh nó. Bài toán khó ở chỗ một từ có thể có nhiều vai trò: “đá” là danh từ trong “hòn đá”, là động từ trong “đá bóng”.</p>
+<p>Thư viện có sẵn thường được huấn luyện trên văn bản viết chuẩn, còn bình luận livestream thì viết tắt và thiếu dấu. Trong ví dụ, “chốt” bị gán danh từ và “sốp” bị gán số từ.</p>
+<p><b>Từ loại có giúp ích không?</b> Dự án thử cả hai và đo trên bộ 200 bình luận:</p>
+<div class="scroll"><table><thead><tr><th>Mô hình</th><th class=n>F1 thực thể</th></tr></thead><tbody><tr><td>CRF không dùng từ loại</td><td class=n>0,747</td></tr><tr><td>CRF có dùng từ loại</td><td class=n>0,740</td></tr></tbody></table></div>
+<p>Chênh lệch nhỏ và nghiêng về bên không dùng. Một đặc trưng nghe hợp lý vẫn phải được kiểm chứng bằng thí nghiệm. Kiểu thử bỏ từng thành phần như vậy gọi là <b>ablation</b>.</p></section><section class="sheet lesson" id="tf-idf"><h3>3. Biểu diễn câu bằng TF-IDF</h3><p>Mô hình chỉ tính toán được trên số, nên câu phải được đổi thành một vector. Cách cơ bản là <b>túi từ</b> (bag of words): mỗi từ trong từ vựng ứng với một chiều, thứ tự các từ bị bỏ qua.</p>
+<p>Đếm số lần xuất hiện thì chưa đủ, vì từ có ở mọi câu không giúp phân biệt gì. TF-IDF nhân số lần xuất hiện với độ hiếm của từ:</p>
+<div class="eq"><math display="block"><mrow><mtext>tf-idf</mtext><mo stretchy="false">(</mo><mi>t</mi><mn>,</mn><mi>d</mi><mo stretchy="false">)</mo><mo>=</mo><mtext>tf</mtext><mo stretchy="false">(</mo><mi>t</mi><mn>,</mn><mi>d</mi><mo stretchy="false">)</mo><mo>×</mo><mo stretchy="false">(</mo><mi>ln</mi><mspace width="0.17em"/><mfrac><mrow><mn>1</mn><mo>+</mo><mi>N</mi></mrow><mrow><mn>1</mn><mo>+</mo><mtext>df</mtext><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></math></div>
+<p>Ở đây tf là số lần từ t có trong câu d, N là tổng số câu huấn luyện, df là số câu có chứa t. Cộng 1 trong phân số để tránh chia cho 0. Sau đó vector được chia cho độ dài của nó, để câu dài và câu ngắn so sánh được với nhau:</p>
+<div class="eq"><math display="block"><mrow><msub><mi>x</mi><mi>t</mi></msub><mo>=</mo><mfrac><mrow><mtext>tf-idf</mtext><mo stretchy="false">(</mo><mi>t</mi><mn>,</mn><mi>d</mi><mo stretchy="false">)</mo></mrow><msqrt><munder><mo>∑</mo><mi>u</mi></munder><mrow><mtext>tf-idf</mtext><mo stretchy="false">(</mo><mi>u</mi><mn>,</mn><mi>d</mi></mrow><msup><mo stretchy="false">)</mo><mn>2</mn></msup></msqrt></mfrac></mrow></math></div>
+<h4>Tính tay với câu “live vui quá sốp ơi”</h4>
+<p>Tập huấn luyện có N = 719 câu. Trong câu này chỉ ba từ có trong từ vựng.</p>
+<div class="scroll"><table><thead><tr><th>Từ</th><th class=n>Số câu chứa từ</th><th class=n>idf</th><th class=n>Sau chuẩn hóa</th></tr></thead><tbody><tr><td>live</td><td class=n>3</td><td class=n>ln(720/4) + 1 = 6,193</td><td class=n>6,193 / 8,012 = 0,773</td></tr><tr><td>quá</td><td class=n>18</td><td class=n>ln(720/19) + 1 = 4,635</td><td class=n>4,635 / 8,012 = 0,579</td></tr><tr><td>ơi</td><td class=n>242</td><td class=n>ln(720/243) + 1 = 2,086</td><td class=n>2,086 / 8,012 = 0,260</td></tr></tbody></table></div>
+<p>Độ dài vector là √(6,193² + 4,635² + 2,086²) = 8,012. Từ “ơi” có trong 242 câu nên trọng số thấp nhất, còn “live” hiếm nên cao nhất.</p>
+<h4>N-gram và từ ngoài từ vựng</h4>
+<p>Dự án dùng cả từ đơn và cặp từ liền nhau, tổng cộng 1.284 chiều. Cặp từ giữ lại một phần thứ tự: “không lấy” khác hẳn “lấy”. Tham số <code>min_df=2</code> bỏ những từ chỉ có trong một câu, vì chúng thường là nhiễu.</p>
+<p>Từ chưa từng gặp gọi là <b>OOV</b> (out of vocabulary) và bị bỏ hoàn toàn. Ở câu trên, “vui” và “sốp” là OOV. Trong câu chốt đơn, “a01”, “x2” và “x3” cũng vậy.</p>
+<p><b>Hạn chế:</b> TF-IDF không biết “rẻ” và “giá tốt” gần nghĩa nhau, vì mỗi từ là một chiều độc lập. Vector nhúng (embedding) ra đời để giải quyết điều này.</p></section><section class="sheet lesson" id="hoi-quy"><h3>4. Hồi quy logistic và softmax</h3><p>Đây là mô hình <b>phân biệt</b> (discriminative): nó học thẳng xác suất của nhãn khi biết câu, không cần mô tả câu được sinh ra thế nào. Mỗi lớp k có một độ lệch b và một trọng số cho từng từ:</p>
+<div class="eq"><math display="block"><mrow><msub><mi>z</mi><mi>k</mi></msub><mo>=</mo><msub><mi>b</mi><mi>k</mi></msub><mo>+</mo><munder><mo>∑</mo><mi>t</mi></munder><msub><mi>w</mi><mrow><mi>k</mi><mn>,</mn><mi>t</mi></mrow></msub><msub><mi>x</mi><mi>t</mi></msub></mrow></math></div>
+<p>Điểm z có thể âm hoặc rất lớn. Hàm softmax đổi các điểm thành xác suất dương có tổng bằng 1:</p>
+<div class="eq"><math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>y</mi><mo>=</mo><mi>k</mi><mo stretchy="false">|</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><msup><mi>e</mi><msub><mi>z</mi><mi>k</mi></msub></msup><mrow><munder><mo>∑</mo><mi>j</mi></munder><msup><mi>e</mi><msub><mi>z</mi><mi>j</mi></msub></msup></mrow></mfrac></mrow></math></div>
+<h4>Tính tay tiếp với “live vui quá sốp ơi”</h4>
+<p>Điểm của lớp KHAC, dùng trọng số thật trong mô hình:</p>
+<p class="calc">z = 0,623 + 0,888 × 0,773 + 1,608 × 0,579 − 0,754 × 0,260 = 2,043</p>
+<div class="scroll"><table><thead><tr><th>Lớp</th><th class=n>z</th><th class=n>e^z</th><th class=n>Xác suất</th></tr></thead><tbody><tr><td><b>KHAC</b></td><td class=n>2,043</td><td class=n>7,713</td><td class=n><b>71,8%</b></td></tr><tr><td>DAT_HANG</td><td class=n>0,449</td><td class=n>1,566</td><td class=n>14,6%</td></tr><tr><td>HOI_THONG_TIN</td><td class=n>−0,197</td><td class=n>0,822</td><td class=n>7,6%</td></tr><tr><td>SUA_DON</td><td class=n>−1,030</td><td class=n>0,357</td><td class=n>3,3%</td></tr><tr><td>HUY_DON</td><td class=n>−1,265</td><td class=n>0,282</td><td class=n>2,6%</td></tr><tr><td>Tổng</td><td class=n></td><td class=n>10,740</td><td class=n>100%</td></tr></tbody></table></div>
+<h4>Đọc được mô hình đã học gì</h4>
+<p>Ưu điểm lớn của mô hình tuyến tính là giải thích được. Các từ có trọng số lớn nhất của từng lớp:</p>
+<div class="scroll"><table><thead><tr><th>Lớp</th><th>Từ đẩy điểm lên mạnh nhất</th></tr></thead><tbody><tr><td>DAT_HANG</td><td>chốt 2,25 · ơi 1,25 · quận 1,21 · ship 1,01</td></tr><tr><td>HOI_THONG_TIN</td><td>không 2,04 · còn 1,76 · còn size 1,68 · có màu 1,61</td></tr><tr><td>HUY_DON</td><td>hủy 3,35 · hủy đơn 2,02 · đơn 2,02</td></tr><tr><td>SUA_DON</td><td>đổi 2,39 · lấy 2,25 · lấy thêm 1,78 · thêm 1,78</td></tr><tr><td>KHAC</td><td>quá 1,61 · mẫu 1,52 · chúc 1,29</td></tr></tbody></table></div>
+<p>Bảng này giải thích luôn một kiểu lỗi. “lỡ tay bấm chốt, c đừng lên đơn nha” là huỷ đơn, nhưng có “chốt” nên bị đoán thành đặt hàng. Mô hình cộng điểm từng từ, không hiểu ý phủ định của “đừng”.</p>
+<h4>Học trọng số như thế nào</h4>
+<p>Quá trình huấn luyện tìm bộ trọng số W làm hàm mất mát <b>entropy chéo</b> nhỏ nhất:</p>
+<div class="eq"><math display="block"><mrow><mi>J</mi><mo>=</mo><mo>−</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>c</mi><msub><mi>y</mi><mi>i</mi></msub></msub><mi>ln</mi><mspace width="0.17em"/><mi>P</mi><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">|</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo>+</mo><mi>λ</mi><mrow><msup><mrow><mo>‖</mo><mi>W</mi><mo>‖</mo></mrow><mn>2</mn></msup></mrow></mrow></math></div>
+<p>Phần đầu phạt nặng khi mô hình cho nhãn đúng xác suất thấp. Phần sau là <b>điều chuẩn L2</b>: giữ trọng số nhỏ để mô hình không học thuộc lòng. Hàm này lồi nên không bị kẹt ở cực tiểu cục bộ.</p>
+<p>Hệ số c xử lý <b>mất cân bằng lớp</b>. Có 418 câu đặt hàng nhưng chỉ 40 câu huỷ đơn; nếu không bù, mô hình sẽ thiên về đoán đặt hàng.</p>
+<div class="eq"><math display="block"><mrow><msub><mi>c</mi><mi>k</mi></msub><mo>=</mo><mfrac><mi>N</mi><mrow><mi>K</mi><mo>×</mo><msub><mi>n</mi><mi>k</mi></msub></mrow></mfrac></mrow></math></div>
+<p>Với K = 5 lớp: DAT_HANG có hệ số 719 / (5 × 418) = 0,34, HUY_DON có hệ số 719 / (5 × 40) = 3,60. Sai một câu huỷ đơn bị phạt nặng gấp khoảng 10 lần sai một câu đặt hàng.</p></section><section class="sheet lesson" id="ner"><h3>5. Nhận dạng thực thể và nhãn BIO</h3><p>Phân loại ý định cho một nhãn cho cả câu. Nhận dạng thực thể thì phải trả lời hai câu hỏi cùng lúc: thông tin <b>nằm ở đâu</b> và <b>thuộc loại gì</b>. Cách phổ biến là đổi thành bài toán <b>gán nhãn chuỗi</b>: mỗi mảnh nhận đúng một nhãn.</p>
+<h4>Vì sao cần B, I, O</h4>
+<p>Nếu chỉ có nhãn “địa chỉ” và “không phải”, hai thực thể cùng loại đứng cạnh nhau sẽ dính làm một. Nhãn B đánh dấu chỗ bắt đầu nên tách được chúng.</p>
+<div class="scroll"><table><thead><tr><th>Mảnh</th><th>Nhãn</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>áo</td><td>B-SP</td><td>bắt đầu tên sản phẩm</td></tr><tr><td>thun</td><td>I-SP</td><td>vẫn trong tên đó</td></tr><tr><td>quần</td><td>B-SP</td><td>bắt đầu một sản phẩm khác</td></tr><tr><td>jean</td><td>I-SP</td><td>vẫn trong tên thứ hai</td></tr><tr><td>nha</td><td>O</td><td>ngoài mọi thực thể</td></tr></tbody></table></div>
+<p>Dự án có 7 loại thực thể, về lý thuyết cần 7 × 2 + 1 = 15 nhãn. Mô hình chỉ có 11, vì mã, size, số lượng và số điện thoại trong dữ liệu luôn gồm một mảnh nên không có nhãn I.</p>
+<h4>Ràng buộc giữa các nhãn</h4>
+<p>I-DIA_CHI chỉ hợp lệ khi đứng sau B-DIA_CHI hoặc I-DIA_CHI. Nếu đoán từng mảnh độc lập, mô hình có thể tạo ra chuỗi vô nghĩa như O, I-DIA_CHI. Đây là lý do cần một mô hình nhìn cả chuỗi, chính là CRF ở phần sau.</p></section><section class="sheet lesson" id="crf"><h3>6. Trường ngẫu nhiên có điều kiện (CRF)</h3><p>CRF chuỗi tuyến tính chấm điểm cho <b>cả chuỗi nhãn</b>, gồm hai phần: mảnh này hợp với nhãn nào (điểm phát, E) và nhãn này có hay đứng sau nhãn kia không (điểm chuyển, T).</p>
+<div class="eq"><math display="block"><mrow><mtext>score</mtext><mo stretchy="false">(</mo><mi>x</mi><mn>,</mn><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mrow><msub><mi>E</mi><mi>i</mi></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>2</mn></mrow><mi>n</mi></munderover><mrow><msub><mi>T</mi><mrow><msub><mi>y</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mn>,</mn><msub><mi>y</mi><mi>i</mi></msub></mrow></msub></mrow></mrow></math></div>
+<p>Điểm được đổi thành xác suất giống softmax, nhưng mẫu số cộng trên <b>mọi chuỗi nhãn có thể có</b>:</p>
+<div class="eq"><math display="block"><mrow><mi>P</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">|</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mtext>exp</mtext><mo stretchy="false">(</mo><mtext>score</mtext><mo stretchy="false">(</mo><mi>x</mi><mn>,</mn><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><mrow><munder><mo>∑</mo><msup><mi>y</mi><mo>′</mo></msup></munder><mtext>exp</mtext><mo stretchy="false">(</mo><mtext>score</mtext><mo stretchy="false">(</mo><mi>x</mi><mn>,</mn><msup><mi>y</mi><mo>′</mo></msup><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow></mfrac></mrow></math></div>
+<p>Với 11 nhãn và câu 13 mảnh, có 11¹³, tức khoảng 34 nghìn tỷ chuỗi. Không thể liệt kê hết, nên mẫu số được tính bằng <b>thuật toán forward</b>, một dạng quy hoạch động.</p>
+<h4>Đặc trưng do người thiết kế</h4>
+<p>Điểm phát là tổng trọng số của các đặc trưng đang bật. Vài đặc trưng và trọng số thật:</p>
+<div class="scroll"><table><thead><tr><th>Nhãn</th><th>Đặc trưng ủng hộ mạnh</th><th class=n>Trọng số</th></tr></thead><tbody><tr><td>B-MA</td><td>đúng dạng hai chữ cái và hai chữ số</td><td class=n>4,13</td></tr><tr><td>B-SIZE</td><td>là số</td><td class=n>4,19</td></tr><tr><td>B-SIZE</td><td>viết hoa toàn bộ</td><td class=n>3,30</td></tr><tr><td>B-SL</td><td>là số</td><td class=n>2,90</td></tr><tr><td>B-DIA_CHI</td><td>từ đứng trước là “ship”</td><td class=n>3,99</td></tr><tr><td>B-MAU</td><td>chính là từ “đen”</td><td class=n>5,02</td></tr></tbody></table></div>
+<p>Từ bảng này thấy ngay vì sao <code>A01</code> thành size. Nó chỉ có một chữ cái nên không bật đặc trưng “dạng mã”, trong khi lại bật “viết hoa toàn bộ”.</p>
+<h4>Điểm chuyển nhãn đã học</h4>
+<div class="scroll"><table><thead><tr><th>Từ nhãn</th><th>Sang nhãn</th><th class=n>Điểm</th><th>Diễn giải</th></tr></thead><tbody><tr><td>B-DIA_CHI</td><td>I-DIA_CHI</td><td class=n>5,28</td><td>địa chỉ thường dài nhiều mảnh</td></tr><tr><td>B-SL</td><td>B-SP</td><td class=n>2,52</td><td>“2 áo”: số lượng rồi tới sản phẩm</td></tr><tr><td>B-SDT</td><td>B-DIA_CHI</td><td class=n>1,93</td><td>khách hay ghi số điện thoại rồi địa chỉ</td></tr><tr><td>O</td><td>I-DIA_CHI</td><td class=n>−1,32</td><td>không hợp lệ theo BIO</td></tr><tr><td>B-MAU</td><td>B-MAU</td><td class=n>−2,39</td><td>hai màu liền nhau hiếm gặp</td></tr></tbody></table></div>
+<h4>Giải mã bằng thuật toán Viterbi</h4>
+<p>Viterbi tìm chuỗi điểm cao nhất mà không cần thử hết. Với mỗi mảnh i và nhãn s, nó chỉ giữ đường đi tốt nhất kết thúc tại s:</p>
+<div class="eq"><math display="block"><mrow><msub><mi>V</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><msub><mi>E</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>+</mo><munder><mi>max</mi><mi>r</mi></munder><mo>[</mo><msub><mi>V</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false">(</mo><mi>r</mi><mo stretchy="false">)</mo><mo>+</mo><msub><mi>T</mi><mrow><mi>r</mi><mn>,</mn><mi>s</mi></mrow></msub><mo>]</mo></mrow></math></div>
+<p>Độ phức tạp giảm từ K mũ n xuống n × K². Dưới đây là phép tính cho “3 Lê Lợi Huế”, chỉ ghi các nhãn cạnh tranh. Số trong bảng là V, điểm tốt nhất tính đến mảnh đó.</p>
+<div class="scroll"><table><thead><tr><th>Nhãn</th><th class=n>3</th><th class=n>Lê</th><th class=n>Lợi</th><th class=n>Huế</th></tr></thead><tbody><tr><td>B-SL</td><td class=n><mark>7,83</mark></td><td class=n></td><td class=n></td><td class=n></td></tr><tr><td>O</td><td class=n>4,58</td><td class=n>11,75</td><td class=n>17,71</td><td class=n>24,34</td></tr><tr><td>B-DIA_CHI</td><td class=n></td><td class=n><mark>11,22</mark></td><td class=n>14,35</td><td class=n>20,09</td></tr><tr><td>I-DIA_CHI</td><td class=n></td><td class=n>10,26</td><td class=n><mark>18,91</mark></td><td class=n><mark>26,28</mark></td></tr></tbody></table></div>
+<p>Ở “Lê”, nhãn O đang dẫn: 11,75 so với 11,22. Nếu chọn tham lam từng bước, mô hình sẽ bỏ mất địa chỉ. Viterbi chưa quyết định vội mà giữ cả hai đường:</p>
+<p class="calc">I-DIA_CHI tại “Lợi”, đi từ B-DIA_CHI: 11,22 + 5,28 + 2,42 ≈ 18,91<br>O tại “Lợi”, đi từ O: 11,75 + 3,37 + 2,59 = 17,71</p>
+<p>Điểm chuyển 5,28 giúp đường địa chỉ vượt lên. Tới cuối câu, thuật toán lần ngược từ 26,28 và được: B-SL, B-DIA_CHI, I-DIA_CHI, I-DIA_CHI. Địa chỉ đúng, nhưng số 3 bị coi là số lượng. Đó chính là lỗi mất số nhà mà bước quy tắc phải sửa.</p>
+<h4>So với các mô hình cùng họ</h4>
+<div class="scroll"><table><thead><tr><th>Mô hình</th><th>Điểm chính</th><th>Hạn chế</th></tr></thead><tbody><tr><td>HMM</td><td>Mô hình sinh, học P(x, y)</td><td>Khó dùng nhiều đặc trưng chồng chéo</td></tr><tr><td>MEMM</td><td>Phân biệt, chuẩn hóa tại từng bước</td><td>Bị lệch nhãn (label bias)</td></tr><tr><td>CRF</td><td>Phân biệt, chuẩn hóa trên cả chuỗi</td><td>Huấn luyện chậm hơn, cần thiết kế đặc trưng</td></tr></tbody></table></div>
+<p>Dự án huấn luyện CRF bằng L-BFGS với điều chuẩn L1 (c1 = 0,1) và L2 (c2 = 0,1). L1 đẩy nhiều trọng số về đúng 0, nên mô hình chỉ giữ lại 1.370 trọng số đặc trưng.</p></section><section class="sheet lesson" id="quy-tac"><h3>7. Quy tắc và hệ thống lai</h3><p>Biểu thức chính quy mô tả một <b>ngôn ngữ chính quy</b>, loại đơn giản nhất trong phân cấp Chomsky, và có thể nhận dạng bằng automat hữu hạn. Nó hợp với thông tin có khuôn dạng cố định.</p>
+<div class="scroll"><table><thead><tr><th>Thông tin</th><th>Biểu thức (rút gọn)</th><th>Khớp</th><th>Không khớp</th></tr></thead><tbody><tr><td>Số điện thoại</td><td><code>0[35789]\d{8}</code></td><td>0912345679</td><td>0112345679</td></tr><tr><td>Mã sản phẩm</td><td><code>[A-Za-z]{1,2}\d{2}</code></td><td>A01, QJ02</td><td>A1</td></tr><tr><td>Số lượng</td><td><code>x\s*(\d{1,2})(?!\w)</code></td><td>x2, x 3</td><td>x199k</td></tr></tbody></table></div>
+<p>Phần <code>(?!\w)</code> là <b>nhìn trước phủ định</b>: chỉ nhận nếu ngay sau đó không còn chữ hay số. Nhờ vậy “x199k” không bị hiểu thành số lượng.</p>
+<h4>Gazetteer</h4>
+<p>Đây là danh sách tên đã biết, ở đây là mã và màu của shop. Nó đưa <b>tri thức miền</b> vào hệ thống mà không cần huấn luyện lại. Điểm yếu là nhập nhằng: “kem” vừa là màu vừa là món hàng, “be” vừa là màu vừa là cách gọi “bé”. Vì vậy dự án chỉ nhận màu khi nó đứng cạnh một món, số lượng, size, hoặc sau chữ “màu”.</p>
+<h4>Khi nào dùng cách nào</h4>
+<div class="scroll"><table><thead><tr><th></th><th>Quy tắc</th><th>Học máy</th></tr></thead><tbody><tr><td>Cần dữ liệu gán nhãn</td><td>Không</td><td>Có</td></tr><tr><td>Độ chính xác khi khớp</td><td>Thường cao</td><td>Tùy dữ liệu</td></tr><tr><td>Bao phủ cách viết lạ</td><td>Thấp</td><td>Cao hơn</td></tr><tr><td>Dễ sửa một lỗi cụ thể</td><td>Dễ</td><td>Khó, thường phải thêm dữ liệu</td></tr><tr><td>Bảo trì khi mở rộng</td><td>Quy tắc chồng chéo nhau</td><td>Huấn luyện lại</td></tr></tbody></table></div></section><section class="sheet lesson" id="hoi-thoai"><h3>8. Điền khung và hội thoại hướng nhiệm vụ</h3><p>Hệ thống này là một dạng <b>hội thoại hướng nhiệm vụ</b>. Kiến trúc kinh điển của loại này có bốn khối, và mỗi khối đều có mặt trong dự án:</p>
+<div class="scroll"><table><thead><tr><th>Khối</th><th>Nhiệm vụ</th><th>Trong dự án</th></tr></thead><tbody><tr><td>Hiểu ngôn ngữ (NLU)</td><td>Câu → ý định và thông tin</td><td>Bước 2 đến 8</td></tr><tr><td>Theo dõi trạng thái (DST)</td><td>Gộp thông tin qua nhiều lượt</td><td>Bảng đơn hàng trong SQLite</td></tr><tr><td>Chính sách (policy)</td><td>Quyết định làm gì tiếp</td><td>Đủ thì chốt, thiếu thì hỏi</td></tr><tr><td>Sinh ngôn ngữ (NLG)</td><td>Tạo câu trả lời</td><td>Mẫu câu có sẵn, điền tên phần còn thiếu</td></tr></tbody></table></div>
+<p>Trạng thái hội thoại được biểu diễn bằng một khung các ô. Qua hai tin nhắn của An:</p>
+<div class="scroll"><table><thead><tr><th>Ô thông tin</th><th>Sau tin 1</th><th>Sau tin 2</th></tr></thead><tbody><tr><td>Sản phẩm</td><td>A01 đen M × 2; A01 trắng M × 3</td><td>giữ nguyên</td></tr><tr><td>Số điện thoại</td><td>trống</td><td>0912345679</td></tr><tr><td>Địa chỉ</td><td>trống</td><td>3 Lê Lợi Huế</td></tr><tr><td>Trạng thái</td><td>thiếu dữ liệu</td><td>hoàn chỉnh</td></tr></tbody></table></div>
+<h4>Những hiện tượng khó</h4>
+<p><b>Lược bỏ (ellipsis):</b> “đen M x2” không nói tên hàng, vì người nghe tự hiểu là món vừa nhắc. Hệ thống phải tìm món đó trong đơn.</p>
+<p><b>Tự sửa lời:</b> “đỏ M à không vàng đi” chỉ chọn màu vàng, còn “đỏ, vàng” là chọn cả hai. Dự án phân biệt bằng từ nối: dấu phẩy hoặc “và” là thêm, trường hợp khác là đổi ý.</p>
+<p><b>Đồng tham chiếu:</b> “lấy giống bạn trên” đòi hỏi biết “bạn trên” là ai. Dự án chưa xử lý được.</p></section><section class="sheet lesson" id="so-khop"><h3>9. Đo độ giống nhau giữa hai chuỗi</h3><p><b>Khoảng cách chỉnh sửa</b> là số thao tác ít nhất để biến chuỗi này thành chuỗi kia. Levenshtein cho phép thêm, xóa và thay ký tự. Dự án dùng <code>fuzz.ratio</code> của RapidFuzz, dựa trên khoảng cách <b>Indel</b>: chỉ có thêm và xóa, nên thay một ký tự tốn 2.</p>
+<div class="eq"><math display="block"><mrow><mtext>ratio</mtext><mo>=</mo><mn>100</mn><mo>×</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>D</mi><mo stretchy="false">(</mo><mi>a</mi><mn>,</mn><mi>b</mi><mo stretchy="false">)</mo></mrow><mrow><mo stretchy="false">|</mo><mi>a</mi><mo stretchy="false">|</mo><mo>+</mo><mo stretchy="false">|</mo><mi>b</mi><mo stretchy="false">|</mo></mrow></mfrac><mo stretchy="false">)</mo></mrow></math></div>
+<h4>Tính tay với “aó hodie”</h4>
+<p>Sau khi bỏ dấu, so “ao hodie” (8 ký tự) với “ao hoodie” (9 ký tự). Chỉ cần thêm một chữ “o”, nên D = 1:</p>
+<p class="calc">ratio = 100 × (1 − 1 / 17) = 94,1</p>
+<p>Ngưỡng của dự án là 90 khi so cả tên, nên hai chuỗi này được coi là một. Khoảng cách được tính bằng quy hoạch động, cùng ý tưởng với Viterbi: lời giải lớn được ghép từ các lời giải nhỏ tối ưu.</p>
+<h4>Giống mặt chữ không phải giống nghĩa</h4>
+<p>Bản đầu dùng <code>WRatio</code>, một điểm tổng hợp có tính cả phần trùng cục bộ. Nó cho “boot co thap” và “ao thun cotton co tron” tới 85,5 điểm, dù hai món không liên quan. Dự án khắc phục bằng cách yêu cầu cụm từ trùng liền nhau và cùng loại hàng.</p>
+<p>Bỏ dấu giúp bắt lỗi gõ nhưng tạo thêm nhập nhằng: “bò”, “bơ” và “bộ” đều thành “bo”.</p></section><section class="sheet lesson" id="danh-gia"><h3>10. Đánh giá mô hình</h3><p>TP là số lần tìm đúng, FP là báo nhầm, FN là bỏ sót. Từ đó có ba độ đo:</p>
+<div class="eq"><math display="block"><mrow><mi>P</mi><mo>=</mo><mfrac><mtext>TP</mtext><mrow><mtext>TP</mtext><mo>+</mo><mtext>FP</mtext></mrow></mfrac><mspace width="1.6em"/><mi>R</mi><mo>=</mo><mfrac><mtext>TP</mtext><mrow><mtext>TP</mtext><mo>+</mo><mtext>FN</mtext></mrow></mfrac><mspace width="1.6em"/><msub><mi>F</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>P</mi><mi>R</mi></mrow><mrow><mi>P</mi><mo>+</mo><mi>R</mi></mrow></mfrac></mrow></math></div>
+<p><b>Precision</b> (P) trả lời “trong những cái đã báo, bao nhiêu là đúng”. <b>Recall</b> (R) trả lời “trong những cái có thật, tìm được bao nhiêu”. F1 là trung bình điều hòa, nên chỉ cao khi cả hai cùng cao.</p>
+<h4>Tính tay cho lớp “sửa đơn”</h4>
+<p>Bộ kiểm tra có 26 câu sửa đơn. Mô hình báo 9 câu, trong đó đúng 4.</p>
+<p class="calc">P = 4 / 9 = 0,444 &nbsp; R = 4 / 26 = 0,154 &nbsp; F1 = 0,229</p>
+<h4>Vì sao không chỉ nhìn độ chính xác</h4>
+<div class="scroll"><table><thead><tr><th>Độ đo trên 200 bình luận</th><th class=n>Giá trị</th><th>Cách tính</th></tr></thead><tbody><tr><td>Accuracy</td><td class=n>0,725</td><td>số câu đúng trên tổng số câu</td></tr><tr><td>Weighted F1</td><td class=n>0,696</td><td>trung bình F1, lớp đông có trọng số lớn</td></tr><tr><td>Macro F1</td><td class=n>0,566</td><td>trung bình F1, mọi lớp ngang nhau</td></tr></tbody></table></div>
+<p>Có 119 trong 200 câu là đặt hàng. Một mô hình luôn trả lời “đặt hàng” cũng đạt 59,5% độ chính xác. Macro F1 thấp hơn hẳn cho thấy mô hình yếu ở các lớp ít câu.</p>
+<h4>Thực thể được chấm theo cả cụm</h4>
+<p>Đoán “Lê Lợi Huế” khi đáp án là “3 Lê Lợi Huế” bị tính là sai hoàn toàn: một FP và một FN. Cách chấm này nghiêm khắc nhưng hợp lý, vì địa chỉ thiếu số nhà thì không giao hàng được.</p>
+<h4>Khái quát hóa và lệch miền</h4>
+<div class="scroll"><table><thead><tr><th>Tập dữ liệu</th><th class=n>Ý định (macro F1)</th><th class=n>Thực thể (F1)</th></tr></thead><tbody><tr><td>Val: sinh cùng cách với tập huấn luyện</td><td class=n>0,975</td><td class=n>0,985</td></tr><tr><td>Bộ 200 bình luận khó hơn</td><td class=n>0,566</td><td class=n>0,740</td></tr></tbody></table></div>
+<p>Điểm val gần tuyệt đối không có nghĩa là mô hình giỏi. Val có cùng kiểu câu với tập huấn luyện, thậm chí 20 câu trùng nhau, nên chỉ đo được khả năng nhớ mẫu câu. Khi cách viết thay đổi, điểm giảm mạnh. Hiện tượng này gọi là <b>lệch phân phối</b>.</p>
+<p>Bài học: tập kiểm tra phải giống dữ liệu lúc dùng thật và không được trùng với dữ liệu huấn luyện. Các quy tắc của dự án được viết sau khi xem lỗi trên chính bộ 200 câu, nên điểm sau khi sửa có thể lạc quan hơn thực tế.</p></section><section class="sheet lesson" id="hien-dai"><h3>11. Vị trí của dự án trong NLP</h3><p>TF-IDF và CRF thuộc thế hệ học máy thống kê. Ưu điểm của chúng là chạy nhanh trên CPU, cần ít dữ liệu và dễ giải thích. Trong dự án, mỗi bình luận xử lý khoảng 6 mili giây.</p>
+<div class="scroll"><table><thead><tr><th>Thế hệ</th><th>Biểu diễn từ</th><th>Ví dụ</th><th>Đổi lại</th></tr></thead><tbody><tr><td>Quy tắc</td><td>Mẫu chữ</td><td>Regex, gazetteer</td><td>Không học được từ dữ liệu</td></tr><tr><td>Thống kê</td><td>Đếm từ, đặc trưng thủ công</td><td>TF-IDF, HMM, CRF</td><td>Không hiểu từ gần nghĩa</td></tr><tr><td>Nơ-ron</td><td>Vector nhúng tĩnh</td><td>word2vec, BiLSTM-CRF</td><td>Một từ chỉ có một vector</td></tr><tr><td>Transformer</td><td>Vector theo ngữ cảnh</td><td>BERT, PhoBERT cho tiếng Việt</td><td>Cần tinh chỉnh, nặng hơn</td></tr><tr><td>Mô hình ngôn ngữ lớn</td><td>Vector theo ngữ cảnh, sinh văn bản</td><td>Trích xuất bằng câu lệnh</td><td>Chậm hơn, tốn chi phí, có thể bịa</td></tr></tbody></table></div>
+<h4>Vector theo ngữ cảnh giải quyết điều gì</h4>
+<p>Với TF-IDF, “M” luôn là một chiều duy nhất. Với Transformer, vector của “M” trong “size M” khác vector của “m” trong “m đi đâu đó”, vì cơ chế <b>tự chú ý</b> (self-attention) cho mỗi từ nhìn các từ còn lại. Đây đúng là loại lỗi mà từ điển teencode đang gặp.</p>
+<h4>Hướng thử nghiệm tiếp theo</h4>
+<p>Có thể giữ nguyên bước quy tắc và thay CRF bằng PhoBERT tinh chỉnh, rồi so trên cùng bộ kiểm tra. Nên đo cả F1 lẫn thời gian xử lý. Một thử nghiệm rẻ hơn là thêm vào tập huấn luyện các cách viết còn thiếu như “x2”, mã một chữ cái và số nhà đa dạng.</p></section>
+
+<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<p>Thử trả lời trước, rồi bấm vào câu hỏi để xem đáp án.</p>
+<div class="sheet qa"><details><summary>Vì sao câu gốc được dùng cho nhận dạng thực thể, còn câu đã chuẩn hóa dùng cho ý định?</summary><p>Thực thể cần đúng vị trí và đúng ký tự; chuẩn hóa làm lệch vị trí và có thể đổi “M” thành “mày”. Ý định chỉ cần nghĩa chung nên hưởng lợi từ việc gộp các cách viết.</p></details><details><summary>Một từ có mặt trong cả 719 câu huấn luyện sẽ có idf bằng bao nhiêu?</summary><p>ln(720/720) + 1 = 1, giá trị nhỏ nhất có thể. Nhờ cộng 1, từ đó vẫn được giữ lại chứ không về 0.</p></details><details><summary>Vì sao CRF chọn đúng “Lê” là B-DIA_CHI dù nhãn O đang có điểm cao hơn tại đó?</summary><p>Vì Viterbi tối ưu cả chuỗi. Điểm chuyển từ B-DIA_CHI sang I-DIA_CHI là 5,28 nên đường địa chỉ vượt lên ở mảnh kế tiếp.</p></details><details><summary>Nếu bỏ hết điểm chuyển nhãn, CRF trở thành gì?</summary><p>Thành một bộ phân loại softmax độc lập cho từng mảnh, có thể tạo ra chuỗi nhãn không hợp lệ.</p></details><details><summary>Mô hình tìm được 21 địa chỉ đúng, báo nhầm 6, bỏ sót 25. F1 là bao nhiêu?</summary><p>P = 21/27 = 0,778; R = 21/46 = 0,457; F1 = 42/73 = 0,575. Đây là kết quả thật sau khi thêm quy tắc số nhà.</p></details><details><summary>Vì sao macro F1 thấp hơn accuracy nhiều đến vậy?</summary><p>Lớp đặt hàng chiếm 119/200 câu và được đoán tốt nên kéo accuracy lên. Macro F1 coi năm lớp ngang nhau, nên lớp sửa đơn với F1 0,229 kéo xuống.</p></details><details><summary>Thêm 1.000 câu sinh từ cùng khuôn mẫu cũ có giúp bộ kiểm tra tốt lên không?</summary><p>Nhiều khả năng là không đáng kể. Vấn đề nằm ở độ đa dạng, không phải số lượng: tập huấn luyện vốn chỉ có 4 số nhà và không có cách viết “x2”.</p></details></div>
+
+<h2>Mỗi kiến thức nằm ở file nào</h2>
+<div class="sheet scroll"><table>
+  <thead><tr><th>Giai đoạn</th><th>Kiến thức chính</th><th>File</th></tr></thead>
+  <tbody>
+    <tr><td>1. Nhận tin</td><td>Hướng sự kiện, JSON Lines</td><td><code>backend/server.js</code>, <code>nlp_worker.py</code></td></tr>
+    <tr><td>2. Chuẩn hóa</td><td>Unicode NFC, từ điển teencode</td><td><code>preprocess.py</code></td></tr>
+    <tr><td>3. Ý định</td><td>TF-IDF, hồi quy logistic</td><td><code>train_intent.py</code></td></tr>
+    <tr><td>4. Tách từ</td><td>Tokenization, POS tagging</td><td><code>preprocess.py</code></td></tr>
+    <tr><td>5. Tìm thông tin</td><td>NER, nhãn BIO, CRF</td><td><code>train_ner.py</code></td></tr>
+    <tr><td>6. Sửa bằng quy tắc</td><td>Regex, gazetteer</td><td><code>entity_matcher.py</code>, <code>address_rules.py</code></td></tr>
+    <tr><td>7. Ghép món</td><td>Slot filling</td><td><code>entity_matcher.py</code></td></tr>
+    <tr><td>8. Khớp danh mục</td><td>SQL, fuzzy matching</td><td><code>entity_matcher.py</code></td></tr>
+    <tr><td>9–10. Đơn hàng</td><td>Máy trạng thái, theo dõi hội thoại</td><td><code>order_manager.py</code></td></tr>
+    <tr><td>11. Hiển thị</td><td>SSE, CSS print</td><td><code>frontend/js/app.js</code>, <code>style.css</code></td></tr>
+  </tbody></table></div>
+
+<h2>Độ tin cậy</h2>
+<p>Ví dụ trên cho kết quả đúng, nhưng hệ thống không phải lúc nào cũng vậy. Trên bộ 200 bình luận kiểm tra, mô hình đoán đúng ý định 72,5%. Sau bước quy tắc, F1 (điểm gộp giữa tìm đủ và tìm đúng, tối đa 1) của phần tìm thông tin là 0,74.</p>
+<p>Shop nên xem lại địa chỉ và số lượng trước khi giao hàng.</p>
+
+</main>
+</body>
+</html>

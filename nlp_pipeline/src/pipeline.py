@@ -9,7 +9,7 @@ from pathlib import Path
 import joblib
 
 from entity_matcher import CatalogMatcher, group_entities_to_items, merge_regex_entities
-from order_manager import OrderManager
+from order_manager import OrderManager, classify_comment
 from preprocess import load_teencode_dict, normalize_teencode, normalize_unicode, pos_tag_with_spans
 from train_ner import bio_to_entities, sent2features
 
@@ -50,7 +50,7 @@ class LivestreamPipeline:
         feats = sent2features(tokens_with_spans, use_pos=self.ner_use_pos)
         bio_tags = self.ner_crf.predict_single(feats)
         crf_ents = bio_to_entities(text, tokens_with_spans, bio_tags)
-        return merge_regex_entities(text, crf_ents, self.matcher.valid_sku_prefixes)
+        return merge_regex_entities(text, crf_ents, self.matcher.valid_sku_prefixes, self.matcher.valid_colors)
 
     def process_comment(self, comment: dict) -> dict:
         """
@@ -63,7 +63,7 @@ class LivestreamPipeline:
 
         intent = self.predict_intent(raw_text)
         entities = self.predict_entities(raw_text)
-        grouped = group_entities_to_items(entities)
+        grouped = group_entities_to_items(entities, raw_text)
         matched_items = [self.matcher.match_item(it) for it in grouped["items"]]
         parsed = {
             "phone": grouped["phone"],
@@ -80,6 +80,9 @@ class LivestreamPipeline:
             timestamp=timestamp,
         )
 
+        if order_res.get("order_id"):
+            order_res["items"] = self.order_manager.get_items(order_res["order_id"])
+
         return {
             "user_id": user_id,
             "timestamp": timestamp,
@@ -88,4 +91,5 @@ class LivestreamPipeline:
             "entities": entities,
             "parsed": parsed,
             "order": order_res,
+            "phan_loai": classify_comment(order_res),
         }

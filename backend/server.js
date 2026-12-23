@@ -166,6 +166,28 @@ function extractText(data) {
   return '';
 }
 
+const isRateLimited = (raw) => /rate.?limit|too many|\b429\b/i.test(raw);
+
+// Đổi lỗi kỹ thuật của thư viện thành câu người bán hiểu và biết phải làm gì.
+// Thư viện gộp lỗi của nhiều nguồn vào một chuỗi, nên thứ tự kiểm tra là quan trọng.
+function explainLiveError(err, username) {
+  const raw = [err?.message, err?.cause?.message, err?.cause?.code, err?.code].filter(Boolean).join(' ') || String(err);
+  if (/isn't online|user.?offline/i.test(raw)) return `@${username} hiện không phát live.`;
+  if (/user_not_found/i.test(raw)) {
+    return `Không tìm thấy tài khoản @${username}. Hãy dùng ID trong đường link tiktok.com/@…, không phải tên hiển thị.`;
+  }
+  if (isRateLimited(raw)) {
+    return process.env.SIGN_API_KEY
+      ? 'Dịch vụ kết nối TikTok (Euler Stream) đang giới hạn số lần thử.'
+      : 'Dịch vụ kết nối TikTok (Euler Stream) đang giới hạn số lần thử vì chưa có khóa API.';
+  }
+  if (/socket closed|ECONNREFUSED|ECONNRESET|ENOTFOUND|EAI_AGAIN|ETIMEDOUT|EHOSTUNREACH|timed? ?out/i.test(raw)) {
+    return 'Máy không kết nối được tới TikTok. Hãy thử đổi mạng, ví dụ phát wifi từ điện thoại.';
+  }
+  if (/blocked by TikTok/i.test(raw)) return 'TikTok từ chối yêu cầu từ mạng này. Hãy chờ vài phút hoặc đổi mạng.';
+  return `Không kết nối được: ${raw.split('\n')[0].slice(0, 200)}`;
+}
+
 function loadProductsFromCatalog() {
   if (!fs.existsSync(CATALOG_CSV)) return [];
   const raw = fs.readFileSync(CATALOG_CSV, 'utf-8').replace(/^\uFEFF/, '');
@@ -200,7 +222,8 @@ async function handleLiveStatus(req, res, urlObj) {
     const isLive = typeof conn.fetchIsLive === 'function' ? await conn.fetchIsLive() : false;
     return sendJson(res, 200, { live: isLive ? 1 : 0, username });
   } catch (err) {
-    return sendJson(res, 500, { live: 0, error: err?.message || String(err) });
+    console.error(`[LIVE] Kiểm tra @${username} lỗi: ${err?.message || err}`);
+    return sendJson(res, 502, { live: 0, error: explainLiveError(err, username) });
   }
 }
 
@@ -245,6 +268,7 @@ function handleLiveStream(req, res, urlObj) {
   let closed = false;
   let reconnectTimer = null;
   let conn = null;
+  let failures = 0;
 
   const cleanup = () => {
     if (closed) return;
@@ -261,6 +285,7 @@ function handleLiveStream(req, res, urlObj) {
 
   const connectLive = () => {
     if (closed) return;
+    sendEvent({ type: 'system', state: 'connecting', ts: Date.now(), text: `Đang kết nối tới phòng live @${username}…` });
     conn = new TikTokLiveConnection(username, {
       processInitialData: false,
       enableExtendedGiftInfo: false,
@@ -280,7 +305,8 @@ function handleLiveStream(req, res, urlObj) {
           timestamp: new Date(ts).toISOString(),
         });
         ev.nlp = nlp;
-        console.log(`[CHAT -> NLP] @${user.nickname}: "${text}" => ${nlp.intent} (${nlp.order?.status || 'none'})`);
+        ev.category = nlp.phan_loai; // DON_HOAN_CHINH | DON_THIEU | TIN_NHAN
+        console.log(`[CHAT -> NLP] @${user.nickname}: "${text}" => ${nlp.intent} (${nlp.phan_loai})`);
       } catch (err) {
         ev.nlp_error = err?.message || String(err);
       }
@@ -317,7 +343,7 @@ function handleLiveStream(req, res, urlObj) {
     });
 
     conn.on(WebcastEvent.STREAM_END, () => {
-      sendEvent({ type: 'system', ts: Date.now(), text: `Phiên live @${username} đã kết thúc` });
+      sendEvent({ type: 'system', state: 'ended', ts: Date.now(), text: `Phiên live @${username} đã kết thúc` });
       cleanup();
     });
 
@@ -333,6 +359,7 @@ function handleLiveStream(req, res, urlObj) {
       if (!closed) {
         sendEvent({
           type: 'system',
+          state: 'error',
           ts: Date.now(),
           text: `Mất kết nối @${username}, tự động kết nối lại sau 3s…`,
         });
@@ -343,19 +370,30 @@ function handleLiveStream(req, res, urlObj) {
     conn
       .connect()
       .then((state) => {
+        failures = 0;
+        console.log(`[LIVE] Đã kết nối @${username}`);
         sendEvent({
           type: 'system',
+          state: 'connected',
           ts: Date.now(),
           text: `Đã kết nối phòng live @${username} (roomId: ${state?.roomId || 'N/A'}) — đang parse liên tục`,
         });
       })
       .catch((err) => {
+        if (closed) return;
+        // Giãn dần 5, 10, 20, 40 rồi 60 giây để không dồn dập gọi TikTok.
+        // Bị giới hạn số lần thử thì phải chờ hẳn hơn một phút, thử sớm chỉ bị chặn tiếp.
+        const backoff = Math.min(60, 5 * 2 ** failures++);
+        const wait = isRateLimited(String(err?.message || err)) ? 70 : backoff;
+        console.error(`[LIVE] Kết nối @${username} lỗi: ${err?.message || err}`);
         sendEvent({
           type: 'system',
+          state: 'error',
           ts: Date.now(),
-          text: `Không kết nối được @${username}: ${err?.message || String(err)} — thử lại sau 5s…`,
+          text: `${explainLiveError(err, username)} Tự thử lại sau ${wait} giây.`,
+          detail: String(err?.message || err).slice(0, 1000),
         });
-        if (!closed) reconnectTimer = setTimeout(connectLive, 5000);
+        reconnectTimer = setTimeout(connectLive, wait * 1000);
       });
   };
 

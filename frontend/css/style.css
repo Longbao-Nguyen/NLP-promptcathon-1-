@@ -49,6 +49,7 @@ code { background: var(--surface-2); padding: 1px 6px; border-radius: 6px; font-
 .status.live .dot { background: #fff; animation: pulse 1.2s infinite; }
 @keyframes pulse { 50% { opacity: .3; } }
 
+[hidden] { display: none !important; }
 .nav { display: flex; flex-direction: column; gap: 4px; padding: 16px 10px; border-right: 1px solid var(--line); }
 .nav-item {
   display: flex; align-items: center; gap: 12px; width: 100%;
@@ -100,6 +101,9 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--c
 
 /* live check result */
 .live-result { min-height: 10px; margin: 14px 0; }
+.conn-status { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.conn-status.error { border-color: rgba(254,44,85,.6); color: #ff6b88; }
+.conn-status.connected { border-color: rgba(37,244,238,.5); color: var(--cyan); }
 .flag { display: flex; align-items: center; gap: 14px; padding: 12px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
 .flag-num { width: 52px; height: 52px; border-radius: 12px; display: grid; place-items: center; font-size: 26px; font-weight: 900; }
 .flag.on .flag-num { background: var(--pink); }
@@ -158,6 +162,7 @@ td.actions .btn + .btn { margin-left: 6px; }
 .order-field { display: flex; gap: 10px; font-size: 14px; padding: 4px 0; }
 .order-field .k { width: 80px; color: var(--muted); flex: none; }
 .order-field .v { min-width: 0; word-break: break-word; }
+.order-item { padding-bottom: 6px; margin-bottom: 6px; border-bottom: 1px solid var(--line); }
 .order-total { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-weight: 800; }
 .missing { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
@@ -189,3 +194,30 @@ td.actions .btn + .btn { margin-left: 6px; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* hóa đơn: khổ giấy in nhiệt 80 mm, chữ đen trên nền trắng */
+.invoice-btn { width: 100%; margin-top: 10px; }
+.invoice { width: min(380px, calc(100vw - 24px)); max-height: calc(100vh - 24px); padding: 0; border: 0; border-radius: var(--radius); background: var(--surface); color: var(--text); }
+.invoice::backdrop { background: rgba(0,0,0,.7); }
+.invoice-actions { position: sticky; bottom: 0; display: flex; justify-content: flex-end; gap: 8px; padding: 12px; background: var(--surface); }
+.paper { background: #fff; color: #111; padding: 24px 20px; font-size: 13px; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.paper header, .paper footer { text-align: center; }
+.paper h2 { margin: 0 0 4px; font-size: 19px; color: #111; overflow-wrap: anywhere; }
+.paper h3 { margin: 16px 0 10px; text-align: center; font-size: 14px; font-weight: 600; color: #111; }
+.paper section { border-top: 1px dashed #999; padding: 10px 0; overflow-wrap: anywhere; }
+.paper footer { border-top: 1px dashed #999; padding-top: 12px; }
+.paper small { color: #555; }
+.paper .kv, .paper .bill-main { display: flex; justify-content: space-between; gap: 16px; }
+.paper .kv > :last-child, .paper .bill-main > :last-child { text-align: right; white-space: nowrap; }
+.paper .bill-line + .bill-line { margin-top: 10px; }
+.paper .grand { margin-top: 4px; font-size: 17px; font-weight: 700; }
+
+@media print {
+  @page { size: 80mm auto; margin: 0; }
+  html, body { background: #fff !important; }
+  body > :not(#invoice) { display: none !important; }
+  .invoice { position: static; width: 80mm; max-width: none; max-height: none; margin: 0; overflow: visible; border-radius: 0; }
+  .invoice::backdrop, .invoice-actions { display: none; }
+  .paper { padding: 6mm 5mm; }
+  .paper .bill-line { break-inside: avoid; }
+}

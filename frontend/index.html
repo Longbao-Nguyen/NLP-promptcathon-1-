@@ -17,7 +17,7 @@
     <button class="nav-item active" data-tab="account"><span class="ico">👤</span><span>Tài khoản</span></button>
     <button class="nav-item" data-tab="stats"><span class="ico">📊</span><span>Thống kê</span></button>
     <button class="nav-item" data-tab="products"><span class="ico">🛍</span><span>Sản phẩm</span></button>
-    <button class="nav-item" data-tab="raw"><span class="ico">{ }</span><span>Luồng raw</span></button>
+    <button class="nav-item" data-tab="raw" id="navRaw" hidden><span class="ico">{ }</span><span>Luồng raw</span></button>
     <button class="nav-item" data-tab="orders"><span class="ico">🧾</span><span>Đơn hàng</span></button>
   </nav>
 
@@ -35,6 +35,7 @@
         <div class="row">
           <button class="btn primary" id="btnTrack">Bắt đầu theo dõi</button>
         </div>
+        <div id="connStatus" class="conn-status" role="status" hidden></div>
       </div>
 
       <div class="card">
@@ -51,6 +52,18 @@
           Backend cần 2 endpoint: <code>GET /api/live/status?username=</code> trả về <code>{"live": 0|1}</code>
           và <code>GET /api/live/stream?username=</code> (SSE, mỗi message là 1 sự kiện JSON). Chi tiết trong <code>frontend/README.md</code>.
         </p>
+      </div>
+
+      <div class="card">
+        <h3>Thông tin in trên hóa đơn</h3>
+        <label for="shopName">Tên cửa hàng</label>
+        <input id="shopName" maxlength="80" placeholder="Để trống sẽ dùng ID TikTok" autocomplete="off">
+        <div style="height:12px"></div>
+        <label for="shopAddress">Địa chỉ</label>
+        <input id="shopAddress" maxlength="160" autocomplete="off">
+        <div style="height:12px"></div>
+        <label for="shopPhone">Điện thoại</label>
+        <input id="shopPhone" maxlength="30" autocomplete="off">
       </div>
     </section>
 
@@ -164,14 +177,23 @@
         <h2>Đơn hàng</h2>
         <div class="seg" id="orderSeg">
           <button class="on" data-view="complete">Hoàn thiện <b id="cntComplete">0</b></button>
-          <button data-view="draft">Nháp <b id="cntDraft">0</b></button>
+          <button data-view="draft">Thiếu dữ liệu <b id="cntDraft">0</b></button>
+          <button data-view="message">Tin nhắn <b id="cntMessage">0</b></button>
         </div>
       </div>
-      <p class="muted small">Đơn hoàn thiện có đủ: sản phẩm (trong danh mục), tên, SĐT hợp lệ, địa chỉ. Đơn nháp liệt kê thông tin còn thiếu.</p>
+      <p class="muted small">Đơn hoàn thiện có đủ: sản phẩm (trong danh mục), tên, SĐT hợp lệ, địa chỉ. Đơn thiếu dữ liệu liệt kê thông tin còn thiếu. Tin nhắn là comment không thuộc đơn nào.</p>
       <div id="orderList" class="order-list"></div>
     </section>
   </main>
 </div>
+
+<dialog id="invoice" class="invoice" aria-label="Hóa đơn bán hàng">
+  <div id="invoicePaper" class="paper"></div>
+  <div class="invoice-actions">
+    <button class="btn ghost" id="btnInvoiceClose">Đóng</button>
+    <button class="btn primary" id="btnInvoicePrint">In / Lưu PDF</button>
+  </div>
+</dialog>
 
 <div id="toasts" class="toasts"></div>
 <script src="js/app.js"></script>

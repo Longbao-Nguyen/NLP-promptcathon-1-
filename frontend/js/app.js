@@ -29,25 +29,29 @@
   const PRODUCTS_KEY = 'tlm.products.v1';
   const SETTINGS_KEY = 'tlm.settings.v1';
   const RAW_LIMIT = 1000;
+  const MESSAGE_LIMIT = 300;
   const RAW_TYPES = ['comment', 'purchase', 'gift', 'like', 'join', 'system', 'invalid'];
   const TYPE_ALIAS = { chat: 'comment', message: 'comment', buy: 'purchase', order: 'purchase', member: 'join' };
+
+  const SAMPLE_PRODUCTS = [
+    { code: 'A01', name: 'Son môi lì', price: 129000 },
+    { code: 'A02', name: 'Kem dưỡng da', price: 249000 },
+    { code: 'B01', name: 'Áo thun basic', price: 159000 },
+  ];
 
   const newSession = () => ({
     comments: 0, buys: 0, buyComments: 0, total: 0,
     commenters: new Set(), buyers: new Set(),
-    buysByCode: new Map(), orders: new Map(),
+    buysByCode: new Map(), orders: new Map(), messages: [], messageCount: 0,
   });
 
   const state = {
     settings: { mode: 'demo', apiBase: 'http://localhost:8000', ...load(SETTINGS_KEY, {}) },
-    products: load(PRODUCTS_KEY, [
-      { id: uid(), code: 'A01', name: 'Son môi lì', price: 129000 },
-      { id: uid(), code: 'A02', name: 'Kem dưỡng da', price: 249000 },
-      { id: uid(), code: 'B01', name: 'Áo thun basic', price: 159000 },
-    ]),
+    products: load(PRODUCTS_KEY, SAMPLE_PRODUCTS.map((p) => ({ id: uid(), ...p }))),
     session: newSession(),
     sessionId: '',
     tracking: null,
+    conn: null, // { state: connecting | connected | error | ended, text }
     source: null,
     timer: null,
     raw: [],
@@ -79,7 +83,7 @@
       return [...username].reduce((s, c) => s + c.charCodeAt(0), 0) % 2;
     }
     const res = await fetch(apiUrl('/api/live/status', username));
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) throw new Error((await res.json().catch(() => null))?.error || `HTTP ${res.status}`);
     const flag = Number((await res.json())?.live);
     if (flag !== 0 && flag !== 1) throw new Error('Backend không trả về live = 0 hoặc 1');
     return flag;
@@ -126,6 +130,8 @@
     state.tracking = username;
     pushRaw('system', `Bắt đầu theo dõi @${username} (${mode})`);
     if (mode === 'backend') {
+      state.conn = { state: 'connecting', text: 'Đang kết nối tới backend…' };
+      syncProductsFromBackend();
       const es = new EventSource(apiUrl('/api/live/stream', username));
       es.onopen = () => { pushRaw('system', 'Đã kết nối luồng'); scheduleRender(); };
       es.onmessage = (e) => ingest(e.data);
@@ -133,6 +139,11 @@
         pushRaw('system', es.readyState === EventSource.CLOSED
           ? 'Không kết nối được luồng' : 'Mất kết nối, đang thử lại…');
         if (es.readyState === EventSource.CLOSED) stopTracking();
+        // Khi phiên live kết thúc, server chủ động đóng luồng: giữ nguyên lời báo đó.
+        if (state.conn?.state === 'ended') stopTracking();
+        else {
+          state.conn = { state: 'error', text: `Không kết nối được backend tại ${state.settings.apiBase}. Kiểm tra cửa sổ đang chạy server.js.` };
+        }
         scheduleRender();
       };
       state.source = es;
@@ -149,6 +160,7 @@
   function stopTracking() {
     state.source?.close();
     clearTimeout(state.timer);
+    if (state.conn?.state !== 'ended') state.conn = null;
     if (state.tracking) pushRaw('system', `Dừng theo dõi @${state.tracking}`);
     state.source = state.timer = state.tracking = null;
     scheduleRender();
@@ -185,6 +197,13 @@
     return count;
   }
 
+  function addMessage(user, userKey, text, ms) {
+    const ses = state.session;
+    ses.messageCount++;
+    ses.messages.push({ nickname: user.nickname || userKey, text, ms });
+    if (ses.messages.length > MESSAGE_LIMIT) ses.messages.shift();
+  }
+
   function handleEvent(ev) {
     // Hỗ trợ cả schema chuẩn của frontend lẫn payload thô từ TikTok-Live-Connector
     let rawType = String(ev.type || '').toLowerCase();
@@ -197,6 +216,10 @@
     const type = TYPE_ALIAS[rawType] || rawType;
     const ms = toMs(ev.ts ?? ev.createTime ?? ev.common?.createTime);
     pushRaw(type, JSON.stringify(ev), ms);
+    if (type === 'system') {
+      if (ev.state) state.conn = { state: String(ev.state), text: String(ev.text || '') };
+      return; // thông báo hệ thống không phải sự kiện của phiên live
+    }
 
     const ses = state.session;
     ses.total++;
@@ -207,6 +230,7 @@
     const text = String(ev.text ?? ev.comment ?? '').normalize('NFC');
     const info = parseInfo(text);
     let items = [];
+    let orderItems = null; // danh sách món hiện có của đơn, lấy từ backend
 
     if (type === 'comment') {
       ses.comments++;
@@ -215,6 +239,12 @@
         const intent = String(ev.nlp.intent || '');
         if (intent === 'HUY_DON' || ev.nlp.order?.status === 'CANCELLED') {
           ses.orders.delete(userKey);
+          addMessage(user, userKey, text, ms);
+          return;
+        }
+        // Backend đã xếp là tin nhắn thường thì không tạo hay sửa đơn.
+        if ((ev.category ?? ev.nlp.phan_loai) === 'TIN_NHAN') {
+          addMessage(user, userKey, text, ms);
           return;
         }
         const parsed = ev.nlp.parsed || {};
@@ -224,9 +254,12 @@
         items = nlpItems
           .map((it) => ({
             code: String(it.sku_prefix || it.product_name_raw || '').trim().toUpperCase(),
+            color: it.mau || '',
+            size: it.size || '',
             qty: Math.max(1, Number(it.so_luong ?? it.quantity) || 1),
           }))
           .filter((it) => it.code);
+        if (Array.isArray(ev.nlp.order?.items)) orderItems = ev.nlp.order.items;
         if (intent === 'DAT_HANG' || intent === 'SUA_DON') {
           info.name = info.name || user.nickname || userKey;
         }
@@ -251,7 +284,10 @@
       ses.buyers.add(userKey);
       for (const it of items) ses.buysByCode.set(it.code, (ses.buysByCode.get(it.code) || 0) + 1);
     }
-    if (!isBuy && !Object.keys(info).length) return;
+    if (!isBuy && !Object.keys(info).length) {
+      addMessage(user, userKey, text, ms);
+      return;
+    }
 
     // Mỗi người mua là một đơn; thông tin ở các comment sau được bổ sung dần.
     let order = ses.orders.get(userKey);
@@ -261,12 +297,24 @@
     }
     order.nickname = user.nickname || order.nickname || userKey;
     order.updated = ms;
-    for (const it of items) order.items.set(it.code, it.qty);
+    // Mỗi mã + màu + size là một dòng sản phẩm riêng.
+    if (orderItems) order.items.clear();
+    for (const it of orderItems || items) {
+      const line = {
+        code: String(it.code || '').toUpperCase(),
+        name: it.name || '',
+        color: it.color || '',
+        size: it.size || '',
+        qty: Math.max(1, Number(it.qty ?? it.quantity) || 1),
+      };
+      order.items.set([line.code || line.name, line.color, line.size].join('|').toLowerCase(), line);
+    }
     Object.assign(order, info);
     const nlpMissing = ev.nlp?.order?.thieu ?? ev.nlp?.order?.missing_fields;
     if (Array.isArray(nlpMissing)) {
       order.nlpMissing = nlpMissing;
       order.nlpStatus = ev.nlp.order.status;
+      order.id = ev.nlp.order.order_id ?? order.id;
     }
   }
 
@@ -303,7 +351,7 @@
     return info;
   }
 
-  const NLP_MISSING_LABEL = { phone: 'SĐT', address: 'Địa chỉ', mau: 'Màu sắc', size: 'Kích cỡ' };
+  const NLP_MISSING_LABEL = { san_pham: 'Sản phẩm', phone: 'SĐT', address: 'Địa chỉ', mau: 'Màu sắc', size: 'Kích cỡ' };
 
   function missingOf(order) {
     if (Array.isArray(order.nlpMissing)) {
@@ -313,7 +361,7 @@
     }
     const miss = [];
     if (!order.items.size) miss.push('Sản phẩm');
-    for (const code of order.items.keys()) {
+    for (const { code } of order.items.values()) {
       if (!productByCode(code)) miss.push(`Mã ${code} không có trong danh mục`);
     }
     if (!order.name) miss.push('Tên');
@@ -339,8 +387,16 @@
 
   function renderStatus() {
     const on = Boolean(state.tracking);
-    $('#statusPill').classList.toggle('live', on);
-    $('#statusText').textContent = on ? `Đang theo dõi @${state.tracking}` : 'Chưa theo dõi';
+    const conn = state.conn;
+    const waiting = on && conn && conn.state !== 'connected';
+    $('#statusPill').classList.toggle('live', on && !waiting);
+    $('#statusText').textContent = !on ? 'Chưa theo dõi'
+      : waiting ? (conn.state === 'error' ? 'Chưa kết nối được' : 'Đang kết nối…')
+      : `Đang theo dõi @${state.tracking}`;
+    const box = $('#connStatus');
+    box.hidden = !conn;
+    box.className = `conn-status ${conn?.state || ''}`;
+    if (box.textContent !== (conn?.text || '')) box.textContent = conn?.text || '';
     const btn = $('#btnTrack');
     btn.textContent = on ? 'Dừng theo dõi' : 'Bắt đầu theo dõi';
     btn.classList.toggle('primary', !on);
@@ -365,7 +421,10 @@
 
     const qty = new Map();
     for (const o of s.orders.values()) {
-      for (const [code, n] of o.items) qty.set(code, (qty.get(code) || 0) + n);
+      for (const it of o.items.values()) {
+        const code = it.code || it.name;
+        qty.set(code, (qty.get(code) || 0) + it.qty);
+      }
     }
     const rows = [...s.buysByCode].sort((a, b) => b[1] - a[1]);
     $('#sProductBody').innerHTML = rows.map(([code, buys]) => {
@@ -402,31 +461,110 @@
     }).join('') || '<div class="muted">Chưa có dữ liệu. Bắt đầu theo dõi ở tab Tài khoản hoặc nạp JSON ở trên.</div>';
   }
 
+  /** "A01 áo thun cotton cổ tròn - Tím - Size M" */
+  function lineTitle(it) {
+    return [
+      [it.code, productByCode(it.code)?.name || it.name].filter(Boolean).join(' '),
+      it.color && it.color[0].toUpperCase() + it.color.slice(1),
+      it.size && (/^\p{L}{5,}$/u.test(it.size) ? it.size : `Size ${it.size.toUpperCase()}`),
+    ].filter(Boolean).join(' - ');
+  }
+
+  // ---------- hóa đơn ----------
+  function invoiceNumber(order) {
+    const d = new Date(order.updated);
+    const ymd = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+    // Đơn từ backend có mã đơn; đơn demo thì dùng giờ cập nhật.
+    const tail = order.id != null ? String(order.id).padStart(5, '0') : String(order.updated).slice(-6);
+    return `HD-${ymd}-${tail}`;
+  }
+
+  function openInvoice(userKey) {
+    const order = state.session.orders.get(userKey);
+    if (!order || missingOf(order).length) return toast('Đơn chưa đủ thông tin để xuất hóa đơn');
+    const lines = [...order.items.values()].map((it) => ({ ...it, price: productByCode(it.code)?.price }));
+    const noPrice = lines.find((l) => !(l.price > 0));
+    if (noPrice) return toast(`Chưa có giá cho ${noPrice.code || noPrice.name}`);
+
+    const { shopName, shopAddress, shopPhone } = state.settings;
+    const shop = (shopName || '').trim() || (state.tracking ? `@${state.tracking}` : 'Cửa hàng');
+    const total = lines.reduce((s, l) => s + l.price * l.qty, 0);
+    const count = lines.reduce((s, l) => s + l.qty, 0);
+    const no = invoiceNumber(order);
+    const row = (k, v) => `<div class="kv"><span>${k}</span><span>${esc(v)}</span></div>`;
+
+    $('#invoicePaper').innerHTML = `
+      <header>
+        <h2>${esc(shop)}</h2>
+        ${[shopAddress, shopPhone].filter((v) => v && v.trim()).map((v) => `<div>${esc(v)}</div>`).join('')}
+      </header>
+      <h3>Hóa đơn bán hàng</h3>
+      <section>${row('Số', no)}${row('Ngày', new Date(order.updated).toLocaleString('vi-VN'))}</section>
+      <section>
+        ${lines.map((l) => `<div class="bill-line">
+          <div class="bill-main"><b>${esc(productByCode(l.code)?.name || l.name)}</b><b>${money(l.price * l.qty)}</b></div>
+          <div>${esc([l.color && `Màu: ${l.color}`, l.size && `Size: ${l.size.toUpperCase()}`].filter(Boolean).join(' · '))}</div>
+          <div>Mã: ${esc(l.code)}</div>
+          <div>${num(l.qty)} × ${money(l.price)}</div>
+        </div>`).join('')}
+      </section>
+      <section>
+        ${row('Số lượng sản phẩm', num(count))}
+        <div class="kv grand"><span>Tổng cộng</span><span>${money(total)}</span></div>
+      </section>
+      <section>
+        <b>Người nhận</b>
+        <div>${esc(order.name)}</div><div>${esc(order.phone)}</div><div>${esc(order.address.replace(/^[\s,]+/, ''))}</div>
+      </section>
+      <footer>
+        <div>Cảm ơn bạn đã mua hàng!</div>
+        <small>Chưa gồm phí giao hàng. Phiếu này không thay thế hóa đơn GTGT.</small>
+      </footer>`;
+    $('#invoice').dataset.no = no;
+    $('#invoice').showModal();
+  }
+
+  function printInvoice() {
+    // Trình duyệt lấy tiêu đề trang làm tên file PDF
+    const title = document.title;
+    document.title = $('#invoice').dataset.no;
+    window.addEventListener('afterprint', () => { document.title = title; }, { once: true });
+    window.print();
+  }
+
   function renderOrders() {
-    const all = [...state.session.orders.values()]
-      .map((o) => ({ ...o, missing: missingOf(o) }))
+    const all = [...state.session.orders]
+      .map(([key, o]) => ({ ...o, key, missing: missingOf(o) }))
       .sort((a, b) => b.updated - a.updated);
     const complete = all.filter((o) => !o.missing.length);
     const draft = all.filter((o) => o.missing.length);
     $('#cntComplete').textContent = complete.length;
     $('#cntDraft').textContent = draft.length;
+    $('#cntMessage').textContent = num(state.session.messageCount);
+    if (state.orderView === 'message') {
+      $('#orderList').innerHTML = [...state.session.messages].reverse().map((m) => `<article class="order">
+        <div class="order-head"><span class="order-user">${esc(m.nickname)}</span><span class="muted small">${time(m.ms)}</span></div>
+        <div>${esc(m.text)}</div></article>`).join('') || '<div class="empty">Chưa có tin nhắn</div>';
+      return;
+    }
     const isDraft = state.orderView === 'draft';
     const field = (k, v) => `<div class="order-field"><span class="k">${k}</span><span class="v">${v ? esc(v) : '<span class="muted">–</span>'}</span></div>`;
 
     $('#orderList').innerHTML = (isDraft ? draft : complete).map((o) => {
       let total = 0;
-      const items = [...o.items].map(([code, n]) => {
-        const p = productByCode(code);
-        if (p) total += p.price * n;
-        return `${code}${p ? ' ' + p.name : ''} × ${n}`;
-      }).join(', ');
+      const items = [...o.items.values()].map((it) => {
+        const p = productByCode(it.code);
+        if (p) total += p.price * it.qty;
+        return `<div class="order-item">${field('Sản phẩm', lineTitle(it))}${field('Số lượng', String(it.qty))}</div>`;
+      }).join('') || field('Sản phẩm', '');
       return `<article class="order ${isDraft ? 'draft' : ''}">
         <div class="order-head"><span class="order-user">${esc(o.nickname)}</span><span class="muted small">${time(o.updated)}</span></div>
-        ${field('Sản phẩm', items)}${field('Tên', o.name)}${field('SĐT', o.phone)}${field('Địa chỉ', o.address)}
-        ${isDraft ? `<div class="missing">${o.missing.map((m) => `<span class="badge miss">Thiếu: ${esc(m)}</span>`.replace(/Thiếu: (Mã|SĐT không)/, '$1')).join('')}</div>` : ''}
+        ${items}${field('Tên', o.name)}${field('SĐT', o.phone)}${field('Địa chỉ', o.address)}
+        ${isDraft ? `<div class="missing">${o.missing.map((m) => `<span class="badge miss">Thiếu: ${esc(m)}</span>`.replace(/Thiếu: (Mã|SĐT không|Màu &#39;|Size &#39;|Sản phẩm &#39;|Không có)/, '$1')).join('')}</div>` : ''}
         <div class="order-total"><span>Tổng</span><span>${money(total)}</span></div>
+        ${isDraft ? '' : `<button class="btn sm invoice-btn" data-invoice="${esc(o.key)}">Xuất hóa đơn</button>`}
       </article>`;
-    }).join('') || `<div class="empty">${isDraft ? 'Không có đơn nháp' : 'Chưa có đơn hoàn thiện'}</div>`;
+    }).join('') || `<div class="empty">${isDraft ? 'Không có đơn thiếu dữ liệu' : 'Chưa có đơn hoàn thiện'}</div>`;
   }
 
   // ---------- sản phẩm: thêm, sửa, xoá ----------
@@ -556,6 +694,20 @@
     if (n) $('#rawInput').value = '';
   });
 
+  for (const key of ['shopName', 'shopAddress', 'shopPhone']) {
+    $('#' + key).value = state.settings[key] || '';
+    $('#' + key).addEventListener('change', (e) => {
+      state.settings[key] = e.target.value.trim();
+      save(SETTINGS_KEY, state.settings);
+    });
+  }
+  $('#orderList').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-invoice]');
+    if (btn) openInvoice(btn.dataset.invoice);
+  });
+  $('#btnInvoiceClose').addEventListener('click', () => $('#invoice').close());
+  $('#btnInvoicePrint').addEventListener('click', printInvoice);
+
   $('#orderSeg').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-view]');
     if (!btn) return;
@@ -571,6 +723,10 @@
       if (!res.ok) return;
       const data = await res.json();
       if (!Array.isArray(data.products) || !data.products.length) return;
+      // Bỏ sản phẩm mẫu chưa sửa nếu trùng mã với danh mục thật (A01 "Son môi lì" che mất áo thun).
+      const real = new Set(data.products.map((p) => p.code));
+      state.products = state.products.filter((p) => !(real.has(p.code) && SAMPLE_PRODUCTS.some((s) =>
+        s.code === p.code && s.name === p.name && s.price === p.price)));
       const existing = new Set(state.products.map((p) => p.code));
       let added = 0;
       for (const p of data.products) {
@@ -588,6 +744,9 @@
       // Bỏ qua nếu backend chưa chạy
     }
   }
+
+  // Tab Luồng raw chỉ dành cho kiểm thử: mở trang với ?debug=1 để hiện lại.
+  if (new URLSearchParams(window.location.search).get('debug') === '1') $('#navRaw').hidden = false;
 
   renderProducts();
   renderAll();

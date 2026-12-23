@@ -34,10 +34,12 @@ data: {"type":"purchase","ts":1765850001000,"user":{"id":"123","nickname":"An"},
 
 | Trường | Ghi chú |
 | --- | --- |
-| `type` | `comment`, `purchase`, `like`, `gift`, `join`; loại khác vẫn hiện trong luồng raw |
+| `type` | `comment`, `purchase`, `like`, `gift`, `join`; loại khác chỉ hiện trong luồng raw |
 | `ts` | mili giây hoặc chuỗi ISO 8601 |
 | `user.id` | dùng để gộp dữ liệu của một người vào cùng một đơn |
 | `text` | nội dung comment |
+| `category` | do backend gắn cho `comment`: `DON_HOAN_CHINH` (đơn đủ thông tin), `DON_THIEU` (đơn thiếu dữ liệu), `TIN_NHAN` (tin nhắn thường, gồm cả câu hỏi và huỷ đơn) |
+| `nlp.order.items` | các dòng sản phẩm hiện có của đơn: `code`, `name`, `color`, `size`, `quantity`; mỗi mã + màu + size là một dòng |
 | `product_code`, `quantity`, `buyer` | chỉ dùng cho `purchase`; trường nào thiếu thì đơn thành nháp |
 
 ## Quy tắc xử lý
@@ -49,3 +51,7 @@ data: {"type":"purchase","ts":1765850001000,"user":{"id":"123","nickname":"An"},
 - **Đơn hoàn thiện** có đủ sản phẩm trong danh mục, tên, SĐT hợp lệ và địa chỉ; còn lại là **đơn nháp**.
 
 Danh mục sản phẩm và cấu hình lưu trong `localStorage`. Đơn hàng và thống kê mất khi tải lại trang.
+
+Đơn hoàn thiện có nút **Xuất hóa đơn**: xem trước hóa đơn khổ 80 mm rồi in hoặc lưu PDF. Tên, địa chỉ, điện thoại cửa hàng nhập ở trang Tài khoản.
+
+Tab **Luồng raw** được ẩn; mở trang với `?debug=1` để hiện lại khi cần kiểm thử hoặc nạp JSON thủ công.
